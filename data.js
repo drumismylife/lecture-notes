@@ -581,7 +581,9 @@ const SITE_DATA = {
             { week: 12, title: "목회서신 마무리 · 히브리서 (Πρὸς Ἑβραίους)", date: "2026.11.23", files: [
             { type: "notes", label: "강의노트", href: "output/2026-2/nt2/week12.html" }
           ] },
-            { week: 13, title: "", date: "", files: [] },
+            { week: 13, title: "야고보서 · 베드로전서 · 베드로후서", date: "2026.11.30", files: [
+            { type: "notes", label: "강의노트", href: "output/2026-2/nt2/week13.html" }
+          ] },
             { week: 14, title: "", date: "", files: [] },
             { week: 15, title: "", date: "", files: [] }
           ]

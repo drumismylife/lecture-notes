@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>신약성서II — 13주차 야고보서 · 베드로전서 · 베드로후서</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f0f1e; --card:#161628; --subcard:#1e1e34; --accent:#7f93e0; --accent2:#a3b3e8;
+  --bible:#8ea8f0; --exam:#c96b5a; --exam-bg:#2d1a16; --green:#7ab87a; --gold:#c9a84c;
+  --teal:#6ab8c8; --text:#e8eaf5; --text2:#9498aa; --border:#2d2d4a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR',-apple-system,sans-serif;font-size:15px;line-height:1.78;-webkit-text-size-adjust:100%}
+.wrap{max-width:900px;margin:0 auto;padding:24px 18px 80px}
+
+.hdr{text-align:center;padding:32px 18px 26px;border:1px solid var(--border);border-radius:16px;background:linear-gradient(150deg,#0a0a16,#12121f 60%,#1a1a30)}
+.eye{font-size:11.5px;font-weight:600;letter-spacing:.1em;color:var(--accent);margin-bottom:10px}
+.hdr h1{font-family:'Noto Serif KR',serif;font-size:1.5rem;font-weight:700;line-height:1.3}
+.hdr .prof{color:var(--text2);font-size:13px;margin-top:8px}
+
+.intro{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:15px 17px;margin:16px 0 6px;font-size:13.5px;color:var(--text2)}
+.intro b{color:var(--text)}
+
+.toc{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 24px}
+.toc a{font-size:12px;color:var(--text2);border:1px solid var(--border);border-radius:20px;padding:5px 12px;text-decoration:none;transition:.15s}
+.toc a:hover{color:var(--text);border-color:var(--accent);background:var(--subcard)}
+
+.sec{margin:24px 0}
+.sh{display:flex;align-items:center;gap:11px;margin:0 0 13px}
+.sb{font-size:11px;font-weight:700;letter-spacing:.06em;color:#0f0f1e;background:var(--accent);padding:3px 9px;border-radius:4px;white-space:nowrap}
+.st{font-size:1.06rem;font-weight:700;color:var(--text)}
+.sl{flex:1;height:1px;background:linear-gradient(to right,var(--border),transparent)}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:11px;padding:15px 17px;margin:11px 0}
+.card h3{font-size:14px;color:var(--accent2);margin-bottom:8px;font-weight:700}
+.card p{font-size:13.5px;color:var(--text2);margin:5px 0}
+.card ul{margin:6px 0 4px 18px}
+.card li{font-size:13.5px;color:var(--text2);margin:4px 0}
+.card b{color:var(--text)}
+
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:9px;margin:10px 0}
+table{border-collapse:collapse;width:100%;min-width:360px;font-size:13.5px}
+caption{caption-side:top;text-align:left;font-size:12.5px;color:var(--text2);padding:7px 10px;background:var(--subcard)}
+th,td{padding:8px 11px;border:1px solid var(--border);text-align:left;vertical-align:top}
+thead th{background:var(--subcard);color:var(--accent2);font-size:12.5px}
+tbody th{background:#171730;color:var(--text2);font-weight:500;font-size:12.5px;white-space:nowrap}
+tr:hover td{background:rgba(127,147,224,.06)}
+td{color:var(--text2)}
+td b{color:var(--text)}
+
+.bdg{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:4px;vertical-align:middle;margin-left:4px}
+.b-exam{background:rgba(201,107,90,.16);color:var(--exam);border:1px solid rgba(201,107,90,.45)}
+.b-sup{background:rgba(106,184,200,.15);color:var(--teal);border:1px solid rgba(106,184,200,.4)}
+.b-add{background:rgba(127,147,224,.15);color:var(--accent2);border:1px solid rgba(127,147,224,.4)}
+.b-ppt{background:rgba(201,168,76,.12);color:var(--gold);border:1px solid rgba(201,168,76,.4)}
+
+.emph{background:linear-gradient(180deg,rgba(201,107,90,.08),transparent);border:1px solid rgba(201,107,90,.3);border-left:3px solid var(--exam);border-radius:10px;padding:13px 16px;margin:11px 0}
+.emph h3{color:var(--exam);font-size:13.5px;font-weight:700;margin-bottom:6px}
+.emph p,.emph li{font-size:13px;color:var(--text2)}
+
+.sup{background:rgba(106,184,200,.06);border:1px dashed rgba(106,184,200,.4);border-radius:9px;padding:11px 15px;margin:10px 0;font-size:12.5px;color:var(--text2)}
+.sup .tag{color:var(--teal);font-weight:700}
+
+.bq{background:rgba(142,168,240,.06);border:1px solid rgba(142,168,240,.25);border-left:3px solid var(--bible);border-radius:9px;padding:10px 14px;margin:9px 0;font-size:13px;color:var(--text2)}
+.bq .ref{color:var(--bible);font-weight:700;font-size:12px;display:block;margin-bottom:3px}
+.vq{color:var(--bible);font-style:italic}
+.say{color:var(--text);font-style:normal}
+.ref{font-size:11px;color:var(--gold);border:1px solid rgba(201,168,76,.35);border-radius:4px;padding:0 6px;margin-left:3px;white-space:nowrap}
+
+.verify{background:var(--subcard);border:1px solid var(--border);border-radius:11px;padding:16px 18px;margin-top:30px;font-size:13px;color:var(--text2)}
+.verify h3{color:var(--text);font-size:14px;margin-bottom:8px}
+.verify h4{color:var(--accent2);font-size:13px;margin:16px 0 6px}
+.verify .row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.verify .stat{font-size:11.5px;padding:3px 10px;border-radius:14px;border:1px solid var(--border)}
+.verify ul{margin:8px 0 0 18px;font-size:12.5px}
+
+.foot{text-align:center;color:var(--text2);font-size:11.5px;margin-top:32px;padding-top:14px;border-top:1px solid var(--border)}
+@media(max-width:560px){.wrap{padding:16px 12px 60px}.hdr h1{font-size:1.28rem}}
+
+.oneline{background:linear-gradient(90deg,rgba(127,147,224,.14),transparent);border-left:3px solid var(--accent);border-radius:6px;padding:9px 14px;margin:0 0 10px;font-size:14px;color:var(--text);font-weight:500}
+.oneline:before{content:"한 줄 결론 ";font-size:11px;font-weight:700;color:var(--accent2);letter-spacing:.05em;margin-right:6px}
+.sum{background:linear-gradient(160deg,#161628,#1a1a30);border:1px solid var(--accent);border-radius:14px;padding:18px 20px;margin:18px 0 8px}
+.sum h2{font-family:'Noto Serif KR',serif;font-size:1.05rem;color:var(--accent2);margin-bottom:8px}
+details{border:1px solid var(--border);border-radius:10px;background:rgba(30,30,52,.55);margin:10px 0}
+details>summary{cursor:pointer;padding:9px 14px;font-size:13px;color:var(--accent2);font-weight:500;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary:before{content:"▸ ";color:var(--accent)}
+details[open]>summary:before{content:"▾ "}
+details[open]>summary{border-bottom:1px solid var(--border)}
+details>.dbody{padding:4px 12px 10px}
+</style>
+
+<style id="lnotes-back-btn-style">
+#lnotes-back-btn {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: rgba(20, 20, 28, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(180, 140, 60, 0.35);
+  border-radius: 20px;
+  color: #c9a84c;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+  cursor: pointer;
+}
+#lnotes-back-btn:hover {
+  background: rgba(30, 28, 20, 0.95);
+  border-color: rgba(180, 140, 60, 0.7);
+  transform: translateX(-2px);
+}
+#lnotes-back-btn svg {
+  flex-shrink: 0;
+}
+@media (max-width: 600px) {
+  #lnotes-back-btn {
+    top: 10px;
+    left: 10px;
+    padding: 7px 11px;
+    font-size: 12px;
+  }
+}
+</style>
+</head>
+<body><a id="lnotes-back-btn" href="../../../index.html">
+  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M9 2L4 7L9 12" stroke="#c9a84c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  강의 목록
+</a>
+<div class="wrap">
+
+<div class="hdr">
+  <div class="eye">신약성서 II · 13주차 (11/30) · 2026학년도 2학기</div>
+  <h1>야고보서 · 베드로전서 · 베드로후서</h1>
+  <div class="prof">담당 이영민 교수 (Abraham Y. Lee Ph.D.) · 2026.11.30 수업</div>
+</div>
+<div class="intro"><span class="say">이렇게 표시한 문장</span>은 녹취 원문 그대로(인식 오류는 [?], 바른 읽기는 괄호), <span class="ref">@숫자</span>는 녹취 파일 안의 글자 위치입니다. <span class="b-ppt bdg">슬라이드</span>는 슬라이드에만 있는 내용, <span class="bdg b-sup">[보충]</span>은 바로잡거나 덧붙인 설명입니다. 성경은 개역개정입니다.</div>
+<div class="toc">
+<a href="#exam">★ 기말시험 안내 · 강조 포인트</a>
+<a href="#sec1">1 야고보서 — 저자·수신자</a>
+<a href="#sec2">2 야고보서에 보이는 세 전승 · 인용의 세 종류</a>
+<a href="#sec3">3 야고보서 신학적 주제</a>
+<a href="#sec4">4 야고보서 결론</a>
+<a href="#sec5">5 베드로전서 — 저자·수신자·배경</a>
+<a href="#sec6">6 베드로전서 신학적 주제</a>
+<a href="#sec7">7 베드로후서</a>
+<a href="#sec8">8 세 서신 비교표</a>
+<a href="#sec9">9 유다서</a>
+<a href="#src">[?] 목록 · 출처</a>
+</div>
+
+<div class="sup"><span class="tag">[수업 구성]</span> 야고보서(@0~) → 베드로전서(@26856~) → 베드로후서(@34165~@37096). 기말시험 안내는 야고보서 중간(@16595~@21740). 유다서는 다음 시간.</div>
+
+<div class="sec" id="exam">
+  <div class="sh"><span class="sb">★</span><span class="st">기말시험 안내 · 시험·강조 포인트</span><div class="sl"></div></div>
+  <div class="oneline">기말시험 = 약 10문제(대부분 O/X, 일부 객관식) + 비중이 큰 마지막 문제(신약성서2를 한 문장으로). LMS에서 월요일 하루 열림.</div>
+<div class="emph">
+  <h3>★ 기말시험 형식 (교수 직접 안내)</h3>
+  <ul>
+  <li><b>마지막 문제(비중 큼)</b>: <span class="say">그 맨 마지막 문제가 있을 건데 그 문제가 가장 어떻게 보면 비중이 조금 있는 문제고</span><span class="ref">@19176</span></li>
+  <li>교수가 신약성경을 설명하는 데 쓰면 좋을 단어들을 골라 두었고, 그날 저녁 문제와 함께 올린다: <span class="say">오늘 저녁에 가면 제가 올려놓을게요. 마지막 문제까지 올려드릴게요.</span><span class="ref">@19286</span></li>
+  <li>할 일: 제시된 단어 + 스스로 고른 단어로, 바울서신부터 시작한 신약성서2에서 배운 것을 <b>자기 말로 한 문장</b>에 담는다. <span class="say">신약 성경으로서 신약 성서 2에서 배운 것들을 한 문장으로 표현해 한번 보세요.</span><span class="ref">@19784</span> 문장은 길어도 짧아도 되고, 쉼표를 잘 활용하라고 했습니다.<span class="ref">@19845</span></li>
+  <li>예시(바울서신을 한마디로): <span class="say">먼 곳에서의 목회적 돌봄</span><span class="ref">@19747</span> — 중간고사의 "풀어쓰기"와 반대로, 책 전체를 자기 말 한 문장으로 쓰는 연습이라고 했습니다.<span class="ref">@16957</span></li>
+  <li><b>나머지 문제</b>: <span class="say">그 이외의 다른 문제들은 한 열 문제 정도가 나오는데</span><span class="ref">@19982</span> — <span class="say">대부분의 형식은 오엑스퀴즈</span><span class="ref">@20026</span>. 일부는 객관식(<span class="say">사지선 다영[?]이라고 하나요?</span><span class="ref">@20185</span>, 사지선다형)으로, 교수의 설명을 읽고 해당하는 서신서를 고르는 형식입니다.<span class="ref">@20218</span></li>
+  <li>세부 사항은 묻지 않고 큰 그림을 묻는다: <span class="say">상세한 걸 물어 여쭤보지는 않을 거예요. 큰 그림</span><span class="ref">@20263</span> 예: <span class="say">필립포소[?] 같은 경우는 뭐라고 생각나세요?</span><span class="ref">@20300</span> (빌립보서) → "옥"(옥중서신).</li>
+  <li>공부 방법: <span class="say">각 편지가 어떤 역할을 했는지 계략[?] 뭐 이런 거 정도 이렇게 훑어보시고</span><span class="ref">@20514</span> ('계략'은 개략으로 보임)</li>
+  <li><b>공동체 읽기</b>: <span class="say">어쩌면 제일 중요하게 여기는 것 중에 하나이기도 해요.</span><span class="ref">@20599</span></li>
+  <li>응시: <span class="say">LMS로 월요일 하루 제가 열어드릴 거니까 편하신 시간에 보시면 돼요.</span><span class="ref">@20687</span> 시간 제한이 있으며 자세한 것은 다음 시간에 알려 준다고 했습니다.<span class="ref">@20731</span> 문항당 시간은 <span class="say">한 문제를 클릭하는데 드는 시간이 1분이 될 거예요.</span><span class="ref">@20895</span></li>
+  </ul>
+</div>
+<div class="emph">
+  <h3>★ 수업 내용 중 교수가 짚은 포인트 (암기·이해용)</h3>
+  <ul>
+  <li><b>인용의 세 종류</b> — 직접 인용·간접 인용·에코: <span class="say">직접 그 간접 그 다음에 에코라고 하는 이거 세 개를 인용이라는 단어를 만났을 때 떠올리시면 되는데</span><span class="ref">@7719</span> → 야고보서의 예수 말씀 인용은 <b>에코에 가깝다</b>. (2절)</li>
+  <li><b>디아트리베</b>: 가상의 상대와 대화하며 반론을 논박하는 헬라식 수사법. 교수가 학생들에게 따라 말하게 했습니다. <span class="say">디아드리베[?]라고 불렸대요.</span><span class="ref">@6411</span> (2절)</li>
+  <li><b>공동서신(Catholic Epistles, 일반서신 General Epistles)</b> = 야고보서·베드로전후서·요한서신·유다서. 특정 교회·개인이 아니라 넓은 지역에 보낸 편지. (1절)</li>
+  <li><b>하나님은 시험하지 않으신다</b>(약 1:13): <span class="say">하나님은 우리를 시험하는 분이 아니라는 거예요.</span><span class="ref">@11189</span> (3절)</li>
+  <li><b>바울과 야고보는 싸우지 않는다</b>: <span class="say">싸우는 게 아니에요.</span><span class="ref">@22509</span> (3절)</li>
+  <li><b>베드로전서의 "바벨론" = 로마</b>(벧전 5:13; 요한계시록도 같은 표현). (5절)</li>
+  <li><b>위명성</b>: 베드로후서는 위명성이 가장 강하게 거론되는 서신. 교수: <span class="say">베드로가 친필로 안 썼어도 저는 베드로가 썼다고 생각해요. 이게 이해가 되면 미명성[?]을 이해하시는 거예요.</span><span class="ref">@34699</span> ('미명성' = 위명성) (7절) 교수는 위명성 개념을 복습하라고 했습니다: <span class="say">명성 한번 복습해보세요.</span><span class="ref">@34758</span> ('명성' = 위명성)</li>
+  <li><b>시험에 묻지 않는 것</b>: 편지의 네 단계(인사·감사·본문…)는 묻지 않겠다고 했습니다. <span class="say">인사 감사 본문 지 이런 거 안 여쭤볼게요.</span><span class="ref">@34973</span></li>
+  <li><b>베드로후서는 선언보다 설득</b>: 정통의 유지가 선언이 아니라 설득의 문제였다. (7절)</li>
+  </ul>
+</div>
+</div>
+
+<div class="sec" id="sec1">
+  <div class="sh"><span class="sb">1</span><span class="st">야고보서 (Ιακωβου Επιστολη) — 저자·수신자</span><div class="sl"></div></div>
+  <div class="oneline">예수님의 형제이자 예루살렘 교회의 기둥인 "의인 야고보"가 흩어진 그리스도인들 전체에게 보낸 공동서신. 1:1 외에는 편지 형식이 거의 없다.</div>
+<div class="card">
+<h3>수업 첫 슬라이드(약 2:17-18, 26 · 1:27) — 믿음의 본질과 참된 경건</h3>
+<div class="bq"><span class="ref">약 1:27 (개역개정)</span>하나님 아버지 앞에서 정결하고 더러움이 없는 경건은 곧 고아와 과부를 그 환난중에 돌보고 또 자기를 지켜 세속에 물들지 아니하는 그것이니라</div>
+</div>
+<div class="card">
+<h3>저자: 예수님의 형제 야고보</h3>
+<ul>
+<li>열두 제자 중의 야고보가 아니라 <b>예수님의 형제 야고보</b>. <span class="say">예수님 형제 중에 야구보[?]가 있어요. 유다도 있고요.</span><span class="ref">@106</span> ('야구보' = 야고보) 유다서도 예수님의 형제 중 한 사람이 쓴 것으로 전통적으로 이해합니다.</li>
+<li>예수님 생전에는 믿지 않았으나 부활 뒤 믿게 되어 <b>예루살렘 교회의 기둥</b>이 됨.<span class="ref">@233</span></li>
+<li>별명: <span class="say">예루살렘의 야고보 또는 의인 야고보 제임스 저스트라고 불리기도 했어요.</span><span class="ref">@432</span> (James the Just) — 2세기 이전 초기 기독교에서 널리 쓰인 별명.</li>
+<li>교수는 슬라이드의 "논쟁"을 <b>"논의"</b>로 바꿔 읽으라고 했습니다. 널리 받아들여지는 견해: 저자는 예수님의 형제, 팔레스타인 밖 넓은 지역에 보냄.<span class="ref">@629</span></li>
+</ul>
+</div>
+<div class="card">
+<h3>수신자: 공동서신 · "흩어져 있는 열두 지파"</h3>
+<ul>
+<li>공동서신(Catholic Epistles) 또는 일반서신(General Epistles) — 야고보서·베드로서·요한서신·유다서. 수신자가 한 지역 교회나 한 개인이 아니라 <b>폭넓은 지역</b>이기 때문입니다.<span class="ref">@8568</span></li>
+<li>1:1을 빼면 편지 형식이 거의 없다: 개인 소식·이름·특정 상황이 언급되지 않음. 이유 — 넓게 보낸 편지라 개인을 언급할 필요가 없다.<span class="ref">@8700</span></li>
+</ul>
+<div class="bq"><span class="ref">약 1:1 (개역개정)</span>하나님과 주 예수 그리스도의 종 야고보는 흩어져 있는 열두 지파에게 문안하노라</div>
+<ul>
+<li>"열두 지파"는 유대적 표현, "흩어져 있는"은 팔레스타인 밖에 퍼져 사는 <b>디아스포라</b>.<span class="ref">@9248</span></li>
+<li>유대 배경 독자를 향했지만 이방인도 빼기 어렵다 — 유대인의 실족은 <b>이방인에게 문이 열린 것</b>이고 이스라엘이 확장된다는 교수 설명.<span class="ref">@9815</span> <span class="say">이 두 가지 가능성이 공존한다고 저도 생각합니다.</span><span class="ref">@10474</span></li>
+</ul>
+<div class="tw"><table>
+<caption>1:1 "흩어져 있는 열두 지파"의 두 가지 의미 (슬라이드 표)</caption>
+<thead><tr><th></th><th>문자 그대로의 의미</th><th>은유적 의미</th></tr></thead>
+<tbody>
+<tr><th>열두 지파</th><td>유대의 아브라함의 자손들</td><td>열두 사도 아래에서 새 이스라엘이 된 그리스도인들</td></tr>
+<tr><th>흩어져 있는</th><td>팔레스타인 밖에 사는 유대인들</td><td>하늘 본향을 떠나 이 땅에 사는 그리스도인들</td></tr>
+</tbody></table></div>
+</div>
+</div>
+
+<div class="sec" id="sec2">
+  <div class="sh"><span class="sb">2</span><span class="st">야고보서에 보이는 세 전승 · 인용의 세 종류</span><div class="sl"></div></div>
+  <div class="oneline">① 유대 지혜문학 ② 그리스-로마 수사학(디아트리베) ③ 예수 말씀(에코 형태의 인용).</div>
+<div class="card">
+<h3>① 유대 지혜문학과의 공통점</h3>
+<ul>
+<li>지혜문학 = 삶의 상식적 관찰에 초점을 둔 자료(잠언·전도서·욥기, 외경 집회서).<span class="ref">@1858</span> <span class="bdg b-sup">[보충]</span> 슬라이드는 집회서를 "Ecclesiasters"로 적었으나, 바른 표기는 Ecclesiasticus(벤 시라의 지혜)입니다.</li>
+<li>추상 개념 대신 주변 소재를 쓰고, "들으라"(4:13)·"왜냐하면"·"그러므로"로 논리를 이끌며, "무슨 유익이 있으리요"처럼 <b>독자가 스스로 답하게 하는 질문</b>을 쓴다.<span class="ref">@3849</span></li>
+</ul>
+<div class="bq"><span class="ref">약 3:3-4 (개역개정)</span>우리가 말들의 입에 재갈 물리는 것은 우리에게 순종하게 하려고 그 온 몸을 제어하는 것이라 또 배를 보라 그렇게 크고 광풍에 밀려가는 것들을 지극히 작은 키로써 사공의 뜻대로 운행하나니</div>
+<ul>
+<li>일상 이미지(말의 재갈·배의 키 외에 요동하는 바다, 뜨거운 해, 거울, 산불, 안개, 이른 비와 늦은 비 등) → 교훈을 누구나 아는 <b>상식</b>(common sense)으로 표현.<span class="ref">@5731</span></li>
+</ul>
+</div>
+<div class="card">
+<h3>② 그리스-로마 수사학 — 디아트리베</h3>
+<ul>
+<li>"너희"↔"우리" 전환(3:1, 3, 9), 수사학적 의문문(2:14, 21; 3:13; 4:1-5), 가상의 상대와 대화하며 논박(1:13; 2:18; 4:13).<span class="ref">@6035</span></li>
+<li>이 헬라식 수사법의 이름이 <b>디아트리베</b>(the diatribe).<span class="ref">@6375</span></li>
+</ul>
+</div>
+<div class="card">
+<h3>③ 예수 말씀의 인용 — 인용의 세 종류</h3>
+<div class="tw"><table>
+<caption>성서학에서 "인용"이라는 말을 만나면 떠올릴 세 가지 (교수 설명)</caption>
+<thead><tr><th>종류</th><th>설명</th></tr></thead>
+<tbody>
+<tr><th>직접 인용</th><td>말을 그대로 전함. 헬라어는 따옴표 대신 <b>호티</b>(ὅτι) 뒤에 그 말을 둔다.<span class="ref">@6838</span></td></tr>
+<tr><th>간접 인용</th><td>필요한 부분을 풀어 전함. 원래 표현이 어느 정도 살아 있다.<span class="ref">@7045</span></td></tr>
+<tr><th>에코</th><td>다른 표현을 써도 누구나 그 말을 떠올리는 것. 옅은 에코는 연구자도 찾기 어렵다.<span class="ref">@7286</span></td></tr>
+</tbody></table></div>
+<ul>
+<li>산상수훈을 떠올리게 하지만 어휘가 같지 않음 → <span class="say">에코에 가깝죠 상기시켜주잖아요.</span><span class="ref">@7898</span></li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="sec3">
+  <div class="sh"><span class="sb">3</span><span class="st">야고보서 신학적 주제</span><div class="sl"></div></div>
+  <div class="oneline">시련과 유혹 · 위로부터 난 지혜 · 믿음과 행함 · 부와 가난.</div>
+<div class="card">
+<h3>(1) 시련과 유혹</h3>
+<div class="bq"><span class="ref">약 1:2-4 (개역개정)</span>내 형제들아 너희가 여러 가지 시험을 당하거든 온전히 기쁘게 여기라 이는 너희 믿음의 시련이 인내를 만들어 내는 줄 너희가 앎이라 인내를 온전히 이루라 이는 너희로 온전하고 구비하여 조금도 부족함이 없게 하려 함이라</div>
+<p><span class="b-ppt bdg">슬라이드</span> 이 구절의 "시험"은 πειρασμοῖς(trials), "시련"은 δοκίμιον(testing)입니다.</p>
+<ul>
+<li><span class="say">하나님은 시험을 주시지 않는대요.</span><span class="ref">@10941</span> 시험은 하나님이 주신 것을 넘어서려는 사람의 <b>욕심</b>에서 시작된다.<span class="ref">@10960</span></li>
+</ul>
+<div class="bq"><span class="ref">약 1:13-15 (개역개정)</span>사람이 시험을 받을 때에 내가 하나님께 시험을 받는다 하지 말지니 하나님은 악에게 시험을 받지도 아니하시고 친히 아무도 시험하지 아니하시느니라 오직 각 사람이 시험을 받는 것은 자기 욕심에 끌려 미혹됨이니 욕심이 잉태한즉 죄를 낳고 죄가 장성한즉 사망을 낳느니라</div>
+<ul>
+<li>유혹의 주범은 정욕(pleasure)과 경쟁심(selfish ambition)이지만, 유혹도 성도를 "온전하고 구비하게"(1:4) 하는 시련이 될 수 있다.<span class="ref">@12504</span></li>
+<li>교수가 잠언인지 전도서인지 확실치 않다며 소개한 말("앞일을 알지 못하게 하신 것이 은혜")<span class="ref">@12751</span> <span class="bdg b-sup">[보충]</span> 전도서 7:14입니다.
+<div class="bq"><span class="ref">전 7:14 (개역개정)</span>형통한 날에는 기뻐하고 곤고한 날에는 되돌아 보아라 이 두 가지를 하나님이 병행하게 하사 사람이 그의 장래 일을 능히 헤아려 알지 못하게 하셨느니라</div></li>
+</ul>
+</div>
+<div class="card">
+<h3>(2) 위로부터 난 지혜</h3>
+<div class="bq"><span class="ref">약 3:17 (개역개정)</span>오직 위로부터 난 지혜는 첫째 성결하고 다음에 화평하고 관용하고 양순하며 긍휼과 선한 열매가 가득하고 편견과 거짓이 없나니</div>
+<ul>
+<li>위로부터(하나님께로부터) 난 지혜는 윤리적이며, <b>하나님의 본성</b> 위에 서 있다:
+  <ul>
+  <li>후히 주시고 꾸짖지 않으심(1:5)</li>
+  <li>가난한 자들에게 호의를 베푸심(2:5)</li>
+  <li>교만한 자를 물리치시고 겸손한 자에게 은혜를 베푸심(4:6, 10)</li>
+  <li>착취당하고 억압받는 자들의 외침을 들으심(5:4)</li>
+  <li>병든 자를 치유하시고 죄를 용서하심(5:15)</li>
+  </ul> 하나님의 자녀들이 이 본성을 닮기를 원한다.<span class="ref">@13601</span></li>
+</ul>
+</div>
+<div class="card">
+<h3>(3) 믿음과 행함 — 바울과 야고보는 다투지 않는다</h3>
+<div class="bq"><span class="ref">약 2:14 (개역개정)</span>내 형제들아 만일 사람이 믿음이 있노라 하고 행함이 없으면 무슨 유익이 있으리요 그 믿음이 능히 자기를 구원하겠느냐</div>
+<div class="bq"><span class="ref">약 2:17 (개역개정)</span>이와 같이 행함이 없는 믿음은 그 자체가 죽은 것이라</div>
+<div class="bq"><span class="ref">약 2:26 (개역개정)</span>영혼 없는 몸이 죽은 것 같이 행함이 없는 믿음은 죽은 것이니라</div>
+<ul>
+<li>교회에서 바울(믿음)과 야고보(행함)를 싸움 붙이는 가르침이 있지만, <span class="say">친해요 서로요 안 싸워도 돼요. 같은 내용을 얘기하는 거거든요.</span><span class="ref">@21454</span></li>
+</ul>
+<div class="tw"><table>
+<caption>같은 아브라함, 다른 강조 (슬라이드 + 개역개정)</caption>
+<thead><tr><th>바울</th><th>야고보</th></tr></thead>
+<tbody><tr>
+<td>성경이 무엇을 말하느냐 아브라함이 하나님을 믿으매 그것이 그에게 의로 여겨진 바 되었느니라 <b>(롬 4:3, 개역개정)</b> — 슬라이드는 갈 3:6도 함께 표기</td>
+<td>우리 조상 아브라함이 그 아들 이삭을 제단에 바칠 때에 행함으로 의롭다 하심을 받은 것이 아니냐 네가 보거니와 믿음이 그의 행함과 함께 일하고 행함으로 믿음이 온전하게 되었느니라 이에 성경에 이른 바 아브라함이 하나님을 믿으니 이것을 의로 여기셨다는 말씀이 이루어졌고 그는 하나님의 벗이라 칭함을 받았나니 이로 보건대 사람이 행함으로 의롭다 하심을 받고 믿음으로만은 아니니라 <b>(약 2:21-24, 개역개정)</b></td>
+</tr>
+<tr><td>강조: 이방인 그리스도인 위에 유대인의 특권을 부각시키는 <b>할례와 다른 제의 규정은 필요 없다</b></td><td>강조: 하나님의 사람들에게 <b>선행</b>(good works)과 하나님께 대한 <b>순종</b>이 필요하다</td></tr>
+</tbody></table></div>
+<ul>
+<li>대상과 상황이 다르다. 바울 신학의 끝은 <b>선행</b>(자유로 자원해 참여) — 여기서 야고보와 만난다. 야고보의 선한 일은 율법이 아니라 차별하지 않고 하나님의 본성대로 사는 것.<span class="ref">@21926</span></li>
+<li>두 "행함"은 다른 이야기이니 에코처럼 느끼지 말 것. <span class="say">싸우는 게 아니에요.</span><span class="ref">@22509</span></li>
+<li><span class="say">마르틴 로서[?]는 실수를 한 거죠.</span><span class="ref">@22545</span> (마르틴 루터) — 야고보서를 뒤로 밀어 놓았다고 전해 들었다며, 모든 신약은 <b>복음</b>으로 연결되어 있다고 했습니다.</li>
+</ul>
+</div>
+<div class="card">
+<h3>(4) 부와 가난</h3>
+<div class="bq"><span class="ref">약 1:10-11 (개역개정)</span>부한 자는 자기의 낮아짐을 자랑할지니 이는 그가 풀의 꽃과 같이 지나감이라 해가 돋고 뜨거운 바람이 불어 풀을 말리면 꽃이 떨어져 그 모양의 아름다움이 없어지나니 부한 자도 그 행하는 일에 이와 같이 쇠잔하리라</div>
+<ul>
+<li>부한 자는 <b>자기의 낮아짐을 자랑</b>하고, 쌓기보다 궁핍한 이를 돌보는 데 쓴다.<span class="ref">@22934</span></li>
+</ul>
+<div class="bq"><span class="ref">약 4:13-15 (개역개정)</span>들으라 너희 중에 말하기를 오늘이나 내일이나 우리가 어떤 도시에 가서 거기서 일 년을 머물며 장사하여 이익을 보리라 하는 자들아 내일 일을 너희가 알지 못하는도다 너희 생명이 무엇이냐 너희는 잠깐 보이다가 없어지는 안개니라 너희가 도리어 말하기를 주의 뜻이면 우리가 살기도 하고 이것이나 저것을 하리라 할 것이거늘</div>
+<ul>
+<li>여기 사람은 <span class="say">엄청 부가 있는 사람이에요.</span><span class="ref">@23327</span> — 다른 도시에서 1년을 머물 수 있는데도 더 늘리려 한다.<span class="ref">@23348</span> <span class="bdg b-sup">[보충]</span> 교수는 "3장 13절 15절"이라 했으나 4:13-15입니다.</li>
+<li>생명은 안개 같으니 "주의 뜻이면"이라 말하라 → 겸손. 교수는 "God 윌링"을 늘 붙이는 친구를 예로 들었습니다.<span class="ref">@24572</span></li>
+<li>교수의 강조: 야고보는 나눔을 강요하지 않는다 — 가진 것은 <b>선물</b>이고 <b>자원해서</b> 나누는 것.<span class="ref">@24870</span></li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="sec4">
+  <div class="sh"><span class="sb">4</span><span class="st">야고보서 결론</span><div class="sl"></div></div>
+  <div class="oneline">최고의 이상을 붙들면서도 현실에 발을 딛는다 — "우리가 다 실수가 많으니".</div>
+<div class="card">
+<ul>
+<li>슬라이드: 야고보서는 최고의 이상(the highest of ideals)을 옹호하면서도 현실을 붙잡는다(keep its feet on the ground). 교수: 그 이상이 <b>현실 위에서 이루어지기를</b> 원한다.<span class="ref">@25452</span></li>
+<li>유혹을 이기라고 권하고 죄가 사망을 낳는다고 선언하지만(1:14-15), "우리가 다 실수가 많다"(3:2)는 것도 인정한다. 교수: <span class="say">위로가 되죠. 위로가 돼요.</span><span class="ref">@25530</span></li>
+</ul>
+<div class="bq"><span class="ref">약 3:2 (개역개정)</span>우리가 다 실수가 많으니 만일 말에 실수가 없는 자라면 곧 온전한 사람이라 능히 온 몸도 굴레 씌우리라</div>
+<ul>
+<li>죄를 서로 고백하고(5:16) 기도를 부탁하며(5:15), 서로 바른 길로 돌아오게 돕는다(5:19-20).</li>
+</ul>
+<div class="bq"><span class="ref">약 5:16 (개역개정)</span>그러므로 너희 죄를 서로 고백하며 병이 낫기를 위하여 서로 기도하라 의인의 간구는 역사하는 힘이 큼이니라</div>
+<ul>
+<li><b>디다케</b>(Didache): <span class="say">디닫게[?]라는 문서가 있어요. 제자들의 가르침을 모아놓은 글인데</span><span class="ref">@25720</span> (디다케) 슬라이드 인용: "네가 주님의 모든 멍에를 질 수 있다면 완전한 사람일 것이다. 그러나 그렇게 할 수 없다면 네가 할 수 있는 만큼 최선을 다 하라"(Didache 6:2).</li>
+<li>교수의 이해: 신약 저자들이 말하는 것은 <b>가치관</b>, 곧 인생의 방향이다. 늘 그렇게 살 수 있다는 전제가 아니다. 어디에 있든 그 방향으로 계속 걷는 것이며, 완벽해지는 것과는 관계가 없다.<span class="ref">@26043</span></li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="sec5">
+  <div class="sh"><span class="sb">5</span><span class="st">베드로전서 (Πετρου Επιστολη Πρωτη) — 저자·수신자·배경</span><div class="sl"></div></div>
+  <div class="oneline">로마("바벨론")에 있는 사도 베드로가 믿음 때문에 고난받는 소아시아 다섯 지역의 이방인 성도들에게 보낸 회람 서신.</div>
+<div class="card">
+<h3>이름과 수신자</h3>
+<ul>
+<li>저자: 본문에서 "예수 그리스도의 사도 베드로"라고 밝힌다. 독자: 소아시아 다섯 지역의 "흩어진 나그네" — 여러 공동체에 보낸 <b>회람 서신</b>.<span class="ref">@27204</span></li>
+</ul>
+<div class="bq"><span class="ref">벧전 1:1-2 (개역개정)</span>예수 그리스도의 사도 베드로는 본도, 갈라디아, 갑바도기아, 아시아와 비두니아에 흩어진 나그네 곧 하나님 아버지의 미리 아심을 따라 성령이 거룩하게 하심으로 순종함과 예수 그리스도의 피 뿌림을 얻기 위하여 택하심을 받은 자들에게 편지하노니 은혜와 평강이 너희에게 더욱 많을지어다</div>
+<ul>
+<li>"흩어진 나그네"는 원래 팔레스타인 밖의 유대인(디아스포라)을 가리키는 말이지만(약 1:1), 베드로는 이 말을 <b>이방인 성도</b>에게 은유적으로 쓴다.<span class="ref">@27424</span></li>
+<li>교수는 지도로 다섯 지역을 짚으며 <b>소아시아 전체</b>에 보냈다고 했고, 이런 편지는 여러 통을 써서 돌려 보았을 것이라고 했습니다.<span class="ref">@28609</span></li>
+</ul>
+</div>
+<div class="card">
+<h3>쓴 동기 — 은혜에 굳게 서라 · 반복되는 고난</h3>
+<div class="bq"><span class="ref">벧전 5:12 (개역개정)</span>내가 신실한 형제로 아는 실루아노로 말미암아 너희에게 간단히 써서 권하고 이것이 하나님의 참된 은혜임을 증언하노니 너희는 이 은혜에 굳게 서라</div>
+<ul>
+<li>주된 동기는 5:12에 분명히 적혀 있다: 독자를 격려하고 "하나님의 참된 은혜"를 증언해 그 은혜에 굳게 서게 하는 것.<span class="ref">@27592</span></li>
+<li>그 밖에 <b>고난</b>이 반복해서 나온다. 고난받는 이유를 묻자 학생 답으로 "세상에 속하지 않았기 때문"이 나왔고, 교수는 그 내용이 뒤에서 소개된다고 했습니다.<span class="ref">@27766</span></li>
+</ul>
+</div>
+<div class="card">
+<h3>역사적 배경</h3>
+<ul>
+<li>베드로는 자신을 <b>장로</b>(교회를 지혜롭게 이끄는 사람)로 소개한다(5:1).<span class="ref">@29243</span></li>
+</ul>
+<div class="bq"><span class="ref">벧전 5:13 (개역개정)</span>택하심을 함께 받은 바벨론에 있는 교회가 너희에게 문안하고 내 아들 마가도 그리하느니라</div>
+<ul>
+<li><b>바벨론 = 로마</b>: 옛 바벨론이 이스라엘을 멸망시켰듯 로마가 같은 일을 하고 있으므로, 이스라엘 배경을 공유한 사람은 즉시 알아들었다. 요한계시록도 로마를 바벨론이라고 부른다.<span class="ref">@29413</span></li>
+<li>이 지역에 복음이 들어간 경로는 알 수 없고, 오히려 행 16:7은 비두니아 전도를 막으셨다고 한다. 그래도 서신 당시 이미 장로가 세워져 있었다.<span class="ref">@29816</span>
+<div class="bq"><span class="ref">행 16:7 (개역개정)</span>무시아 앞에 이르러 비두니아로 가고자 애쓰되 예수의 영이 허락하지 아니하시는지라</div></li>
+<li>초기 교회의 주도적 인물, "교회의 기둥"(슬라이드: 고전 9:5; 갈 2:9).<span class="ref">@30071</span></li>
+</ul>
+</div>
+<div class="card">
+<h3>베드로의 순교 전승</h3>
+<ul>
+<li>기독교 전승: 베드로는 로마에서 네로 치하에 순교했고, 십자가에 <b>거꾸로</b> 달렸다고 전해진다(슬라이드).</li>
+<li>로마의 감독 <b>클레멘트</b>의 서신(약 96년경, 슬라이드): 베드로가 여러 번 굴하지 않고 예수를 증언한 뒤 "마땅히 들어가야 할 영광의 자리로 들어갔다"(클레멘트 1서 5:2-4). 교수: 영광스럽게 죽었다는 뜻이지만, <span class="say">그런데 십자가 얘기는 없어요.</span><span class="ref">@30234</span></li>
+<li><span class="b-ppt bdg">슬라이드</span> 약 100년 뒤 터툴리안은 사도들을 죽인 책임이 네로에게 있다고 썼다(Scorpiace 15).</li>
+<li>거꾸로 달린 이야기는 <b>베드로행전</b>(2세기 위경, "상상력이 풍부한 작품")에서 나왔지만, <b>요세푸스</b>(<span class="say">유세프스[?]라고 하는 사람이</span><span class="ref">@30275</span>)가 죄인을 늘 바르게만 못 박지 않았다고 기록하므로 사람들이 전한 사실일 가능성이 크다(Powell).<span class="ref">@31499</span></li>
+<li>외경·위경은 연구를 위해 읽어도 된다. 정경 목록도 시대·지역마다 달랐다(베드로후서·요한계시록 등). <span class="say">관찰자로 보세요. 판단하지 마시고</span><span class="ref">@31213</span></li>
+</ul>
+</div>
+<div class="card">
+<h3>바울의 동료 두 사람 · 통합된 믿음</h3>
+<ul>
+<li><b>실루아노</b>: 이 서신을 여러 교회에 전달한 사람으로 보인다(5:12, 슬라이드).</li>
+<li><b>마가</b>: 베드로의 "아들"(5:13), 요한 마가, 바나바의 친척(골 4:10) — 2차 전도여행 때 바울과 바나바가 다툰 그 마가.<span class="ref">@31995</span></li>
+<li>바울과 베드로는 소식을 나눈 것으로 보이나, 시점 문제는 <span class="say">그건 더블 체크가 좀 필요하긴 합니다.</span><span class="ref">@32300</span></li>
+<li>Powell: 거의 매 절이 다른 신약 문헌과 비슷 → <b>통합된 믿음</b>(integrated faith), 독특함이 없다는 뜻도 됨. 교수: <span class="say">저는 온전히 동의하기는 힘들어요. 왜냐하면 베드로만이 하고 싶은 말이 있거든요.</span><span class="ref">@32519</span></li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="sec6">
+  <div class="sh"><span class="sb">6</span><span class="st">베드로전서 신학적 주제</span><div class="sl"></div></div>
+  <div class="oneline">그리스도를 위한 고난 · 새 이스라엘이자 흩어진 나그네 · 플리니의 편지(후기).</div>
+<div class="card">
+<h3>(1) 그리스도를 위한 고난</h3>
+<ul>
+<li>두 가지: ① <b>언어 폭력</b>(verbal abuse) — 악을 행하는 자라는 비방(2:12), 그리스도의 이름으로 받는 모욕(4:14). 교수의 강조: <span class="say">여기서 관심 가져야 될 것은 이 언어적 폭력을 구사하는 가장 먼저 사람이 가족이에요.</span><span class="ref">@32624</span> ② 신체적 고난 — 예: 옳은 일을 하다 주인에게 매를 맞는 그리스도인 노예(2:18-20, 슬라이드).</li>
+<li>심각한 정도: "불 시험"(4:12)이라 부를 만큼.</li>
+</ul>
+<div class="bq"><span class="ref">벧전 4:12 (개역개정)</span>사랑하는 자들아 너희를 연단하려고 오는 불 시험을 이상한 일 당하는 것 같이 이상히 여기지 말고</div>
+<ul>
+<li>두 조언: ① 서로 돕는 <b>대안 공동체·대안 가정</b>("하나님의 집", 4:17) ② 바깥사람에게 정중히 대해 악담이 거짓임을 삶으로 보이기(2:15-16) — 그리고 이유를 묻는 자에게 대답할 준비(3:15).<span class="ref">@32784</span></li>
+</ul>
+<div class="bq"><span class="ref">벧전 3:15 (개역개정)</span>너희 마음에 그리스도를 주로 삼아 거룩하게 하고 너희 속에 있는 소망에 관한 이유를 묻는 자에게는 대답할 것을 항상 준비하되 온유와 두려움으로 하고</div>
+</div>
+<div class="card">
+<h3>(2) 새 이스라엘로서의 그리스도인 <span class="b-ppt bdg">슬라이드</span></h3>
+<div class="bq"><span class="ref">벧전 2:9 (개역개정)</span>그러나 너희는 택하신 족속이요 왕 같은 제사장들이요 거룩한 나라요 그의 소유가 된 백성이니 이는 너희를 어두운 데서 불러 내어 그의 기이한 빛에 들어가게 하신 이의 아름다운 덕을 선포하게 하려 하심이라</div>
+<ul>
+<li>이스라엘의 용어로 그리스도인을 묘사 — 강조점은 이스라엘의 폐지가 아니라 이방인의 <b>가입</b>(accession).<span class="ref">@33018</span></li>
+<li>동시에 "흩어진 나그네": 주된 위험은 주변과의 <b>동화</b>, 본향 귀환은 시련을 수반한 믿음의 여정.</li>
+</ul>
+</div>
+<div class="card">
+<h3>(3) 후기 — 플리니가 트라얀 황제에게 보낸 편지 (성경 밖 역사 자료)</h3>
+<ul>
+<li>약 112년, 총독 <b>소 플리니</b>(Pliny the Younger)가 트라얀(Trajan) 황제에게 기독교 상황을 보고.<span class="ref">@33144</span> <span class="bdg b-sup">[보충]</span> 슬라이드의 "비시디아"(녹취 <span class="say">비시리아[?] 총독</span><span class="ref">@33131</span>)는 "비두니아"의 오기로 보입니다 — 벧전 1:1에 비시디아는 없고, 소 플리니는 비두니아-본도 속주의 총독입니다.</li>
+<li>편지 내용(슬라이드): "모든 연령층과 각 계층의 수많은 사람들이 남녀를 가리지 않고" 기독교와 연관되었고, "이 미신이 도시뿐만 아니라 지방의 마을과 농장에까지 전염병처럼 퍼졌다".</li>
+<li>교수: 농촌까지 퍼졌다는 것은 그리스도인들이 신실하게 살았다는 뜻. <span class="say">그리스도인들이 신실하게 살아가는 때 꼭 찾아오는 게 로마의 관심이에요.</span><span class="ref">@33710</span> 선을 넘으면 로마는 힘으로 제어했다.<span class="ref">@33791</span></li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="sec7">
+  <div class="sh"><span class="sb">7</span><span class="st">베드로후서 (Πετρου Επιστολη Δευτερα)</span><div class="sl"></div></div>
+  <div class="oneline">위명성이 가장 강하게 거론되는 서신, 유다서를 많이 차용, 유대 유언 형식, 재림 지연에 대한 대답, 선언보다 설득.</div>
+<div class="card">
+<h3>유다서 차용 · 위명성</h3>
+<ul>
+<li>예수님의 형제 유다가 쓴 유다서(총 25절) 가운데 약 <b>19절</b>이 베드로후서에 조금씩 바뀌어 들어 있다(슬라이드: Powell). 이상한 일이 아니다 — 인용(모방)은 <b>인정·받아들임</b>의 다른 표현, 곧 찬사(flattery)였다.<span class="ref">@34486</span></li>
+<li><b>위명성</b>이 가장 짙은 서신: 3세기까지 문서에 언급되지 않음.<span class="ref">@34351</span></li>
+<li>교수의 입장: <span class="say">베드로가 친필로 안 썼어도 저는 베드로가 썼다고 생각해요.</span><span class="ref">@34699</span> 이것이 이해되면 위명성을 이해한 것이다.</li>
+</ul>
+</div>
+<div class="card">
+<h3>유대 유언서의 네 요소</h3>
+<p>편지 형식처럼 유대인 유서의 형식이 보인다(Powell).<span class="ref">@35086</span></p>
+<div class="tw"><table>
+<caption>베드로후서에 보이는 유대 유언서 요소 (슬라이드)</caption>
+<thead><tr><th>#</th><th>요소</th><th>베드로후서</th></tr></thead>
+<tbody>
+<tr><th>1</th><td>신앙의 영웅적 인물이 자기 가르침·사상을 요약함</td><td>1:3-11</td></tr>
+<tr><th>2</th><td>자기 죽음이 가까이 왔음을 선언함</td><td>1:14</td></tr>
+<tr><th>3</th><td>죽은 뒤 유언의 메시지를 기억하라고 권면함</td><td>1:12-13, 15</td></tr>
+<tr><th>4</th><td>독자에게 현실이 될 상황을 자기 사후의 일로 예고하고, 그 상황에서 교훈을 어떻게 적용할지 권면함</td><td>2:1-3; 3:1-4</td></tr>
+</tbody></table></div>
+</div>
+<div class="card">
+<h3>가장 나중에 기록된 책? — 바울서신과 "다른 성경"</h3>
+<ul>
+<li>다수 학자: 신약에서 가장 늦은 책 — 수집된 바울서신이 성경으로(as scripture) 읽히고 오해됨을 암시(3:15-16).<span class="ref">@35351</span> <span class="b-ppt bdg">슬라이드</span> 2세기 기록설.</li>
+</ul>
+<div class="bq"><span class="ref">벧후 3:15-16 (개역개정)</span>또 우리 주의 오래 참으심이 구원이 될 줄로 여기라 우리가 사랑하는 형제 바울도 그 받은 지혜대로 너희에게 이같이 썼고 또 그 모든 편지에도 이런 일에 관하여 말하였으되 그 중에 알기 어려운 것이 더러 있으니 무식한 자들과 굳세지 못한 자들이 다른 성경과 같이 그것도 억지로 풀다가 스스로 멸망에 이르느니라</div>
+<div class="tw"><table>
+<caption>3:16 "다른 성경과 같이"의 두 가지 해석 (교수 설명)</caption>
+<thead><tr><th>해석</th><th>내용</th></tr></thead>
+<tbody>
+<tr><th>①</th><td>바울 편지를 이미 <b>성경으로</b> 인식했기 때문에 어려운 곳을 함부로 풀지 말라는 뜻</td></tr>
+<tr><th>② (교재의 견해 · 교수도 이쪽)</th><td>성경을 다룰 때 조심하듯 <b>바울서신도</b> 풀리지 않는 곳이 있으면 조심하라는 뜻. 이 시기는 공동체 읽기로 많이 인정받았지만 "바울서신은 성경"이라고 하기는 아직 이르다.<span class="ref">@35645</span></td></tr>
+</tbody></table></div>
+</div>
+<div class="card">
+<h3>신학적 주제 (1) 파루시아의 지연</h3>
+<div class="bq"><span class="ref">벧후 3:3-4 (개역개정)</span>먼저 이것을 알지니 말세에 조롱하는 자들이 와서 자기의 정욕을 따라 행하며 조롱하여 이르되 주께서 강림하신다는 약속이 어디 있느냐 조상들이 잔 후로부터 만물이 처음 창조될 때와 같이 그냥 있다 하니</div>
+<p>세 가지 대답:<span class="ref">@36059</span></p>
+<ul>
+<li>① 재림 약속은 신화가 아니라 실제 경험에 근거한다 — 베드로가 본 <b>변화산</b> 사건은 파루시아의 시연(preview)이다(1:16-18).<span class="ref">@36256</span></li>
+<li>② 더디게 보여도 주께는 하루가 천 년 같고 천 년이 하루 같다(3:8).
+<div class="bq"><span class="ref">벧후 3:8 (개역개정)</span>사랑하는 자들아 주께는 하루가 천 년 같고 천 년이 하루 같다는 이 한 가지를 잊지 말라</div></li>
+<li>③ 아직 오지 않으신 이유는 <b>하나님의 자비</b> — 더 많은 사람에게 회개할 기회를 주시려는 것(3:9).<span class="ref">@36404</span>
+<div class="bq"><span class="ref">벧후 3:9 (개역개정)</span>주의 약속은 어떤 이들이 더디다고 생각하는 것 같이 더딘 것이 아니라 오직 주께서는 너희를 대하여 오래 참으사 아무도 멸망하지 아니하고 다 회개하기에 이르기를 원하시느니라</div></li>
+<li>교수: 바울과 결이 같다(데살로니가서의 재림 이슈).<span class="ref">@36494</span></li>
+</ul>
+</div>
+<div class="card">
+<h3>신학적 주제 (2) 심판의 확실성</h3>
+<ul>
+<li>하나님은 홍수 때 물로 한 번 세상을 멸하셨고(2:5; 3:5-6), 이번에는 <b>불</b>로 임한다(3:7, 10-12). 그 뒤 새 하늘과 새 땅의 재창조(3:13; 참조 계 21:1).<span class="ref">@36574</span></li>
+</ul>
+<div class="bq"><span class="ref">벧후 3:13 (개역개정)</span>우리는 그의 약속대로 의가 있는 곳인 새 하늘과 새 땅을 바라보도다</div>
+</div>
+<div class="card">
+<h3>베드로후서 결론 — 선언이 아니라 설득</h3>
+<ul>
+<li>저자는 공식적·권위적 선언으로 잘못된 선생들을 침묵시키지 않고 <b>청중에게 호소</b>한다. 이 시점의 교회에서 정통(orthodoxy)의 유지는 선언(pronouncement)보다 <b>설득</b>(persuasion)의 문제였다.<span class="ref">@36665</span></li>
+<li>교수의 대비: 갈라디아서에서 바울은 잘못 가르치는 사람들이 들으라고 "저주를 받을지어다"(아나테마)를 두 번 말한다(갈 1:8-9) — 침묵시키는 방식이다.<span class="ref">@36798</span> 그러나 베드로후서는 그 사람들이 아니라 청중에게 돌아서서 설명하고 설득한다. <span class="bdg b-sup">[보충]</span> 녹취에서 교수는 이 대목을 <span class="say">근데 베드로 전서는 그렇게 안 해요.</span><span class="ref">@36889</span>라고 말했으나, 문맥과 슬라이드("베드로후서_결론")로 보면 베드로후서를 가리킵니다.</li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="sec8">
+  <div class="sh"><span class="sb">8</span><span class="st">세 서신 비교표</span><div class="sl"></div></div>
+<div class="tw"><table>
+<caption>야고보서 · 베드로전서 · 베드로후서 (수업과 슬라이드 기준)</caption>
+<thead><tr><th></th><th>야고보서</th><th>베드로전서</th><th>베드로후서</th></tr></thead>
+<tbody>
+<tr><th>저자</th><td>예수님의 형제 야고보(의인 야고보, 예루살렘 교회 지도자)</td><td>사도 베드로("장로", 5:1)</td><td>베드로의 이름 — 위명성이 가장 강하게 거론됨(교수: 베드로가 썼다고 봄)</td></tr>
+<tr><th>수신자</th><td>"흩어져 있는 열두 지파"(1:1) — 문자적·은유적 의미 공존</td><td>소아시아 다섯 지역의 "흩어진 나그네"(1:1) — 이방인 성도, 회람 서신</td><td>수집된 바울서신을 아는 독자(3:15-16) — 수업에서 지역 언급 없음</td></tr>
+<tr><th>장소·시기</th><td>수업에서 언급 없음</td><td>로마("바벨론", 5:13)</td><td>신약에서 가장 늦은 책으로 보는 학자 다수, 2세기설</td></tr>
+<tr><th>형식·특징</th><td>1:1 외에는 편지 형식이 거의 없음 · 지혜문학·디아트리베·예수 말씀의 에코</td><td>회람 서신 · 실루아노·마가 · 다른 신약 문헌과 유사(통합된 믿음)</td><td>유다서 25절 중 약 19절 차용 · 유대 유언서 형식</td></tr>
+<tr><th>핵심 주제</th><td>시련과 유혹 · 위로부터 난 지혜 · 믿음과 행함 · 부와 가난</td><td>그리스도를 위한 고난 · 새 이스라엘/흩어진 나그네</td><td>파루시아의 지연 · 심판의 확실성</td></tr>
+</tbody></table></div>
+</div>
+
+<div class="sec" id="sec9">
+  <div class="sh"><span class="sb">9</span><span class="st">유다서</span><div class="sl"></div></div>
+<div class="card"><p>유다서는 다음 시간에 다룰 예정입니다.</p></div>
+</div>
+
+<div class="verify" id="src">
+  <h3>[?] 목록과 출처</h3>
+  <h4>음성 인식 오류로 보이는 낱말 (녹취 위치 순)</h4>
+  <ul>
+<li><span class="ref">@41</span> "야구보" → 야고보 (녹취 전체에서 반복: 야구보·야구부·야구고·야부 등)</li>
+<li><span class="ref">@1858</span> "잠원" → 잠언 ("잠원도 있고"), 같은 문장의 "욕기" = 욥기</li>
+<li><span class="ref">@3361</span> "집해서" → 집회서</li>
+<li><span class="ref">@6411</span> "디아드리베" → 디아트리베</li>
+<li><span class="ref">@15909</span> "세 개명" → 새 계명</li>
+<li><span class="ref">@20185</span> "사지선 다영" → 사지선다형</li>
+<li><span class="ref">@20300</span> "필립포소" → 빌립보서</li>
+<li><span class="ref">@20531</span> "계략" → 개략으로 보임</li>
+<li><span class="ref">@22545</span> "마르틴 로서" → 마르틴 루터</li>
+<li><span class="ref">@25720</span> "디닫게" → 디다케</li>
+<li><span class="ref">@30275</span> "유세프스" → 요세푸스 (뒤에서는 "요셉프스")</li>
+<li><span class="ref">@33131</span> "비시리아" → 슬라이드 "비시디아"; 벧전 1:1 지명으로는 비두니아 (6절 [보충])</li>
+<li><span class="ref">@34282</span> "미명성" → 위명성</li>
+<li><span class="ref">@37096</span> "유다수 할까요" → 유다서</li>
+  </ul>
+  <h4>출처</h4>
+  <div class="row"><span class="stat"><b>녹취:</b> 261130_신약성서2.txt</span><span class="stat"><b>슬라이드:</b> 12주차 야고보서.pdf · 13주차 베드로서 유다서.pdf p.1-23 (= 12주차 베드로전후서.pdf)</span><span class="stat"><b>성경:</b> 개역개정</span></div>
+</div>
+<div class="foot">신약성서 II 13주차(11/30) · 녹취와 강의자료(12주차 야고보서.pdf · 13주차 베드로서 유다서.pdf) 기반</div>
+</div>
+</body>
+</html>
