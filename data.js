@@ -801,7 +801,9 @@ const SITE_DATA = {
             { week: 13, title: "제12과 스가랴서 — 성전 재건에서 하나님 나라의 완성으로", date: "2026.11.23", files: [
             { type: "notes", label: "강의노트", href: "output/2026-2/prophet/week13.html" }
           ] },
-            { week: 14, title: "", date: "", files: [] },
+            { week: 14, title: "제13과 말라기 — 언약에 신실하고 여호와의 날을 준비하라", date: "2026.12.01", files: [
+            { type: "notes", label: "강의노트", href: "output/2026-2/prophet/week14.html" }
+          ] },
             { week: 15, title: "", date: "", files: [] }
           ]
         }

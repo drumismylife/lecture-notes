@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>제13과 말라기 — 언약에 신실하고 여호와의 날을 준비하라</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600;700&family=Crimson+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#180a10; --card:#241018; --subcard:#2e1620; --crimson:#c05070; --crimson2:#d4788f;
+  --violet:#9b5a8a; --exam:#c96b5a; --exam-bg:#2d1a16; --gold:#c9a84c; --teal:#6ab8c8;
+  --text:#f0e5ea; --muted:#a0808f; --border:#3a1d28; --judgment:#8a3a3a; --restoration:#5a8a6b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR',-apple-system,sans-serif;font-size:15px;line-height:1.78;-webkit-text-size-adjust:100%}
+.wrap{max-width:900px;margin:0 auto;padding:24px 18px 80px}
+
+.hdr{text-align:center;padding:32px 18px 26px;border:1px solid var(--border);border-radius:16px;background:linear-gradient(150deg,#12060a,#1c0c14 60%,#2a1220)}
+.eye{font-size:11.5px;font-weight:600;letter-spacing:.1em;color:var(--gold);margin-bottom:10px}
+.hdr h1{font-family:'Noto Serif KR',serif;font-size:1.5rem;font-weight:700;line-height:1.3}
+.hdr .prof{color:var(--muted);font-size:13px;margin-top:8px}
+
+.intro{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:10px;padding:15px 17px;margin:16px 0 6px;font-size:13.5px;color:var(--muted)}
+.intro b{color:var(--text)}
+
+.toc{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 24px}
+.toc a{font-size:12px;color:var(--muted);border:1px solid var(--border);border-radius:20px;padding:5px 12px;text-decoration:none;transition:.15s}
+.toc a:hover{color:var(--text);border-color:var(--gold);background:var(--subcard)}
+
+.part-div{margin:40px 0 8px;text-align:center}
+.part-div span{display:inline-block;font-family:'Noto Serif KR',serif;font-size:1rem;font-weight:700;color:var(--gold);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:9px 20px;letter-spacing:.03em}
+
+.sec{margin:24px 0}
+.sh{display:flex;align-items:center;gap:11px;margin:0 0 13px}
+.sb{font-size:11px;font-weight:700;letter-spacing:.06em;color:#180a10;background:var(--gold);padding:3px 9px;border-radius:4px;white-space:nowrap}
+.st{font-size:1.06rem;font-weight:700;color:var(--text)}
+.sl{flex:1;height:1px;background:linear-gradient(to right,var(--border),transparent)}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:11px;padding:15px 17px;margin:11px 0}
+.card h3{font-size:14px;color:var(--gold);margin-bottom:8px;font-weight:700}
+.card p{font-size:13.5px;color:var(--muted);margin:5px 0}
+.card ul{margin:6px 0 4px 18px}
+.card ol{margin:6px 0 4px 18px}
+.card li{font-size:13.5px;color:var(--muted);margin:4px 0}
+.card b{color:var(--text)}
+
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:9px;margin:10px 0}
+table{border-collapse:collapse;width:100%;min-width:360px;font-size:13.5px}
+caption{caption-side:top;text-align:left;font-size:12.5px;color:var(--muted);padding:7px 10px;background:var(--subcard)}
+th,td{padding:7px 11px;border:1px solid var(--border);text-align:left;vertical-align:top}
+thead th{background:var(--subcard);color:var(--gold);font-size:12.5px}
+tbody th{background:#1c0e14;color:var(--muted);font-weight:500;font-size:12.5px;white-space:nowrap}
+tr:hover td{background:rgba(192,80,112,.06)}
+
+.bdg{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:4px;vertical-align:middle;margin-left:4px}
+.b-exam{background:rgba(201,107,90,.16);color:var(--exam);border:1px solid rgba(201,107,90,.45)}
+.b-sup{background:rgba(106,184,200,.15);color:var(--teal);border:1px solid rgba(106,184,200,.4)}
+.b-add{background:rgba(155,90,138,.18);color:var(--crimson2);border:1px solid rgba(155,90,138,.45)}
+
+.emph{background:linear-gradient(180deg,rgba(201,107,90,.08),transparent);border:1px solid rgba(201,107,90,.3);border-left:3px solid var(--exam);border-radius:10px;padding:13px 16px;margin:11px 0}
+.emph h3{color:var(--exam);font-size:13.5px;font-weight:700;margin-bottom:6px}
+.emph p,.emph li{font-size:13px;color:var(--muted)}
+.emph b{color:var(--text)}
+
+.sup{background:rgba(106,184,200,.06);border:1px dashed rgba(106,184,200,.4);border-radius:9px;padding:11px 15px;margin:10px 0;font-size:12.5px;color:var(--muted)}
+.sup .tag{color:var(--teal);font-weight:700}
+
+.vq,.say{color:var(--crimson2);font-style:italic}
+.bq{color:var(--crimson2);font-size:13px;margin:6px 0 6px 6px;padding-left:10px;border-left:2px solid var(--border)}
+.emph ol{margin:6px 0 4px 20px}
+.asr{color:var(--muted);border-bottom:1px dotted var(--muted);font-size:12.5px}
+
+.sum{background:linear-gradient(180deg,rgba(201,168,76,.08),transparent);border:1px solid rgba(201,168,76,.35);border-left:3px solid var(--gold);border-radius:10px;padding:14px 17px;margin:16px 0 8px;font-size:13.5px}
+.sum h3{color:var(--gold);font-size:14px;margin-bottom:6px}
+.sum p{color:var(--text);margin:5px 0}
+.sum .mini{color:var(--muted);font-size:12.5px}
+
+.verify{background:var(--subcard);border:1px solid var(--border);border-radius:11px;padding:16px 18px;margin-top:30px;font-size:13px;color:var(--muted)}
+.verify h3{color:var(--text);font-size:14px;margin-bottom:8px}
+.verify .row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.verify .stat{font-size:11.5px;padding:3px 10px;border-radius:14px;border:1px solid var(--border)}
+.verify ul{margin:8px 0 0 18px;font-size:12.5px}
+.verify p{margin:6px 0}
+
+.foot{text-align:center;color:var(--muted);font-size:11.5px;margin-top:32px;padding-top:14px;border-top:1px solid var(--border)}
+@media(max-width:560px){.wrap{padding:16px 12px 60px}.hdr h1{font-size:1.28rem}}
+</style>
+
+<style id="lnotes-back-btn-style">
+#lnotes-back-btn {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: rgba(20, 20, 28, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(180, 140, 60, 0.35);
+  border-radius: 20px;
+  color: #c9a84c;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+  cursor: pointer;
+}
+#lnotes-back-btn:hover {
+  background: rgba(30, 28, 20, 0.95);
+  border-color: rgba(180, 140, 60, 0.7);
+  transform: translateX(-2px);
+}
+#lnotes-back-btn svg {
+  flex-shrink: 0;
+}
+@media (max-width: 600px) {
+  #lnotes-back-btn {
+    top: 10px;
+    left: 10px;
+    padding: 7px 11px;
+    font-size: 12px;
+  }
+}
+</style>
+</head>
+<body><a id="lnotes-back-btn" href="../../../index.html">
+  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M9 2L4 7L9 12" stroke="#c9a84c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  강의 목록
+</a>
+
+<div class="wrap">
+
+<div class="hdr">
+  <div class="eye">예언문학연구입문 · 14주차 · 2026학년도 2학기</div>
+  <h1>제13과 말라기 — 언약에 신실하고 여호와의 날을 준비하라</h1>
+  <div class="prof">담당 오성호 교수 · 100% 영상강의(Panopto) · 말라기 1of2 · 2of2</div>
+</div>
+
+<div class="intro">
+  14주차 두 영상(<b>1of2·2of2</b>, LMS 제목 ‘제13과 말라기_1/2’·‘_2/2’)의 자막과 강의안(1주차 ‘전체’ 파일 중 말라기 부분)으로 정리했습니다. 이번 주차용 새 강의안은 없습니다. 1of2는 말라기서의 주제·정경적 위치·배경·저자·문학 양식과 여섯 논쟁 가운데 셋째 논쟁까지, 2of2는 넷째 논쟁부터 이어지고 신학적 쟁점·메시지와 학개·스가랴·말라기 종합으로 끝납니다. 성경 구절 블록은 개역개정 본문이며, 큰따옴표(‘ ’)는 교수님 말씀(자막)을 그대로 옮긴 것입니다. 교수님이 <b>핵심·중요·기억·알아야·분명한 등의 말로 직접 짚은 곳</b>을 <span class="b-exam bdg">⭐ 교수 강조</span> 상자에 넣었습니다. 강의에서 ‘시험’은 십일조 본문(‘나를 시험하여’)에만 나오고 시험 안내로 쓰인 곳은 없으며, 기말고사 안내는 LMS 공지를 그대로 옮겨 따로 상자에 두었습니다. 자막 오인식 의심은 <span class="asr">[?]</span>, 교수 발언과 성경 본문·강의안이 다른 곳은 <span class="b-sup bdg">보충</span>, 강의안에서 가져온 내용은 <span class="b-add bdg">강의안</span>으로 표시했고 목록은 맨 아래에 있습니다. 자막의 ‘학계’·‘학교’·‘합계’·‘학예서’는 ‘학개’, ‘말라기 서예’는 ‘말라기서’의 오인식으로 읽었습니다.
+</div>
+
+<div class="emph" id="final">
+  <h3>📝 기말고사 안내 (LMS 과목공지 원문 그대로)</h3>
+  <p><b>예언문학연구입문 기말고사 안내</b><br>
+  작성자 : 오성호(신학과)  |  등록일 : 2026-11-30 16:03</p>
+  <p>- 포로후 선지서(학개, 스가랴, 말라기)에서 나옴(1문제). 세 선지서에 대해서 전체적으로 이해하시기 바람.<br>
+  - 오픈북, 성경, 참고자료. 단, AI는 활용할 수 없음.<br>
+  - 시험 기간은 1주일(7일) 중에 아무때나 볼 수 있음(12월10~16일). 시험시간 90분. </p>
+  <p style="margin-top:8px">LMS 강의수강 목록: <b>15주차 (학습기간: 26.12.10 ~ 26.12.16)</b> — 1회차·2회차 ‘기말고사’. 첨부파일 없음.</p>
+  <p>범위가 학개·스가랴·말라기 세 책 전체이므로, 세 책을 교수님이 한꺼번에 비교한 곳(아래 <a href="#compare" style="color:var(--gold)">말 I-3</a>과 <a href="#synth" style="color:var(--gold)">말 IV-9</a>)과 12주차(학개)·13주차(스가랴) 노트를 함께 보면 됩니다.</p>
+</div>
+<div class="emph">
+  <h3>⭐ 교수 강조 — 교수님이 직접 짚은 말 (강조어가 자막에 있는 곳만)</h3>
+  <ol>
+    <li>말라기의 신학적 강조점: <span class="say">“말라기에서 있어서의 신학적인 강조점은 하나님의 사랑입니다”</span> [1of2 48] — 특별히 언약적인 사랑 [1of2 48–50]</li>
+    <li><span class="say">“분명한 것은 1장 1절에서 말하는 말라기와 3장 1절에서 말하는 말라기, 나의 사자는 동일한 인물이 아니다”</span> [1of2 90] [1of2 90–94]</li>
+    <li><span class="say">“한마디로 정리를 하면 성전재건 이후에도 이스라엘은 언약을 어기는 공동체로 남아 있었다”</span> [1of2 130]</li>
+    <li>여섯 논쟁의 키워드(사랑·예배·혼인·공의·돌아오라·판단): <span class="say">“이 6개의 키워드, 6개의 질문과 논쟁을 통해서 이 말라기서가 구성되고 있다라는 것을 우리가 기억할 필요가 있습니다”</span> [1of2 169] [1of2 146–169]</li>
+    <li>셋째 논쟁(2:16) 두 해석의 <span class="say">“공통적인 핵심은 언약을 배반하고 배우자에게 불의를 행하는 그런 부분들에 대해서 하나님께서 지적을 하시고 책망을 하고 계시는 그런 부분”</span> [1of2 301]</li>
+    <li>이혼 본문의 주어 문제는 <span class="say">“크게 중요하지는 않고요”</span> [2of2 214] — <span class="say">“핵심은 결혼 언약의 배신과 불의에 대한 책망”</span> [2of2 215] [2of2 211–215]</li>
+    <li>십일조와 봉헌물은 <span class="say">“언약 공동체의 그 사회적인 측면을 유지하는 중요한 그런 수단”</span> [2of2 89] [2of2 86–89]</li>
+    <li>십일조와 신약: <span class="say">“중요한 것은 마태복음 23장 23절”</span> [2of2 224] — 예수님은 <span class="say">“버리지 말아야 한다라고 말씀을 하심으로써”</span> [2of2 235], <span class="say">“십일조는 예수님께서 인정하시는 신약의 제도라고 이야기를 할 수가 있다”</span> [2of2 234], <span class="say">“십일조 그 자체에 대해서 오늘날에도 교회의 의무다 라고 말할 수 있다”</span> [2of2 236] [2of2 224–236]</li>
+    <li>말라기의 마지막 결론(4:4–6): 모세 전통과 엘리야 전통이 결합되어 율법을 지키고 회개해야 한다는 것이 <span class="say">“분명한 메시지라고 볼 수가 있습니다”</span> [2of2 267] [2of2 266–267]</li>
+    <li><span class="say">“우리가 알아야 될 것은 어떤 외적인 종교적인 그 형식이나 틀, 이런 것들이 회복된다 할지라도 언약적인 신실함, 이것은 자동적으로 회복이 되지 않는다”</span> [2of2 303] [2of2 303–304]</li>
+    <li>신정론적 응답: <span class="say">“하나님은 불의를 방치하시는 것이 아니다. 반드시 갚으시는 분이시다”</span> [2of2 316] [2of2 315–316]</li>
+    <li><span class="say">“우리가 정리해야 되는 부분”</span> [2of2 317] — 말라기는 12선지서의 맨 마지막 책으로 12선지서를 결론짓고, 12선지서의 <span class="say">“그 중요한 종말론을 이루는 그러한 핵심적인 주제들”</span> [2of2 319]을 마무리한다 [2of2 317–319]</li>
+    <li>4:6 아버지들과 자녀들의 마음: <span class="say">“가정 안에서의 그 관계의 회복이 주님의 오심에 굉장히 중요한 결정적인 부분이다”</span> [2of2 348] [2of2 345–348]</li>
+    <li>말라기의 세 가지 교훈(변함없는 사랑 / 예배와 삶의 신실성 / 공의와 소망) — 공의로우신 하나님에 대한 소망을 <span class="say">“우리가 알아야 할 것입니다”</span> [2of2 354] [2of2 349–355]</li>
+    <li>세 책 종합: 학개는 <span class="say">“성전을 재건하기 위한 것이 핵심적인 메시지”</span> [2of2 357] · 스가랴의 ‘돌아오라/돌아가리라’는 <span class="say">“언약의 회복에 있어서 가장 결정적인 그런 핵심”</span> [2of2 362] [2of2 361–363]</li>
+  </ol>
+  <p style="margin-top:8px">강의 중 ‘시험’이라는 말은 말라기 3:10(‘나를 시험하여’) 해설에서만 나오고, 시험 안내로 말한 곳은 1of2·2of2 모두 없습니다.</p>
+</div>
+<div class="sum">
+  <h3>1쪽 요약 — 말라기서 <span style="font-size:11px;color:var(--muted)">(노트 정리용 압축 — 교수님이 ‘시험’을 언급한 것이 아님)</span></h3>
+  <p><b>1. 주제:</b> 성전이 이미 재건되고 예배가 재개되었는데도 왜 하나님의 공의가 이루어지지 않고 예배·결혼·사회 정의가 무너져 있는가. 외적인 종교 제도와 형식의 회복이 언약 공동체의 영적인 회복을 보장하지 않는다. [1of2 6–7, 60–62]</p>
+  <p><b>2. 위치:</b> 포로 후 선지서의 세 번째, 12선지서의 맨 마지막 책 → 12선지서의 결론, 후기 선지서 4권(이사야·예레미야·에스겔·12선지서) 전체를 마무리. 4:4–6은 율법(모세)과 선지자(엘리야) 전통을 잇는 결론. [1of2 3, 17–33]</p>
+  <p><b>3. 세 책 비교:</b> 학개 = 현재·성전을 재건하라 / 스가랴 = 미래·하나님께 돌아오고 거룩하라 / 말라기 = 다시 현재·언약에 신실하고 여호와의 날을 준비하라. 말라기의 신학적 강조점 = 하나님의 (언약적) 사랑. [1of2 5–6, 42–59]</p>
+  <p><b>4. 시대·저자:</b> 날짜 없음. 515년 성전 완공 이후, 페르시아의 예후드, 에스라·느헤미야와 비슷한 시기(전·동시대·후는 분별 불가). ‘말라기’ = 말라크 + 접미어 ‘나의’ = 나의 사자 → 이름인가 칭호인가; 보수적·전통적으로는 선지자 말라기. 1:1의 말라기와 3:1의 ‘나의 사자’는 동일 인물이 아니다. [1of2 71–111]</p>
+  <p><b>5. 세 위기:</b> 종교(예배의 위기) / 윤리(관계의 위기: 이혼, 거짓 맹세, 약자 압제) / 신앙(성전을 지었는데도 회복이 없어 하나님의 사랑과 공의를 의심). [1of2 112–130]</p>
+  <p><b>6. 양식:</b> 여섯 번의 논쟁(변론): 하나님의 선언·고발 → 백성의 반문(‘너희가 이르기를’) → 하나님의 반박·확증. 키워드: 사랑(1:2–5) · 예배(1:6–2:9) · 혼인(2:10–16) · 공의(2:17–3:5) · 돌아오라(3:6–12) · 판단(3:13–4:3). 1–3 = 공동체에 대한 고발(1:2–2:16), 4–6 = 하나님의 공의와 언약의 회복(2:17–4:3), 결론 4:4–6. [1of2 132–181]</p>
+  <p><b>7. 쟁점 7:</b> 선택과 사랑(모형론) · 열방의 제사 · 이혼 본문 · 언약의 사자 · 십일조 · 공의로운 해 · 엘리야와 정경. [2of2 178–267]</p>
+  <p><b>8. 메시지:</b> 참된 예배는 언약적 윤리와 분리될 수 없다 / 하나님의 공의는 현재 심판과 미래 나라에서 궁극적으로 / 세 언약(레위·조상·결혼) / 세 교훈: 변함없는 사랑, 예배와 삶의 신실성, 공의와 소망. [2of2 273–355]</p>
+</div>
+<div class="toc"><a href="#final">기말 안내</a>
+  <a href="#intro">말 I-1 주제</a>
+  <a href="#canon">말 I-2 정경적 위치</a>
+  <a href="#compare">말 I-3 세 책 비교</a>
+  <a href="#history">말 I-4 역사 배경</a>
+  <a href="#author">말 I-5 저자</a>
+  <a href="#crisis">말 I-6 시대 상황</a>
+  <a href="#form">말 II 양식·구조</a>
+  <a href="#d1">말 III-1 사랑</a>
+  <a href="#d2">말 III-2 예배</a>
+  <a href="#d3">말 III-3 혼인</a>
+  <a href="#d4">말 III-4 공의</a>
+  <a href="#d5">말 III-5 돌아오라</a>
+  <a href="#d6">말 III-6 판단</a>
+  <a href="#concl">말 III-7 결론 4:4–6</a>
+  <a href="#debate">말 IV-1 쟁점 7</a>
+  <a href="#message">말 IV-2~8 메시지</a>
+  <a href="#synth">말 IV-9 세 책 종합</a>
+  <a href="#check">자막 교정·보충</a></div>
+<div class="part-div" id="part1"><span>1of2 · 주제, 정경적 위치, 배경, 저자, 양식, 첫째~셋째 논쟁</span></div>
+
+<div class="sec" id="intro">
+  <div class="sh"><span class="sb">말 I-1</span><span class="st">말라기서의 주제와 강의 순서</span><div class="sl"></div></div>
+  <div class="card">
+<h3>교수님이 제시한 주제 [1of2 1–16]</h3>
+<ul>
+<li>이 시간에는 말라기서(자막 ‘말라기 서예’ <span class="asr">[?]</span>)의 구조와 내용, 신학과 메시지를 살펴봅니다. [1of2 1–2] 말라기서는 <span class="say">“포로 후. 선지서의 세 번째 책 열두 선지서들 중에서 맨 마지막 책”</span> [1of2 3]이며, 학개·스가랴와 더불어 포로 후 선지서를 구성합니다. [1of2 3–4]</li>
+<li>학개는 성전 재건을 촉구했고, 스가랴서는 시온의 회복과 장차 올 왕권에 대해 예언했습니다. 학개가 <b>현재적인</b> 성전 재건 촉구, 스가랴가 <b>미래적인</b> 시온 회복과 메시아의 도래를 이야기했다면, 말라기서는 <b>다시 현재적인 관점</b>에서 <span class="say">“이미 성전이 지어졌음에도 불구하고 왜 하나님의 공의가 이루어지지 않고 있는가?”</span> [1of2 6] [1of2 5–6]</li>
+<li>예배, 결혼, 사회적인 정의 같은 면에서 왜 포로 후기 공동체가 무너져 있는가를 이야기하는 것이 말라기서의 초점이라고 합니다. [1of2 7]</li>
+</ul>
+<h3>강의 순서 [1of2 8–11]</h3>
+<ol>
+<li>말라기서의 배경과 저자(서론) [1of2 9]</li>
+<li>전체적인 문학적 구조와 특징, 각 단락별 주요 내용 [1of2 10]</li>
+<li>신학적인 논쟁과 해석의 문제, 신학적인 메시지, 성경적인 의의 [1of2 11]</li>
+</ol>
+<h3>모든 논쟁의 맥락 [1of2 12–16]</h3>
+<ul>
+<li>말라기서에 나오는 모든 논쟁은 <b>성전 재건 이후의 회복 공동체</b>라는 맥락에서 이야기합니다. [1of2 12] 성전을 짓고 공동체가 회복되었는데도 왜 예배·삶·사회에서 온전한 회복이 이루어지지 않는가? <span class="say">“왜 공동체 신앙은 여전히 불성실한 가?”</span> [1of2 15] 하는 부분을 말라기가 질문하고 있다고 볼 수 있습니다. [1of2 13–16]</li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="canon">
+  <div class="sh"><span class="sb">말 I-2</span><span class="st">정경적 위치와 특징</span><div class="sl"></div></div>
+  <div class="card">
+<h3>12선지서의 맨 마지막 책 [1of2 17–28]</h3>
+<ul>
+<li>말라기는 히브리 성경 열두 선지서 중 맨 마지막 책이고, 기독교 구약 정경 안에서도 마지막 책입니다. [1of2 18–19]</li>
+<li>그러나 유대교 정경에서는 순서가 조금 다릅니다. 유대교 정경은 ‘타악’(자막 <span class="asr">[?]</span>)이라고 하며 ‘돌아누빔, 케투빔’(자막 <span class="asr">[?]</span>), 곧 오경·선지서·성문서 순서이므로, 우리말·영어 성경에서는 말라기가 구약의 맨 마지막 책이지만 유대교 정경에서는 열두 선지서 다음에 성문서가 나옵니다. [1of2 20–24]</li>
+<li>어쨌거나 말라기서는 열두 선지서 안에서는 맨 마지막에 있으므로 <span class="say">“12선지서의 결론”</span> [1of2 26]이라고 할 수 있습니다. [1of2 25–26]</li>
+<li>나아가 후기 선지서 4권(히브리 성경에서 이사야·예레미야·에스겔·12선지서)의 <span class="say">“큰 4권 예언서 전체를 마무리하는 그런 정경적인 역할”</span> [1of2 28]을 한다고 볼 수 있습니다. [1of2 27–28]</li>
+</ul>
+<h3>4:4–6 — 율법과 선지자를 잇는 결론 [1of2 29–33]</h3>
+<ul>
+<li>맨 마지막 4:4–6은 모세의 율법을 기억하라고 말하고, 선지자 엘리야가 다시 올 것을 약속합니다. [1of2 29–31] 그래서 이 부분은 <span class="say">“율법과 선지자의 전통을 연결하는 결론적인 그런 부분”</span> [1of2 32]이고, <span class="say">“구약의 여러 정경적인 전통이 만나는 그런 지점”</span> [1of2 33]이라고 볼 수 있습니다. [1of2 32–33]</li>
+</ul>
+<div class="sup"><span class="tag">강의안</span> <span class="b-add bdg">강의안</span> 말라기서의 정경적 기능: 12선지서에서는 구원에 대한 강조 / 구약에서는 율법과 선지자를 반향, 마지막 선지자, YH의 날이라는 주제를 엘리야의 귀환이라는 관점에서 다룸 / 신약에서는 구약의 마지막 기대가 신약에서 성취, YH의 모습으로 오신 JX. (강의안의 12선지서 ‘문학적 구조’ 동심원에서도 A′ = 말라기: 언약 회복, G의 사랑)</div>
+</div>
+</div>
+
+<div class="sec" id="compare">
+  <div class="sh"><span class="sb">말 I-3</span><span class="st">학개·스가랴·말라기 — 세 책의 신학적 관계</span><div class="sl"></div></div>
+  <div class="card">
+<h3>세 책 비교 [1of2 34–59]</h3>
+<div class="tw"><table><caption>교수님이 항목별로 비교한 내용 (자막 줄)</caption><thead><tr><th>항목</th><th>학개</th><th>스가랴</th><th>말라기</th></tr></thead><tbody>
+<tr><th>역사적 상황</th><td>주전 520년, 다리오왕(자막 ‘달이 오왕’ <span class="asr">[?]</span>) 2년, 성전 재건 시작 [35–36]</td><td>다리오왕 2년 혹은 4년, 520년부터 ‘528년’(자막 <span class="asr">[?]</span>) 어간 [37]</td><td>성전이 완공된 이후 [40–41]</td></tr>
+<tr><th>중심 문제</th><td>성전 재건의 지연 → 책망의 말씀 [42–43]</td><td>공동체의 회복, 미래 메시아 왕국·메시아의 도래·메시아적 통치 [43–44]</td><td>현재의 언약적 불성실함, 예배, 타락 [45]</td></tr>
+<tr><th>신학적 강조점</th><td>하나님의 임재와 성전 [46]</td><td>메시아의 통치, 메시아의 사역을 통한 정결케 됨 [47]</td><td><b>하나님의 사랑</b>, 특별히 언약적인 사랑 [48–50]</td></tr>
+<tr><th>종말론적 전망</th><td>나중 영광이 이전 영광보다 크리라 — 지금은 초라한 성전이나 영광이 충만하게 나타날 것 [51]</td><td>메시아적 통치, 여호와의 날이 도래하여 하나님의 구원이 나타남 [52]</td><td>현재적 관점: 불의한 자들에 대한 심판, 남은 자들의 정결, 마지막 때 주의 사자(여호와의 사자)가 올 것인데 엘리야가 그 앞에 올 것 [53–55]</td></tr>
+<tr><th>공동체에 대한 기본 메시지</th><td>성전을 재건하라 [55–56]</td><td>하나님께 돌아오고 거룩하라 [56–57]</td><td>언약에 신실하고 여호와의 날을 준비하라 [57–59]</td></tr>
+</tbody></table></div>
+<ul>
+<li>말라기의 하나님의 사랑: 호세아 1–3장에서 하나님과 이스라엘의 언약적 관계를 부부 관계로 표현한 것이 말라기서에서 다시 ‘인클루지어’(자막 <span class="asr">[?]</span>)로 등장하면서 하나님의 언약적인 사랑, 언약적인 신실성, 하나님의 공의가 강조된다고 합니다. [1of2 49–50]</li>
+<li>말라기 시대 상황 요약: 성전이 이미 재건되고 예배가 재개되었지만 예후드 공동체에 심각한 문제가 나타납니다. 제사장들은 부정한 제물을 드리고, 백성들은 결혼 언약을 깨뜨리고, 십일조와 봉헌물을 도적질하고, 어떤 사람들은 하나님의 사랑과 공의를 의심합니다. [1of2 60–61]</li>
+<li>그런 상황에서 말라기서는 이스라엘 백성들의 외적인 종교 제도와 형식의 회복이 <span class="say">“곧 그 공동체의 언약 공동체, 영적인 회복을 보장하는 것이 아니다”</span> [1of2 62] 라고 말씀하고 있습니다. [1of2 61–62]</li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="history">
+  <div class="sh"><span class="sb">말 I-4</span><span class="st">역사적 배경 — 연표</span><div class="sl"></div></div>
+  <div class="card">
+<h3>포로 이후의 시간표 [1of2 63–73, 102]</h3>
+<div class="tw"><table><caption>교수님이 말한 연도 (자막 숫자 그대로, 의심되는 숫자는 [?])</caption><thead><tr><th>연도(주전)</th><th>사건</th><th>자막 줄</th></tr></thead><tbody>
+<tr><th>586</th><td>바벨론에 의해 성전과 예루살렘 파괴</td><td>64</td></tr>
+<tr><th>539</th><td>메대·바사(자막 ‘메데파사’) 연합군이 바벨론 정복</td><td>65</td></tr>
+<tr><th>그 이듬해</th><td>고레스왕이 유다 포로민들에게 귀환 허용</td><td>66</td></tr>
+<tr><th>(520)</th><td>돌아온 뒤 ‘한 십몇 년’ 지나 학개·스가랴가 다리오왕 2년에 성전 재건 촉구</td><td>67, 71</td></tr>
+<tr><th>515</th><td>그 뒤 ‘한 5 6년 후’ 스룹바벨 성전(두 번째 성전) 완공 — 자막 69줄은 ‘주전 55년’ <span class="asr">[?]</span>, 102줄은 ‘주전 515 년’</td><td>68–69, 102</td></tr>
+<tr><th>‘4508’ <span class="asr">[?]</span></th><td>에스라 귀환</td><td>70</td></tr>
+<tr><th>‘4405’ <span class="asr">[?]</span></th><td>느헤미야 — ‘두 번째, 세 번째 귀환’</td><td>70</td></tr>
+</tbody></table></div>
+<ul>
+<li>학개·스가랴에는 ‘다리오왕 2년(혹은 4년)’처럼 날짜가 정확히 나오는데 <b>말라기서에는 날짜가 없습니다</b>. [1of2 71] 그러나 성전이 재건되고 성전 예배가 정착한 시대, 곧 페르시아 제국의 예후드 공동체를 반영한다고 할 수 있습니다. [1of2 72–73]</li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="author">
+  <div class="sh"><span class="sb">말 I-5</span><span class="st">저자 — ‘말라기’는 이름인가 칭호인가</span><div class="sl"></div></div>
+  <div class="card">
+<h3>이름의 뜻 [1of2 74–80]</h3>
+<ul>
+<li>‘말라기’는 히브리어 <b>말라크</b>(사자)에 ‘나의’라는 대명사 접미어(‘이’)가 붙은 형태이므로 ‘나의 사자’, 나의 메신저(자막 ‘심부름권’)라는 뜻이 됩니다. [1of2 77–79] 그래서 이것이 선지자의 이름이냐, 익명의 하나님의 사자냐를 두고 학자들이 고민합니다. [1of2 75–80]</li>
+</ul>
+<h3>고유명사(이름)로 보는 근거 [1of2 81–83]</h3>
+<ul>
+<li>1:1에서 하나님의 말씀이 말라기를 통해서 전해졌다고 말합니다. [1of2 81]</li>
+<li>다른 예언서에서도 선지자의 이름이 맨 앞 1:1에 등장합니다. [1of2 82] → 실제 선지자의 이름으로 이해하는 것이 자연스럽다. [1of2 83]</li>
+</ul>
+<h3>칭호(‘나의 사자’)로 보는 근거 [1of2 84–89]</h3>
+<ul>
+<li>부친이나 출신지 정보가 전혀 나와 있지 않습니다. [1of2 85]</li>
+<li>더 <span class="say">“중요한 이유”</span> [1of2 85]: 3:1에 ‘나의 사자’라는 표현이 나오는데, 거기서는 이름이 아니라 ‘여호와께서 나의 사자를 보내시겠다’는 뜻입니다. 3:1의 ‘나의 사자’와 1:1의 표현이 같으므로 1:1도 원래 ‘나의 사자’라는 익명의 예언이었는데 후대에 선지자의 이름처럼 되었을 것이라는 견해입니다. [1of2 85–89]</li>
+</ul>
+<h3>교수님의 정리 [1of2 90–95]</h3>
+<ul>
+<li><span class="say">“우리가 정확하게 확증할 수 있는 것은 아니지만”</span> [1of2 90] 분명한 것은 1:1의 말라기와 3:1의 ‘나의 사자’는 <b>동일한 인물이 아니라는 것</b>입니다. [1of2 90–91] 1:1의 말라기가 ‘나의 사자’라 해도 그것은 말라기서를 쓴 하나님의 사자이고, 3:1은 메시아가 올 때 앞서 하나님께서 보내시는 선지자 엘리야, 곧 세례 요한을 종말론적으로 보내실 것을 말합니다. [1of2 91–94]</li>
+<li>익명의 하나님의 사자를 뜻할 수도 있지만, <span class="say">“그냥 선지자 말라기라고 보는 것이 보수적이고 전통적인 신앙에 부합한다”</span> [1of2 95] 고 합니다. [1of2 95]</li>
+</ul>
+<p class="bq"><b>1</b> 여호와께서 말라기를 통하여 이스라엘에게 말씀하신 경고라 <span style="color:var(--muted);font-size:12px">(말 1:1, 개역개정)</span></p>
+<p class="bq"><b>1</b> 만군의 여호와가 이르노라 보라 내가 내 사자를 보내리니 그가 내 앞에서 길을 준비할 것이요 또 너희가 구하는 바 주가 갑자기 그의 성전에 임하시리니 곧 너희가 사모하는 바 언약의 사자가 임하실 것이라 <span style="color:var(--muted);font-size:12px">(말 3:1, 개역개정)</span></p>
+</div>
+</div>
+
+<div class="sec" id="crisis">
+  <div class="sh"><span class="sb">말 I-6</span><span class="st">시대 상황과 공동체의 세 가지 위기</span><div class="sl"></div></div>
+  <div class="card">
+<h3>시대: 515년 성전 완공 이후, 에스라·느헤미야와 같은 시기 [1of2 96–111]</h3>
+<ul>
+<li>말라기서의 시대는 성전이 완공된 뒤의 페르시아 시대입니다. [1of2 97–99] 두 번째 성전이 이미 기능하고 있어 제사장들이 제물을 드리고 성전에서 예배가 이루어지고 있으므로, 주전 515년 성전 완공 이후가 시대적 배경입니다. [1of2 100–102]</li>
+<li>1:8에 ‘총독’이라는 표현이 나오는데, 이것은 페르시아 시대의 지방행정체제가 예후드(자막 ‘예후다’) 공동체에 이루어져 있었다는 것을 말합니다. [1of2 103–104]</li>
+<li>말라기서의 문제들이 에스라·느헤미야서의 문제들과 비슷합니다: 제사장들의 타락, 이방 종교와 관련된 이방인과의 혼인, 사회적 불의와 약자 압제, 십일조와 성전 유지 문제. [1of2 105–107] 그래서 말라기 선지자도 에스라·느헤미야와 비슷한 시기에 활동한 선지자로 이해하는 것이 가장 적절합니다. [1of2 108]</li>
+<li>다만 말라기의 사역이 에스라·느헤미야의 개혁 이전인지, 동시대인지, 그 이후인지는 <span class="say">“우리가 분명하게 분별을 할 수는 없습니다”</span> [1of2 110] — 자료가 불확실하므로 어쨌거나 같은 시기라는 것입니다. [1of2 109–111]</li>
+</ul>
+<h3>공동체의 세 가지 문제 [1of2 112–130]</h3>
+<div class="tw"><table><thead><tr><th>위기</th><th>내용 (교수님 설명)</th><th>자막 줄</th></tr></thead><tbody>
+<tr><th>① 종교적 — 예배의 위기</th><td>형식적으로 성전 예배를 드림. 제사장들이 흠 있는 제물을 받아들임, 하나님의 이름이 존중받지 못함, 제사장들이 율법을 올바르게 가르치지 못함, 십일조와 제물이 제대로 바쳐지지 않음</td><td>113–118</td></tr>
+<tr><th>② 윤리적 — 관계의 위기</th><td>종교적 타락뿐 아니라 사회적·가정적으로 불성실함. 결혼 언약에 신실하지 못해 이혼, 아내에 대한 배신, 거짓 맹세와 사회적 불의, 품꾼·과부·고아·나그네 같은 약자 억압. 아모스·미가·이사야 등 이전 선지자들이 계속 비판한 문제가 성전 완공 이후에도 똑같이 나타났다는 것이 문제</td><td>119–124</td></tr>
+<tr><th>③ 신앙적 위기</th><td>성전이 지어지면 회복될 거라 기대했는데 회복되지 않는 현실과 비전 사이의 차이·갈등. 하나님의 사랑과 공의에 대한 의심 — 다윗 왕조와 솔로몬 시대 영광이 회복되지 않고 경제적 어려움이 있었기 때문</td><td>125–129</td></tr>
+</tbody></table></div>
+<ul>
+<li>한마디로 정리하면: <span class="say">“성전재건 이후에도 이스라엘은 언약을 어기는 공동체로 남아 있었다”</span> [1of2 130]</li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="form">
+  <div class="sh"><span class="sb">말 II</span><span class="st">문학 양식과 구조 — 여섯 번의 논쟁</span><div class="sl"></div></div>
+  <div class="card">
+<h3>논쟁(변론) 형식 [1of2 131–144]</h3>
+<ul>
+<li>말라기서는 하나님과 백성 사이의 <b>여섯 번의 논쟁</b>을 기록하고 있으므로, 문학적 양식은 <span class="say">“논쟁 혹은 변론 형식”</span> [1of2 133]입니다. [1of2 132–133]</li>
+<li>일반적인 예언서에서는 하나님의 심판이나 구원의 말씀이 직접 선포되는 방식인데, 말라기서는 논쟁 형식이고 그것이 구조화되어 있다는 점에서 아주 다릅니다. [1of2 134–135]</li>
+<li>대개 세 요소로 구조화되어 있습니다. [1of2 136–142]
+  <ol>
+  <li><b>서론</b>: 하나님의 선언이나 고발 — 하나님 자신의 성품, 백성들의 상태와 잘못 [1of2 137–138]</li>
+  <li><b>백성들의 반문</b>: 예) 하나님이 ‘내가 너희를 사랑했다’ 하시면 백성들이 ‘지금 성전을 지었지만 회복이 되지 않는 이런 모습인데 어떻게 우리를 사랑했다는 것을 알 수 있습니까?’ 하고 반문 [1of2 138–141]</li>
+  <li><b>하나님의 반박과 확증</b>: 이유와 근거를 들어 그들의 주장을 반박하고 하나님의 주장을 확증 [1of2 141–142]</li>
+  </ol></li>
+<li>여섯 번의 논쟁에서 도입 역할을 하는 표현이 <b>‘너희가 이르기를’</b>이며, 백성들의 영적 상태, 회의, 자기 정당화를 드러내는 역할을 합니다. [1of2 143–144]</li>
+</ul>
+<h3>여섯 논쟁의 키워드 [1of2 145–169]</h3>
+<div class="tw"><table><caption>교수님이 말한 키워드와 백성들의 반문 + <span class="b-add bdg">강의안</span> 범위·주제</caption><thead><tr><th>#</th><th>범위</th><th>키워드 (교수님)</th><th>백성들의 반문·상황 (교수님)</th><th>강의안</th></tr></thead><tbody>
+<tr><th>1</th><td>1:2–5</td><td>사랑 — 이스라엘을 향한 하나님의 사랑</td><td>어떻게 하나님께서 우리를 사랑하셨는가? [146–148]</td><td>백성에 대한 G의 사랑. 대답: 에돔을 멸망시킨 것을 보라</td></tr>
+<tr><th>2</th><td>1:6–2:9</td><td>예배 — 헛된 예배, 하나님을 멸시하는 예배</td><td>우리가 어떻게 하나님의 이름을 멸시했습니까? [148–152]</td><td>제사장들이 G께 보여준 모멸. 대답: 너희가 더러운 떡을 나의 단에 드렸다</td></tr>
+<tr><th>3</th><td>2:10–16</td><td>혼인 — 관계: 결혼 언약을 어기고 서로 거짓을 행함</td><td>왜 우리가 서로 배신하고 있다는 겁니까? 우리는 배신하지 않았습니다 [152–156]</td><td>Is이 언약을 어긴 것. 대답: 어려서 취한 아내와 이혼함으로써</td></tr>
+<tr><th>4</th><td>2:17–3:5</td><td>공의(자막 ‘공리’ <span class="asr">[?]</span>) — 정의의 하나님, 세상을 통치하시는 분</td><td>정의의 하나님이 과연 어디 계시는가? (의인은 핍박받고 악인은 득세 — 시편 73편, 하박국의 주제) [157–162]</td><td>G의 공의. 대답: G께서 악을 조장하시거나 무시하셨다고 비난함으로써</td></tr>
+<tr><th>5</th><td>3:6–12</td><td>돌아오라(자막 ‘돌아옵니다’) — 내게로 돌아오라, 그러면 내가 돌아가리라</td><td>우리는 하나님 앞에 예배를 잘 드리는데 도대체 어떻게 돌아간다는 말입니까? [162–165]</td><td>회개. 대답: 십일조를 G으로부터 훔치지 않음으로써</td></tr>
+<tr><th>6</th><td>3:13–4:3</td><td>판단</td><td>하나님을 섬기는 것이 무슨 유익이 있는가? — <span class="say">“너무나 불신앙적인 그런 질문”</span> [1of2 168] [165–168]</td><td>G에 대한 완악한 말들. 대답: G을 섬기는 것이 헛되다</td></tr>
+</tbody></table></div>
+<ul>
+<li><span class="say">“이 6개의 키워드, 6개의 질문과 논쟁을 통해서 이 말라기서가 구성되고 있다라는 것을 우리가 기억할 필요가 있습니다”</span> [1of2 169] <span class="b-exam bdg">⭐ 교수 강조</span></li>
+</ul>
+<h3>두 부분 + 결론 [1of2 170–181]</h3>
+<ul>
+<li><b>1:2–2:16 (처음 세 논쟁)</b>: 공동체에 대한 고발 — 언약 공동체가 하나님의 사랑을 의심하고, 예배가 부패하고, 공동체 안의 관계에서 언약을 위반하고 불의를 행함. [1of2 171–172]</li>
+<li><b>2:17–4:3 (뒤의 세 논쟁)</b>: 하나님의 공의와 언약의 회복 — 넷째는 여호와께서 다시 오심으로 공동체를 정결하게 하실 것이라는 약속, 다섯째는 ‘나에게 돌아오라’는 요청, 여섯째는 여호와께서 오실 때 의인과 악인이 궁극적으로 구별되어 악인은 심판받고 의인은 신원된다는 것. [1of2 173–178]</li>
+<li><b>4:4–6 (세 절)</b>: 모세와 엘리야에 관한 말씀으로 결론. 모세의 율법을 기억하고 엘리야가 올 것을 기다리라 — 율법적 전통과 선지자적 전통이 결합되면서 신약시대를 고대합니다. [1of2 179–181]</li>
+</ul>
+<div class="sup"><span class="tag">강의안</span> <span class="b-add bdg">강의안</span> 말라기서의 구조(VanGemeren): 서언 1:1 / A 백성에 대한 깊은 사랑(1:2-5) / B 아버지와 왕으로서 사랑할 것을 호소(1:6-14) / C 불신실한 제사장들에 대한 심판(2:1-9) / C′ 결혼 관계의 불성실함에 대한 심판(2:10-16) / D 심판의 날(2:17-3:5) / C″ G께의 불성실함에 대한 심판(3:6-12) / B′ YH를 섬길 것을 호소(3:13-16) / A′ 충실한 남은 자들에 대한 깊은 사랑(3:17-4:3) / 결론: 모세와 엘리야(4:4-6). 강의안의 여섯째 논쟁 범위는 ‘3:13-4:3[3:21]’로 적혀 있습니다.</div>
+</div>
+</div>
+
+<div class="sec" id="d1">
+  <div class="sh"><span class="sb">말 III-1</span><span class="st">첫째 논쟁(1:2–5): 사랑 — 하나님의 언약적인 사랑</span><div class="sl"></div></div>
+  <div class="card">
+<h3>‘내가 너희를 사랑하였노라’ [1of2 182–195]</h3>
+<ul>
+<li>1:2에서 여호와께서 <span class="say">“내가 너희를 사랑하였노라”</span> [1of2 184] 라고 선포하십니다. [1of2 184] 예후드 공동체 이스라엘 백성들은 하나님께서 자신들을 사랑하신다는 사실을 믿지 못하고 있었기 때문입니다. [1of2 185–187]</li>
+<li>백성들은 <span class="say">“주께서 어떻게 우리를 사랑하셨나이까?”</span> [1of2 189] — 그 증거가 도대체 무엇이냐, 우리는 하나님의 사랑을 믿을 수 없다고 반문합니다. [1of2 188–191]</li>
+<li>의심의 이유는 당시의 역사적 상황입니다. 포로에서 돌아와 성전을 지었는데도 정치적 독립을 이루지 못하고 경제적 여건이 너무 어렵고, 선지자들이 말한 회복의 비전이 이루어질 기미가 전혀 없었습니다. [1of2 192–195]</li>
+</ul>
+<p class="bq"><b>2</b> 여호와께서 이르시되 내가 너희를 사랑하였노라 하나 너희는 이르기를 주께서 어떻게 우리를 사랑하셨나이까 하는도다 나 여호와가 말하노라 에서는 야곱의 형이 아니냐 그러나 내가 야곱을 사랑하였고 <b>3</b> 에서는 미워하였으며 그의 산들을 황폐하게 하였고 그의 산업을 광야의 이리들에게 넘겼느니라 <span style="color:var(--muted);font-size:12px">(말 1:2-3, 개역개정)</span></p>
+<h3>야곱과 에서 — 언약적 선택 [1of2 196–212]</h3>
+<ul>
+<li>하나님은 야곱과 에서를 대조해서 대답하십니다: 그러나 내가 야곱을 사랑하였고 에서는 미워하였다. [1of2 196–197] <span class="b-sup bdg">보충</span> 교수님은 ‘2장 마지막’(자막)이라고 했으나 이 말씀은 말 1:2 끝–1:3입니다.</li>
+<li>여기서 사랑과 미움은 절대적으로 미워했다는 표현이라기보다 서로 상대적인 개념이며, <span class="say">“언약적인 선택을 말하는 것입니다”</span> [1of2 199] — 하나님께서 언약을 이어가기 위한 계통으로 에서보다 야곱을 선택하셨다는 것입니다. [1of2 198–201]</li>
+<li>이어(자막 ‘4절과 4절’ <span class="asr">[?]</span>) 에돔에 대한 심판의 말씀이 나옵니다. 에돔은 무너진 것을 다시 건축하겠다고 했지만 하나님은 그들의 회복을 막으시겠다고 하십니다. [1of2 202–204] 야곱에 대한 선택과 에돔(에서)에 대한 심판이 역사적 현실 속에서 나타나고 있으며, 하나님의 사랑은 야곱에게 주신 언약을 지키고 세우시는 것입니다 — 에돔은 심판하시지만 야곱은 하나님께서 지키십니다. [1of2 205–208]</li>
+<li>처음에는 야곱과 에서라는 개인을 향해 말하는 것처럼 보였지만, 4절에 가면 이스라엘과 에돔이라는 <b>민족적 차원</b>에서 다룹니다. 에돔 민족에 대한 역사적 심판과, 야곱을 선택해 하나님의 백성으로 삼으신 역사적 과정이 하나님이 야곱을 사랑하고 에서(자막 ‘열쇠’ <span class="asr">[?]</span>)를 미워하신 증거라는 것입니다. [1of2 209–212]</li>
+</ul>
+<p class="bq"><b>4</b> 에돔은 말하기를 우리가 무너뜨림을 당하였으나 황폐된 곳을 다시 쌓으리라 하거니와 나 만군의 여호와는 이르노라 그들은 쌓을지라도 나는 헐리라 사람들이 그들을 일컬어 악한 지역이라 할 것이요 여호와의 영원한 진노를 받은 백성이라 할 것이며 <span style="color:var(--muted);font-size:12px">(말 1:4, 개역개정)</span></p>
+<h3>로마서 9장과 이 논쟁의 의미 [1of2 213–222]</h3>
+<ul>
+<li>로마서 9:10–13에서 사도 바울이 야곱과 에서(자막 ‘예수’ <span class="asr">[?]</span>)에 관한 말씀을 인용하며 하나님의 주권적인 선택을 논증합니다. 에서를 버리고 야곱을 선택하는 것, 이스라엘을 선택하고 에돔을 심판하는 것이 하나님의 전적인 주권에 달렸다는 것을 근거로, 신약시대의 구원론적 선택은 <span class="say">“전적인 하나님의 주권의 문제다”</span> [1of2 217] 라고 논증합니다. [1of2 213–217]</li>
+<li>이 첫째 논쟁이 말하는 것: 귀환 공동체(자막 ‘귀한 공동체’)가 현실적으로 어려움을 당하고 있지만, <span class="say">“현실의 고난이라든가 어려움 때문에 하나님의 언약적인 사랑이 무효화되는 것이 아니다”</span> [1of2 221] — 하나님의 언약적인 신실하심이 제거되는 것이 아닙니다. [1of2 218–222]</li>
+</ul>
+<p class="bq"><b>13</b> 기록된 바 내가 야곱은 사랑하고 에서는 미워하였다 하심과 같으니라 <span style="color:var(--muted);font-size:12px">(롬 9:13, 개역개정)</span></p>
+</div>
+</div>
+
+<div class="sec" id="d2">
+  <div class="sh"><span class="sb">말 III-2</span><span class="st">둘째 논쟁(1:6–2:9): 예배 — 제사장과 레위 언약</span><div class="sl"></div></div>
+  <div class="card">
+<h3>아버지이자 주인이신 하나님을 멸시함 [1of2 223–234]</h3>
+<ul>
+<li>하나님은 자신을 <b>아버지</b>라 칭하고 <b>주인</b>이라 부르십니다. 하나님은 아버지이시고 이스라엘은 종이지만 그들의 주인이신데, 그 하나님을 멸시하고 공경하지 않는다는 것입니다. [1of2 223–225] <span class="b-sup bdg">보충</span> 교수님은 ‘2장 6절’(자막)이라고 했으나 아버지·주인 말씀은 말 1:6이고, 강의안도 둘째 논쟁을 1:6–2:9로 적습니다.</li>
+<li>백성들은 <span class="say">“우리가 어떻게 주의 이름을 멸시했습니까?”</span> [1of2 226] 라고 반문합니다. [1of2 225–227]</li>
+<li>7절: 너희가 더러운 떡을 나의 제단에 드린다, 눈먼 희생제물, 병든 것, 저는 것으로 제사를 드리는 것이 하나님을 멸시하는 것이 아니냐. [1of2 227–229] 그것을 총독에게 한번 선물로 줘 보라, 총독이 그것을 기뻐하겠느냐? 총독이 기뻐하지 않는다면 하나님도 그런 제물로 드리는 제사를 기뻐하지 않으신다. [1of2 230–234]</li>
+</ul>
+<p class="bq"><b>7</b> 너희가 더러운 떡을 나의 제단에 드리고도 말하기를 우리가 어떻게 주를 더럽게 하였나이까 하는도다 이는 너희가 여호와의 식탁은 경멸히 여길 것이라 말하기 때문이라 <b>8</b> 만군의 여호와가 이르노라 너희가 눈 먼 희생제물을 바치는 것이 어찌 악하지 아니하며 저는 것, 병든 것을 드리는 것이 어찌 악하지 아니하냐 이제 그것을 너희 총독에게 드려 보라 그가 너를 기뻐하겠으며 너를 받아 주겠느냐 <span style="color:var(--muted);font-size:12px">(말 1:7-8, 개역개정)</span></p>
+<h3>성전 문을 닫을 자 / 열방 중에 크게 될 이름 [1of2 235–249]</h3>
+<ul>
+<li>10절: 너희가 헛되이 제단 위에 불사르지 못하게 성전 문을 닫을 자가 있었으면 좋겠다 — 아예 제사를 드리지 못하도록 <span class="say">“성전문을 그냥 꼭꼭 걸어 잠그고”</span> [1of2 236] 제사를 드리지 못하도록 했으면 좋겠다는 것입니다. [1of2 235–237]</li>
+<li>11절: 마지막 때에는 해 뜨는 곳부터 해 지는 곳까지 이방 민족 중에서 하나님의 이름이 크게 되고, 열방 각처에서 분향(자막 ‘분양’)하고 깨끗한 제물을 드리게 됩니다. [1of2 237–240]</li>
+<li>뜻(나중에 다시 다룸): 이방 민족이 드리는 <b>우상 제사를 하나님께서 정결하게 받으시고 인정하신다는 말이 아니라</b>, 그들이 하나님의 백성이 되어 하나님 앞에 진정으로 드려지는 제사를 드리게 된다는 의미입니다. [1of2 241–244]</li>
+<li>저는 것·병든 것·눈먼 제물을 책망하신 것은 제물의 가격 때문도, 하나님이 기름지고 좋은 고기를 원하셔서도 아니고, <span class="say">“하나님 앞에 예배드리는 그 예배자들의 그 태도가 불량하다”</span> [1of2 246] 는 것을 말씀하시는 것입니다. [1of2 245–246]</li>
+<li>열방 가운데 내 이름이 크게 될 것이라는 말은 열방이 드리는 예배가 정결한 예배가 된다는 것 — 그들이 구원받은 하나님의 백성이 되어 이사야 2장, 스가랴 8장에 나온 것처럼 예루살렘으로 모여 여호와께 경배하기 때문입니다. 그래서 말라기서는 종말에 정결한 예배를 드리는 열방과 지금 부패한 예배를 드리는 이스라엘을 대조합니다. [1of2 247–249]</li>
+</ul>
+<p class="bq"><b>10</b> 만군의 여호와가 이르노라 너희가 내 제단 위에 헛되이 불사르지 못하게 하기 위하여 너희 중에 성전 문을 닫을 자가 있었으면 좋겠도다 내가 너희를 기뻐하지 아니하며 너희가 손으로 드리는 것을 받지도 아니하리라 <b>11</b> 만군의 여호와가 이르노라 해 뜨는 곳에서부터 해 지는 곳까지의 이방 민족 중에서 내 이름이 크게 될 것이라 각처에서 내 이름을 위하여 분향하며 깨끗한 제물을 드리리니 이는 내 이름이 이방 민족 중에서 크게 될 것임이니라 <span style="color:var(--muted);font-size:12px">(말 1:10-11, 개역개정)</span></p>
+<h3>레위와 세운 언약 [1of2 250–261]</h3>
+<ul>
+<li>2:4 ‘레위와 세운 언약’, 2:5 ‘레위와 세운 나의 언약’, 2:8 ‘너희가 레위의 언약을 깨뜨렸다’ — 레위 언약을 세 번이나 반복하며 그것을 어겼다고 말씀하십니다. [1of2 250–251]</li>
+<li>레위와 세운 언약은 민수기 25장에서 ‘비너스’(자막 <span class="asr">[?]</span> — [불명확] 후보: 비느하스, 아래 교정 참조)에게 주어진 <b>평화의 언약</b>, 곧 영원한 제사장 직분에 대한 약속을 말한다고 볼 수 있습니다. [1of2 252–253] <span class="b-add bdg">강의안</span> ‘레위지파와의 언약(2:8) – cf. 렘33:21 / 출32:26-29, cf. 민25:11-13(평화의 언약)’</li>
+<li>제사장들의 책무는 생명과 평화를 유지하는 것이므로 <span class="say">“이 레위 언약은 생명과 평화의 언약이다”</span> [1of2 255] 라고 볼 수 있습니다. [1of2 254–255]</li>
+<li>2:6–7: 바른 제사장, 레위 언약을 지키는 제사장은 진리의 율법이 입에 있습니다 — 입술로 지식을 지키고 가르친다는 것입니다. 또 정직하게 행하고 죄에서 돌이키는 신실한 삶을 살아야 할 책임이 제사장들에게 있습니다. [1of2 256–259]</li>
+<li>그러나 지금 제사장들은 그 책무에 실패해 백성들을 넘어지게 하고 결국 하나님의 심판을 받을 수밖에 없습니다. [1of2 260] 제사장은 예배를 집례(자막 ‘집계’)하는 자일 뿐 아니라 <span class="say">“하나님의 말씀을 보존하고 그 말씀으로 공동체를 지도하고 이끌어 나갈 그러한 어떤 책임자”</span> [1of2 261]라는 것을 레위 언약이 말해 줍니다. [1of2 261]</li>
+</ul>
+<p class="bq"><b>4</b> 만군의 여호와가 이르노라 내가 이 명령을 너희에게 내린 것은 레위와 세운 나의 언약이 항상 있게 하려 함인 줄을 너희가 알리라 <b>5</b> 레위와 세운 나의 언약은 생명과 평강의 언약이라 내가 이것을 그에게 준 것은 그로 경외하게 하려 함이라 그가 나를 경외하고 내 이름을 두려워하였으며 <b>6</b> 그의 입에는 진리의 법이 있었고 그의 입술에는 불의함이 없었으며 그가 화평함과 정직함으로 나와 동행하며 많은 사람을 돌이켜 죄악에서 떠나게 하였느니라 <b>7</b> 제사장의 입술은 지식을 지켜야 하겠고 사람들은 그의 입에서 율법을 구하게 되어야 할 것이니 제사장은 만군의 여호와의 사자가 됨이거늘 <b>8</b> 너희는 옳은 길에서 떠나 많은 사람을 율법에 거스르게 하는도다 나 만군의 여호와가 이르노니 너희가 레위의 언약을 깨뜨렸느니라 <span style="color:var(--muted);font-size:12px">(말 2:4-8, 개역개정)</span></p>
+</div>
+</div>
+
+<div class="sec" id="d3">
+  <div class="sh"><span class="sb">말 III-3</span><span class="st">셋째 논쟁(2:10–16): 혼인 — 언약의 배신</span><div class="sl"></div></div>
+  <div class="card">
+<h3>조상들의 언약과 결혼 언약 [1of2 262–274]</h3>
+<ul>
+<li>둘째 논쟁에서 레위 언약이 나왔다면, 셋째 논쟁에서는 언약의 배신이 나타납니다 — 공동체 안의 관계 문제입니다. [1of2 262–264] 여기에 두 가지 언약이 나오는데, ‘우리 조상들의 언약을 욕되게 하고 있다’와 ‘너와 서약한 아내를 버리고 있다(이혼하고 학대하고 있다)’입니다. [1of2 265–266] 유다 공동체의 혼인에서 드러나는 언약적 배신을 셋째 논쟁에서 지적합니다. [1of2 267–269]</li>
+<li>2:10: <span class="say">“우리는 한 아버지를 가지지 아니하였느냐?”</span> [1of2 270] 여기서 한 아버지는 아브라함을 상징할 수도 있지만 <b>하나님</b>을 상징하는 것이라고 볼 수 있습니다. 하나님이 한 아버지이시므로 우리는 한 가족이고, 이스라엘 공동체는 <span class="say">“언약 으로 맺어진 그러한 언약 적인 공동체다”</span> [1of2 273] 라는 것을 강조합니다. 그런데 그 공동체가 언약적 정체성을 깨뜨리고 불충성했습니다. [1of2 269–274]</li>
+</ul>
+<p class="bq"><b>10</b> 우리는 한 아버지를 가지지 아니하였느냐 한 하나님께서 지으신 바가 아니냐 어찌하여 우리 각 사람이 자기 형제에게 거짓을 행하여 우리 조상들의 언약을 욕되게 하느냐 <b>11</b> 유다는 거짓을 행하였고 이스라엘과 예루살렘 중에서는 가증한 일을 행하였으며 유다는 여호와께서 사랑하시는 그 성결을 욕되게 하여 이방 신의 딸과 결혼하였으니 <span style="color:var(--muted);font-size:12px">(말 2:10-11, 개역개정)</span></p>
+<h3>이방 신의 딸과의 결혼 [1of2 275–284]</h3>
+<ul>
+<li>11–12절: 유다 백성들이 이방 신을 섬기는 자들과 혼인했다, 이방 신의 딸과 결혼했다, 성결(자막 ‘선교’ <span class="asr">[?]</span>)을 욕되게 했다. [1of2 275–278]</li>
+<li>문제는 <span class="say">“외국 국적을 가진 사람과 결혼할 수 없다 라는 것보다도”</span> [1of2 279] 이방 신을 섬기는 종교적 관행과 관계가 하나님의 언약 공동체 안에 들어와 공동체를 더럽히고 부패하게 만드는 위험이 되고 있다는 것입니다. [1of2 279–280]</li>
+<li>에스라 9–10장, 느헤미야 13장에 나오는 같은 문제입니다. 에스라와 느헤미야는 지도자들까지 이방 여자들과 결혼한 것을 책망하고 그들을 내보낼 것을 권면했습니다. [1of2 281–283] 그러므로 민족적 출신이 다른 결혼 자체에 대한 책망이라기보다 하나님과의 언약적·신앙적 충성을 무너뜨리는 행위를 말한다는 것입니다. [1of2 284]</li>
+</ul>
+<h3>하나님 사랑과 이웃 사랑은 분리될 수 없다 [1of2 285–289]</h3>
+<ul>
+<li>하나님에 대한 예배·언약적 신실함과, 배우자·공동체 형제들에 대한 언약적 신실함, <span class="say">“이 두 가지는 분리될 수가 없다는 것입니다”</span> [1of2 286] [1of2 285–286]</li>
+<li>예수님도 하나님 사랑과 이웃 사랑 두 가지를 말씀하셨고, 그 둘은 분리될 수 없습니다. 하나님을 사랑하는 자는 이웃 사랑으로 드러나야 합니다. 말라기서도 하나님께 대한 언약적 충성과 이웃·아내·가족·공동체에 대한 언약적 충성은 <span class="say">“같이 가는 것이다”</span> [1of2 289] 라고 말합니다. [1of2 287–289]</li>
+</ul>
+<h3>2:16 — 누가 미워하는가: 두 해석 [1of2 290–301]</h3>
+<p class="bq"><b>16</b> 이스라엘의 하나님 여호와가 이르노니 나는 이혼하는 것과 옷으로 학대를 가리는 자를 미워하노라 만군의 여호와의 말이니라 그러므로 너희 심령을 삼가 지켜 거짓을 행하지 말지니라 <span style="color:var(--muted);font-size:12px">(말 2:16, 개역개정)</span></p>
+<ul>
+<li><b>전통적 해석</b>: 하나님께서 이혼하는 것을 미워하시고, 옷으로 학대를 가리는 자를 미워하신다 — 아내와 가족을 학대하면서 옷으로 포장하고 가리는 것, <span class="say">“속으로는 두들겨 패쓰면서도 좋은 옷도 입히고”</span> [1of2 293] 겉으로는 아무렇지 않은 것처럼 하는 행위를 하나님이 미워하신다. [1of2 290–294] (자막 ‘요나는 이혼하는 것과’는 ‘나는’으로 읽었습니다 <span class="asr">[?]</span>)</li>
+<li><b>다른 해석</b>: 어떤 신학자들은 ‘하나님께서 미워하신다’는 표현이 원문에 정확하게 나와 있지 않으므로 주어가 하나님이 아니라 아내를 이혼하고 학대하는 남편이라고 해석합니다. [1of2 295–297]</li>
+<li>그럴지라도 본문이 말하는 것은 <span class="say">“똑같다는 거죠”</span> [1of2 299] — 하나님께 대한 언약적 불충성과 아내·가족에 대한 언약적 불충성은 분리될 수 없다는 것입니다. [1of2 298–300] 두 해석의 <span class="say">“공통적인 핵심은 언약을 배반하고 배우자에게 불의를 행하는 그런 부분들에 대해서 하나님께서 지적을 하시고 책망을 하고 계시는 그런 부분”</span> [1of2 301]입니다. [1of2 301] <span class="b-exam bdg">⭐ 교수 강조</span></li>
+</ul>
+</div>
+</div>
+<div class="part-div" id="part2"><span>2of2 · 넷째~여섯째 논쟁, 결론, 신학적 쟁점과 메시지, 세 책 종합</span></div>
+
+<div class="sec" id="d4">
+  <div class="sh"><span class="sb">말 III-4</span><span class="st">넷째 논쟁(2:17–3:5): 공의 — 정의의 하나님이 어디 계시냐</span><div class="sl"></div></div>
+  <div class="card">
+<h3>말로 여호와를 괴롭게 함 [2of2 1–14]</h3>
+<ul>
+<li>넷째 논쟁의 키워드는 정의·공의이고, 2:17–3:5가 이 논쟁을 다룹니다. [2of2 1–2]</li>
+<li>2:17: 하나님은 백성들에게 너희가 말로 하나님을 괴롭게 한다고 책망하시는데, 백성들은 <span class="say">“우리가 어떻게 여호와를 괴롭혀드렸나이까?”</span> [2of2 4] 라고 합니다. [2of2 3–6]</li>
+<li>또 그들은 ‘모든 악을 행하는 자는 여호와의 눈에 좋게 보이고 그에게 기쁨이 된다’고 하며 ‘정의의 하나님이 어디 계시냐’고 말합니다. [2of2 7–8] 악한 자들이 악을 행하는데 하나님의 징계도 공의도 나타나지 않으니 하나님은 그런 것을 좋아하시나 보다, 정의의 하나님이란 없다고 <span class="say">“신성모독적으로 말을 한다는 거죠”</span> [2of2 12] [2of2 9–14]</li>
+</ul>
+<p class="bq"><b>17</b> 너희가 말로 여호와를 괴롭게 하고도 이르기를 우리가 어떻게 여호와를 괴롭혀 드렸나이까 하는도다 이는 너희가 말하기를 모든 악을 행하는 자는 여호와의 눈에 좋게 보이며 그에게 기쁨이 된다 하며 또 말하기를 정의의 하나님이 어디 계시냐 함이니라 <span style="color:var(--muted);font-size:12px">(말 2:17, 개역개정)</span></p>
+<h3>하나님의 대답: 3:1 [2of2 15–27]</h3>
+<p class="bq"><b>1</b> 만군의 여호와가 이르노라 보라 내가 내 사자를 보내리니 그가 내 앞에서 길을 준비할 것이요 또 너희가 구하는 바 주가 갑자기 그의 성전에 임하시리니 곧 너희가 사모하는 바 언약의 사자가 임하실 것이라 <span style="color:var(--muted);font-size:12px">(말 3:1, 개역개정)</span></p>
+<ul>
+<li>하나님께서 사자를 보내시고, 그 사자가 여호와 앞에서 길을 준비하며, 백성들이 ‘주님 속히 오십시오’ 하고 구하는 그 주님이 갑자기 그의 성전에 임하실 것이고, 그 주님은 너희가 사모하는 언약의 사자이신데 곧 임하실 것이라는 대답입니다. [2of2 15–22]</li>
+<li>이 문제는 하박국 1장, 시편 73편, 욥기(자막 ‘엽기’ <span class="asr">[?]</span>)에 나타난 <span class="say">“신정론적인 질문”</span> [2of2 24]입니다. [2of2 23–25] 말라기의 답변은 <span class="say">“하나님께서 장차 임하실 것이다”</span> [2of2 27] 입니다. [2of2 26–27]</li>
+</ul>
+<h3>3:1의 네 주체 구별 [2of2 28–52]</h3>
+<div class="tw"><table><caption>교수님이 구별한 3:1의 네 표현(‘세 가지 표현, 정확하게는 네 가지’ [2of2 28–29])</caption><thead><tr><th>표현</th><th>누구인가 (교수님)</th><th>자막 줄</th></tr></thead><tbody>
+<tr><th>내가</th><td>여호와 하나님</td><td>30–31</td></tr>
+<tr><th>내 사자 / 그가 (길을 준비)</th><td>하나님의 사자 — 엘리야와 같은 내 사자, 세례 요한</td><td>31–32, 44–45, 50</td></tr>
+<tr><th>너희가 구하는 바 주</th><td>이스라엘 백성들이 오시기를 간절히 기도하는 주님 — 구약에서 주님은 여호와 하나님</td><td>33–34, 37–38, 46</td></tr>
+<tr><th>너희가 사모하는 바 언약의 사자</th><td>주님(여호와)이라고 할 수 있는데 ‘여호와의 사자’로 표현 → 메시아 그리스도</td><td>35–42, 47–48, 51</td></tr>
+</tbody></table></div>
+<ul>
+<li>‘여호와께서 갑자기 성전에 임하신다’고 했는데 곧 ‘언약의 사자가 임하신다’고 하므로, <span class="say">“여호와와 여호와의 사자는 같은 분이다”</span> [2of2 41] 라는 것을 이 말씀이 말합니다. [2of2 39–42]</li>
+<li>이 말씀은 신약에서 세례 요한과 그리스도의 오심으로 성취됩니다. [2of2 43] 3:1에는 같은 ‘사자’라는 말이 두 번 나오지만 주체가 다릅니다: <span class="say">“첫 번째 사자는 그리스도 앞에 오시는 그 여호와의 사자, 주님의 사자, 세례 요한을 말하고요”</span> [2of2 50] <span class="say">“두 번째 언약의 사자는 그리스도 그 자신을 말하는 것이다”</span> [2of2 51] [2of2 49–52]</li>
+</ul>
+<h3>정결케 하심과 정의의 회복 [2of2 53–66]</h3>
+<ul>
+<li>2절부터(자막 ‘2절부터 사전에’ <span class="asr">[?]</span>): 그 사자가 성전에 임하셔서 정결케 하시는 불로 금을 연단하듯 백성들을 연단하고, 은을 연단해 깨끗하게 하듯 레위 자손을 깨끗하게 하여, 그들이 공의로운 제물을 바치게 됩니다. [2of2 53–57]</li>
+<li>5절: 하나님의 정의의 회복 — 하나님께서 심판하러 임하셔서 점치는 자, ‘가늠하는 자’(자막 <span class="asr">[?]</span>), 거짓 맹세하는 자, 품꾼의 삯(자막 ‘삭세’)에 대해 억울하게 하는 자, 과부와 고아를 압제하는 자, 나그네를 억울하게 하는 자, 여호와를 경외하지 않는 자들에게 증언하시고 심판하십니다. [2of2 57–61] <span class="b-sup bdg">보충</span> 개역개정 말 3:5에는 ‘점치는 자에게와 간음하는 자에게와’로 되어 있습니다.</li>
+<li>넷째 논쟁의 함축: <span class="say">“예배를 정결하게 드리는 것과 사회적인 정의가 하나님의 한 공의 아래에 있다라는 것입니다”</span> [2of2 62] — <span class="say">“예배의 회복과 사회적인 정의의 회복이 같이 간다”</span> [2of2 63] 두 가지는 분리되지 않습니다. [2of2 62–64]</li>
+<li>이사야 1장, 아모스 5장, 미가 6장, 그리고 말라기 3:5가 똑같이 말하는 진리가 바로 예배의 회복과 사회적 공의의 회복은 같이 간다는 것입니다. [2of2 65–66]</li>
+</ul>
+<p class="bq"><b>2</b> 그가 임하시는 날을 누가 능히 당하며 그가 나타나는 때에 누가 능히 서리요 그는 금을 연단하는 자의 불과 표백하는 자의 잿물과 같을 것이라 <b>3</b> 그가 은을 연단하여 깨끗하게 하는 자 같이 앉아서 레위 자손을 깨끗하게 하되 금, 은 같이 그들을 연단하리니 그들이 공의로운 제물을 나 여호와께 바칠 것이라 <b>5</b> 내가 심판하러 너희에게 임할 것이라 점치는 자에게와 간음하는 자에게와 거짓 맹세하는 자에게와 품꾼의 삯에 대하여 억울하게 하며 과부와 고아를 압제하며 나그네를 억울하게 하며 나를 경외하지 아니하는 자들에게 속히 증언하리라 만군의 여호와가 말하였느니라 <span style="color:var(--muted);font-size:12px">(말 3:2-3,5, 개역개정)</span></p>
+</div>
+</div>
+
+<div class="sec" id="d5">
+  <div class="sh"><span class="sb">말 III-5</span><span class="st">다섯째 논쟁(3:6–12): 돌아오라 — 불변하시는 하나님과 십일조</span><div class="sl"></div></div>
+  <div class="card">
+<h3>나 여호와는 변하지 아니하나니 [2of2 67–85]</h3>
+<ul>
+<li>다섯째 논쟁은 3:6–12입니다. 6절에서 하나님은 변하지 않으신다, 그러므로 야곱의 자손들아 너희가 소멸되지 않는다고 선포하십니다. [2of2 67–70]</li>
+<li>‘변하지 않는다’는 것은 <span class="say">“존재론적으로 변하지 않는다”</span> [2of2 71] 는 말이 아니라 <span class="say">“언약적인 신실성을 말하는 것입니다”</span> [2of2 72] — 하나님은 맺은 언약에 신실하신 분이므로 약속을 반드시 지키시고, 그래서 너희가 소멸되지 않으며 하나님께서 끝까지 지키신다는 것입니다. [2of2 71–75]</li>
+<li>7절: 너희가 나의 규례를 지키지 않는다, 내게로 돌아오라 그러면 나도 너희에게 돌아가리라. 백성들은 <span class="say">“우리가 어떻게 해야 돌아갈 수 있습니까?”</span> [2of2 79] — 어떤 면에서 우리가 하나님을 떠나 죄를 범하고 있느냐는 말입니다. [2of2 76–81]</li>
+<li>8절: 너희가 나의 것을 도둑질하고도 어떻게 우리가 주의 것을 도둑질하였느냐고 한다 — 그것은 <b>십일조와 봉헌물</b>이며, 그 의무를 제대로 하지 않는 것이 하나님의 것을 도둑질하는 것입니다. [2of2 81–85]</li>
+</ul>
+<p class="bq"><b>6</b> 나 여호와는 변하지 아니하나니 그러므로 야곱의 자손들아 너희가 소멸되지 아니하느니라 <b>7</b> 만군의 여호와가 이르노라 너희 조상들의 날로부터 너희가 나의 규례를 떠나 지키지 아니하였도다 그런즉 내게로 돌아오라 그리하면 나도 너희에게로 돌아가리라 하였더니 너희가 이르기를 우리가 어떻게 하여야 돌아가리이까 하는도다 <b>8</b> 사람이 어찌 하나님의 것을 도둑질하겠느냐 그러나 너희는 나의 것을 도둑질하고도 말하기를 우리가 어떻게 주의 것을 도둑질하였나이까 하는도다 이는 곧 십일조와 봉헌물이라 <span style="color:var(--muted);font-size:12px">(말 3:6-8, 개역개정)</span></p>
+<h3>십일조의 구약적 맥락 [2of2 86–90]</h3>
+<ul>
+<li>십일조는 구약적 맥락에서 <span class="say">“언약적인 경제질서”</span> [2of2 86]와 관련됩니다: 레위인과 제사장들의 생계가 되고, 레위인·나그네·고아·과부에 대한 사회적 나눔으로 가난한 자들을 돕고 불평등을 회복하는 도구로 쓰였습니다. [2of2 86–88]</li>
+<li>그러므로 십일조와 봉헌물을 바르게 드리는 것이 언약 공동체의 사회적 측면을 유지하는 중요한 수단이었습니다. [2of2 89] 하나님의 불변성은 <span class="say">“언약의 약속을 포기하지 않는 신실함이다”</span> [2of2 90]</li>
+</ul>
+<h3>3:10 — 십일조는 번영의 자동공식인가 [2of2 91–118]</h3>
+<p class="bq"><b>10</b> 만군의 여호와가 이르노라 너희의 온전한 십일조를 창고에 들여 나의 집에 양식이 있게 하고 그것으로 나를 시험하여 내가 하늘 문을 열고 너희에게 복을 쌓을 곳이 없도록 붓지 아니하나 보라 <span style="color:var(--muted);font-size:12px">(말 3:10, 개역개정)</span></p>
+<ul>
+<li>어떤 학자들은 십일조가 <span class="say">“번영의 자동공식 인가?”</span> [2of2 91] 를 묻습니다. 성경은 하나님을 시험하면 안 된다고 하는데 유일하게 여기서 십일조를 드려 하나님을 시험해 보라고 하니, 오늘날 십일조를 하면 자동적으로 부자가 된다는 말이냐고 따질 수 있습니다. [2of2 91–97]</li>
+<li><span class="say">“자동적으로 부자가 된다는 그런 말은 아닙니다”</span> [2of2 98] 그렇게 말하는 것은 이 말씀이 신약시대에 적용되지 않는다는 뜻이 아니라, 하나님은 약속을 지키시는 분이지만 이 땅에서 반드시 그 약속이 이루어지지 않을 수도 있다는 뜻입니다. [2of2 100–102]</li>
+<li>이 말씀이 오늘날에도 적용되는가? <span class="say">“저는 적용이 된다고 봅니다”</span> [2of2 105] 그러나 이 땅에서 모든 사람에게 자동적으로 십일조하는 자에게 반드시 물질적인 축복을 다 준다고 해석할 수는 없고, 그 약속을 각 개인에게 어떻게 하실지는 <span class="say">“하나님의 전적인 주권이다”</span> [2of2 107] [2of2 103–107]</li>
+<li>교수님의 예: 가장 두드러진 예는 록펠러라고 봅니다. 침례교 신자로, 교수님 기억으로는 다섯 살 때쯤 어머니에게 동전을 받은 때부터 꼬박꼬박 십일조를 하고 예배 때 맨 앞에 앉고 주일성수를 엄격히 지킨 침례교 집사였으며, 하나님께서 엄청난 재산을 쌓도록 축복하셨다고 합니다. <span class="say">“물론 한 사람의 예의지만 이 말씀이 오늘날 우리에게도 유효하다”</span> [2of2 112] [2of2 108–112]</li>
+<li>설령 이 땅에서 물질적으로 축복하지 않으신다 할지라도, 이것은 하나님이 ‘나를 시험해 보라’고 말씀하시며 명령하신 것이므로 <span class="say">“우리는 십일조를 드리는 것이 하나님 앞에 바른 신앙의 태도다”</span> [2of2 114] [2of2 113–114]</li>
+<li>‘복을 쌓을 곳이 없도록 붓지 아니하나 보라’를 <span class="say">“경제적인 보상을 어떤 사는 그런 거래로 이해를 하면 안 된다는 거죠”</span> [2of2 116] — 언약적인 신실성을 회복해야 하며, 언약을 회복할 때 십일조를 드리고 종교적 의무를 바르게 하는 것이 신실성을 회복하는 길입니다. [2of2 115–119]</li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="d6">
+  <div class="sh"><span class="sb">말 III-6</span><span class="st">여섯째 논쟁(3:13–4:3): 판단 — 하나님을 섬기는 것이 헛되냐</span><div class="sl"></div></div>
+  <div class="card">
+<h3>완악한 말 [2of2 119–135]</h3>
+<ul>
+<li>여섯째 논쟁은 3:13–18, 혹은 4:3까지입니다. [2of2 119–121] 13절: 완악한 말로 하나님을 대적하면서 <span class="say">“우리가 무슨 말로 주를 대적하였나이까?”</span> [2of2 122] — 우리는 그런 적이 없다고 잡아뗍니다. [2of2 122–124]</li>
+<li>14절: 하나님을 섬기는 것이 헛되다 — 아무리 섬겨 봐야 하나님은 돌아보지도 복 주지도 않는다는 것입니다. [2of2 125–126] 악을 행하는 자들이 형통하고 악인이 의인을 핍박하고 교만한 자들이 복을 받고 불의한 자들이 심판을 피하는 것처럼 보이는 <span class="say">“부조리하고 불공평한 세상”</span> [2of2 128] 때문입니다. [2of2 127–129]</li>
+<li>이 불평은 2:17(‘모든 악을 행하는 자는 여호와의 눈에 좋게 보이며…’, 하나님의 정의는 없다)과 <span class="say">“같은 맥락의 말씀이라는 것이죠”</span> [2of2 135] [2of2 130–135]</li>
+</ul>
+<p class="bq"><b>13</b> 여호와가 이르노라 너희가 완악한 말로 나를 대적하고도 이르기를 우리가 무슨 말로 주를 대적하였나이까 하는도다 <b>14</b> 이는 너희가 말하기를 하나님을 섬기는 것이 헛되니 만군의 여호와 앞에서 그 명령을 지키며 슬프게 행하는 것이 무엇이 유익하리요 <span style="color:var(--muted);font-size:12px">(말 3:13-14, 개역개정)</span></p>
+<h3>기념책 [2of2 136–140]</h3>
+<ul>
+<li>16절: 하나님은 그들의 말을 분명히 들으시고, 여호와를 경외하는 자와 그 이름을 존중히 여기는 자를 위해 여호와 앞에 있는 기념책에 기록하셨습니다. 하나님이 오셔서 심판하실 때 그 책에 이름이 기록된 자들을 기억하시고 반드시 갚아 주십니다. [2of2 136–138]</li>
+<li>여섯째 논쟁이 말하는 것: <span class="say">“하나님을 섬기는 그러한 삶의 가치는 지금 당장의 어떤 결과가지고 판단을 할 수가 없다”</span> [2of2 138] — 하나님을 잘 섬겼는데도 가난하고 고난받고 당장 결과가 없더라도 하나님은 기념책에 기록하시고 기억하시고 갚아 주십니다. [2of2 138–140]</li>
+</ul>
+<p class="bq"><b>16</b> 그 때에 여호와를 경외하는 자들이 피차에 말하매 여호와께서 그것을 분명히 들으시고 여호와를 경외하는 자와 그 이름을 존중히 여기는 자를 위하여 여호와 앞에 있는 기념책에 기록하셨느니라 <b>17</b> 만군의 여호와가 이르노라 나는 내가 정한 날에 그들을 나의 특별한 소유로 삼을 것이요 또 사람이 자기를 섬기는 아들을 아낌 같이 내가 그들을 아끼리니 <b>18</b> 그 때에 너희가 돌아와서 의인과 악인을 분별하고 하나님을 섬기는 자와 섬기지 아니하는 자를 분별하리라 <span style="color:var(--muted);font-size:12px">(말 3:16-18, 개역개정)</span></p>
+<h3>4:1–3 — 용광로 불 같은 날 [2of2 141–152]</h3>
+<ul>
+<li>4:1은 여호와의 날을 말합니다. 하박국에서도 같았습니다: 불의한 세상을 왜 내버려 두시느냐 → 하나님이 심판하신다 → 어떻게 바벨론을 들어 유다를 심판하시느냐 → <span class="say">“오직 의인은 믿음으로 말미암아 살리라”</span> [2of2 145] — 부조리하고 불공평한 세상 속에서도 오직 의인은 믿음으로 하나님을 바라보며 살아가라. [2of2 141–147] <span class="b-sup bdg">보충</span> 개역개정 합 2:4는 ‘의인은 그의 믿음으로 말미암아 살리라’입니다.</li>
+<li>그처럼 4:1은 불의한 사회라 해도 용광로 불 같은 날, 여호와의 날이 이를 것이라고 합니다. 그날에 교만한 자와 악행하는 자를 심판하시고 지푸라기 같은 것을 다 불태우시며, 내 이름을 경외하는 너희에게는 공의로운 해가 떠올라 치료하는 광선을 비추고 외양간에서 나온 송아지같이 뛰리라 — 구원의 은혜가 임해 새로운 시대가 옵니다. [2of2 147–150]</li>
+<li>그래서 여호와의 날은 악한 자를 심판하시고 의로운 자를 구원하시는 <span class="say">“심판의 날 이자 구원의 날”</span> [2of2 151]이며, 말라기서는 <span class="say">“현재적인 불의에 대해서 하나님의 최종적인 공의를 선포하고 있다”</span> [2of2 152] 고 할 수 있습니다. [2of2 151–152]</li>
+</ul>
+<p class="bq"><b>1</b> 만군의 여호와가 이르노라 보라 용광로 불 같은 날이 이르리니 교만한 자와 악을 행하는 자는 다 지푸라기 같을 것이라 그 이르는 날에 그들을 살라 그 뿌리와 가지를 남기지 아니할 것이로되 <b>2</b> 내 이름을 경외하는 너희에게는 공의로운 해가 떠올라서 치료하는 광선을 비추리니 너희가 나가서 외양간에서 나온 송아지 같이 뛰리라 <b>3</b> 또 너희가 악인을 밟을 것이니 그들이 내가 정한 날에 너희 발바닥 밑에 재와 같으리라 만군의 여호와의 말이니라 <span style="color:var(--muted);font-size:12px">(말 4:1-3, 개역개정)</span></p>
+</div>
+</div>
+
+<div class="sec" id="concl">
+  <div class="sh"><span class="sb">말 III-7</span><span class="st">결론(4:4–6): 모세의 율법을 기억하라, 엘리야를 보내리라</span><div class="sl"></div></div>
+  <div class="card">
+<h3>[2of2 153–177]</h3>
+<p class="bq"><b>4</b> 너희는 내가 호렙에서 온 이스라엘을 위하여 내 종 모세에게 명령한 법 곧 율례와 법도를 기억하라 <b>5</b> 보라 여호와의 크고 두려운 날이 이르기 전에 내가 선지자 엘리야를 너희에게 보내리니 <b>6</b> 그가 아버지의 마음을 자녀에게로 돌이키게 하고 자녀들의 마음을 그들의 아버지에게로 돌이키게 하리라 돌이키지 아니하면 두렵건대 내가 와서 저주로 그 땅을 칠까 하노라 하시니라 <span style="color:var(--muted);font-size:12px">(말 4:4-6, 개역개정)</span></p>
+<ul>
+<li>4:4: 호렙(자막 ‘홉’)에서 온 이스라엘과 맺은 언약의 말씀, 언약의 계명을 기억하고 지키라. [2of2 153–155] 왜냐하면 5절: 여호와의 크고 두려운 날이 이르기 전에 선지자 엘리야를 보내실 것이기 때문입니다 — 크고 두려운 날이 오므로 하나님의 계명과 율법을 지켜야 합니다. [2of2 156–158]</li>
+<li>6절: 아버지의 마음을 자녀에게로, 자녀들의 마음을 아버지에게로 돌이키게 하리라 — <span class="say">“이것은 그 언약적인 회복을 말하는 것입니다”</span> [2of2 160] (뒤에서 다시 다룸 → <a href="#ntfulfill" style="color:var(--gold)">말 IV-8</a>). [2of2 159–163]</li>
+<li>‘선지자 엘리야를 보내겠다’는 말은 열왕기상 18장(자막 ‘11개 이상 18장’ <span class="asr">[?]</span>)에서 엘리야가 바알(자막 ‘바울’)과 아세라 선지자들을 죽이고 백성들의 마음을 하나님께로 돌이킨 것처럼, 백성들이 <span class="say">“언약적인 회개를 해야 될 것을 말하고 있는 부분이죠”</span> [2of2 164] — 율법을 지키고 언약적 회개를 통해 여호와의 날을 준비해야 합니다. [2of2 163–166]</li>
+<li>3:1의 ‘내 앞에서 길을 준비할 내 사자’는 주님이 오시기 전 선구자로 올 선지자, 세례 요한과 같은 주님의 사자입니다. [2of2 167–171] 4:5의 엘리야도 언약을 회복하고 회개할 길을 예비하는 엘리야, 곧 세례 요한의 사역입니다. [2of2 172–175] 신약에서 예수님은 ‘내 사자’와 ‘선지자 엘리야’를 세례 요한의 사역이라고 분명하게 말씀하셨고, 구약 본문의 직접적 의미가 신약에서 성취되고 있습니다. [2of2 176–178]</li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="debate">
+  <div class="sh"><span class="sb">말 IV-1</span><span class="st">신학적 쟁점 일곱 가지</span><div class="sl"></div></div>
+  <div class="card">
+<p>여섯 논쟁을 살피며 조금씩 다룬 해석적·신학적 쟁점을 다시 정리하면 <span class="say">“일곱 가지 정도로 우리가 뽑을 수가 있다”</span> [2of2 179] 고 합니다: 선택과 사랑, 열방의 제사, 이혼 본문, 언약의 사자, 십일조, 공의로운 해(자막 ‘공의로 인해’ <span class="asr">[?]</span>), 엘리야와 정경. [2of2 178–181]</p>
+<h3>① 선택과 사랑 — 예언이 아니라 모형론 [2of2 182–204]</h3>
+<ul>
+<li>‘야곱은 사랑했고 에서는 미워했다’는 언약적 선택을 말합니다. 하나님께서 아브라함에게 주신 언약을 야곱을 통해 계승하게 하시고 야곱을 아브라함의 진정한 씨로 선택하셨다는 것입니다. ‘사랑했다’ = 언약적 선택, ‘미워했다’ = 언약적 유기(선택하지 않음)의 대조입니다. [2of2 182–185]</li>
+<li>그것이 다음 절에서 민족적 역사 안에서 나타나 두 개인의 선택·비선택이 이스라엘과 에돔 두 민족의 선택·비선택으로 발전하고, 로마서 9:10–13에서는 구원에 있어서 하나님의 주권을 말하는 바울의 논증 근거가 됩니다. [2of2 186–190]</li>
+<li>말라기는 우선 이스라엘과 에돔에 대한 언약의 역사를 말하는데, 바울은 그것을 <span class="say">“모형론적으로”</span> [2of2 191] 구원에 있어서의 선택으로 적용·해석했다는 것입니다. [2of2 191–193]</li>
+<li>모형론이라고 하는 이유: <span class="say">“이 말씀 자체가 예언의 본문이 아니라는 것입니다”</span> [2of2 194] 선지자들은 망원경으로 보듯 가까운 미래와 먼 미래를 다 말할 수 있고, 종말론적 비전을 다루는 본문은 먼 미래를 직접 말할 수 있지만, 이 본문은 ‘주께서 어떻게 우리를 사랑하였나이까’ 하는 당시 이스라엘 백성에게 하신 말씀이라 종말론적 배경이 없습니다. 그래서 신약시대를 곧바로 예언한 표현이 아니라 모형론적으로 적용될 수 있다는 것입니다. [2of2 194–204]</li>
+</ul>
+<h3>② 열방의 정결한 제사 (1:11) [2of2 205–211]</h3>
+<ul>
+<li>열방이 각처에서 여호와의 이름을 위해 분향하며 깨끗한 제물을 드린다는 것이 이방 제의를 인정한다는 말인가? <span class="say">“그게 아니라는 거죠”</span> [2of2 207] 미래의 열방이 여호와께로 돌아와 하나님의 백성이 되어 깨끗한 예배를 드리고 보편적으로 하나님을 경배하게 된다는 의미입니다. [2of2 205–209]</li>
+<li>예배를 바르게 드리지 못하는 이스라엘과 종말에 깨끗한 예배를 드릴 이방인들을 대조해 이스라엘의 제물과 제사를 책망하는 부분입니다. [2of2 210–211]</li>
+</ul>
+<h3>③ 이혼 본문 (2:16) [2of2 211–215]</h3>
+<ul>
+<li>‘이혼을 미워하신다’의 주어는 전통적으로 여호와로 이해하는 것이 보편적이고, 아내를 미워해 내보내는 불성실한 남편에 대한 비판으로 해석하는 방법도 있습니다. [2of2 211–213] 그러나 그것은 <span class="say">“크게 중요하지는 않고요”</span> [2of2 214] 어느 쪽이든 가정·공동체 안의 언약적 불신실함을 비판하는 본문이라는 점은 변함없습니다. <span class="say">“핵심은 결혼 언약의 배신과 불의에 대한 책망”</span> [2of2 215]입니다. [2of2 214–215] <span class="b-exam bdg">⭐ 교수 강조</span></li>
+</ul>
+<h3>④ 나의 사자와 언약의 사자 (3:1) [2of2 216–221]</h3>
+<ul>
+<li>반복해 말씀드렸듯 나의 사자(자막 ‘예나의 사자’·‘요나의 사자’ <span class="asr">[?]</span>)는 길을 준비하는 선구자이고, 주님은 여호와 자신입니다. 여호와 자신이 성전에 임하시겠다 하고 곧 언약의 사자가 임하겠다고 하므로, 이것은 <span class="say">“여호와 주님과 언약의 사자 그리스도가 같은 분이다”</span> [2of2 220] 라는 것을 말하는 <span class="say">“문학적인 장치다”</span> [2of2 221] [2of2 216–221]</li>
+</ul>
+<h3>⑤ 십일조는 오늘날 교회의 의무인가 [2of2 222–239]</h3>
+<ul>
+<li>먼저 당시의 언약적 경제질서를 위해 십일조가 굉장히 중요했다는 구약적 배경이 있습니다. [2of2 222–223] 고린도후서 8–9장과 고린도전서 9:7–14가 헌금의 원리를 말하는데, <span class="say">“중요한 것은 마태복음 23장 23절”</span> [2of2 224]입니다. [2of2 224–226]</li>
+</ul>
+<p class="bq"><b>23</b> 화 있을진저 외식하는 서기관들과 바리새인들이여 너희가 박하와 회향과 근채의 십일조는 드리되 율법의 더 중한 바 정의와 긍휼과 믿음은 버렸도다 그러나 이것도 행하고 저것도 버리지 말아야 할지니라 <span style="color:var(--muted);font-size:12px">(마 23:23, 개역개정)</span></p>
+<ul>
+<li>예수님은 십일조를 명시적으로 ‘드리라’고 하지는 않으셨지만 <span class="say">“버리지 말라 이렇게 말씀을 하고 있습니다”</span> [2of2 228] 서기관과 바리새인들은 큰 밭의 곡식이 아니라 집 마당 한두 평 텃밭의 박하·회향·근채(자막 ‘근처’·‘회한’ 등)까지 십일조를 하면서 정의와 긍휼과 믿음은 버렸다고 책망받았고, ‘이것도 행하고 저것도 버리지 말아야 한다’ — 그 십일조도 버리지 말아야 한다는 것입니다. [2of2 227–233]</li>
+<li>그러므로 <span class="say">“십일조는 예수님께서 인정하시는 신약의 제도라고 이야기를 할 수가 있다”</span> [2of2 234] 신약에도 십일조 제도가 이어진다고 함축하므로 십일조 자체에 대해 오늘날에도 교회의 의무라고 말할 수 있습니다. [2of2 234–236] 물론 그것은 언약적인 신뢰와 공동체적 책임의 회복을 말하며, 십일조를 통해 교회 안에서 성직자 등 감당해야 할 책임들을 감당할 수 있게 됩니다. [2of2 237–239]</li>
+</ul>
+<h3>⑥ 공의로운 해 (4:2) — 메시아 칭호인가 [2of2 239–254]</h3>
+<ul>
+<li>어떤 사람들은 ‘공의로운 해’(자막 ‘경이로운 해’ <span class="asr">[?]</span>)를 메시아적으로 해석하지만, <span class="say">“직접적인 문맥으로서는 메시아는 아니라고 볼 수가 있습니다”</span> [2of2 241] [2of2 239–241]</li>
+<li>이유: 4:1에서 용광로 불 같은 여호와의 날이 이르러 악한 자들이 심판받는다고 하고, 내 이름을 경외하는 너희에게는 공의로운 해가 떠오른다고 하므로, 이것은 심판과 반대되는 구원과 치유의 의미입니다. 메시아가 직접 임하는 것을 말하는 본문이라기보다, 심판과 구원이라는 대조적인 하나님의 사역 속에서 구원의 부분을 말하는 것이 본문의 더 직접적인 의미입니다. [2of2 242–248]</li>
+<li>그러나 종말론적으로 공의로운 해, 하나님의 구원이 그리스도 안에서 성취되는 것을 볼 때 그리스도에 대한 상징적 표현이라고 <span class="say">“볼 수는 있지 않을까 이렇게 생각이 됩니다”</span> [2of2 250] [2of2 249–250] 정리: 직접적인 메시아 칭호는 아니지만 하나님의 구원과 공의를 표현하는 시적인 메시지이며, 확장해 종말론적으로 해석하면 메시아를 지칭하는 것으로 볼 수도 있으나, 원문에서는 하나님의 구원과 공의를 말한다고 보는 것이 적절합니다. [2of2 251–254]</li>
+</ul>
+<h3>⑦ 엘리야의 도래와 정경의 결론 (4:4–6) [2of2 255–267]</h3>
+<ul>
+<li>5절의 엘리야는 미래에 올 엘리야이며, 예수님께서 세례 요한이라고 말씀하셨습니다. [2of2 255–256]</li>
+<li>어떤 사람들은 엘리야가 문자적으로 다시 올 것이라고 해석하는데, <span class="say">“그것이 타당하다고는 보여지지 않습니다”</span> [2of2 258] 세대주의자들은 아마 재림 이전에 진짜 엘리야가 올 것이라고 해석할 것 같다고 합니다. [2of2 257–260]</li>
+<li>또 변화산에서 엘리야가 모세와 함께 나타나 예수님과 대화한 것을 문자적 성취로 해석하기도 하는데, <span class="say">“그렇게 해석하는 학자들이 얼마나 있을지 그것은 의문입니다”</span> [2of2 264] — 조금 더 나아간 것으로 보인다고 합니다. [2of2 261–265]</li>
+<li>어쨌거나 결론 부분에서 모세 전통과 엘리야 전통이 결합되면서 율법과 언약의 말씀을 지켜야 할 것과 선지자들이 촉구했던 회개를 해야 할 것을 말하고 있다는 것이 <span class="say">“분명한 메시지라고 볼 수가 있습니다”</span> [2of2 267] [2of2 266–267] <span class="b-exam bdg">⭐ 교수 강조</span></li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="message">
+  <div class="sh"><span class="sb">말 IV-2</span><span class="st">구약 본문 해석의 네 단계</span><div class="sl"></div></div>
+  <div class="card">
+<h3>[2of2 268–272]</h3>
+<ol>
+<li>본문과 언어 자체를 살펴본다. [2of2 268]</li>
+<li>그것과 관련된 역사와 언약을 언약적·역사적 관점에서 살펴본다. [2of2 268–269]</li>
+<li>정경적으로 — 12선지서 안에서, 선지서 안에서, 구약 안에서, 신구약 전체 안에서 어떻게 이해되는지 정경적 발전의 관점으로 살펴본다. [2of2 269–271]</li>
+<li>오늘날 우리에게 어떤 의미를 가지는지 해석하고 적용한다. [2of2 272]</li>
+</ol>
+</div>
+</div>
+
+<div class="sec" id="character">
+  <div class="sh"><span class="sb">말 IV-3</span><span class="st">여섯 논쟁이 드러내는 하나님의 성품</span><div class="sl"></div></div>
+  <div class="card">
+<h3>[2of2 273–283]</h3>
+<div class="tw"><table><thead><tr><th>논쟁</th><th>교수님</th><th><span class="b-add bdg">강의안</span> 신학적 주장</th></tr></thead><tbody>
+<tr><th>1</th><td>사랑하시는 하나님 [274]</td><td>G은 자기 백성을 사랑하신다(1:2)</td></tr>
+<tr><th>2</th><td>아버지이신 하나님, 크신 왕이신 하나님 — 하나님에 대한 참된 경외 [275–276]</td><td>G은 Is의 아버지이자 주인이시다(1:6)</td></tr>
+<tr><th>3</th><td>관계에 있어서 신실하신 분 [277–278]</td><td>G은 Is의 아버지이자 창조주이시다(2:10)</td></tr>
+<tr><th>4</th><td>공의의 하나님, 공의의 심판자 [278–279]</td><td>G은 공의로운 G이시다(2:17)</td></tr>
+<tr><th>5</th><td>변하지 않으시는 불변의 하나님, 언약을 지키시고 끝까지 유지하시는 하나님 [279]</td><td>G은 변하지 않으시는 분이시다(3:6)</td></tr>
+<tr><th>6</th><td>용광로 불 같은 날에 악인과 교만한 자를 심판하시고 경외하는 자에게 구원을 베푸시는 공의의 하나님 [280–281]</td><td>G은 정직하시다(3:13)</td></tr>
+</tbody></table></div>
+<ul>
+<li>그래서 말라기서는 하나님의 성품을 예배와 윤리와 삶, 성도들의 삶, 그리고 심판과 소망의 근거로 제시한다고 볼 수 있습니다. [2of2 282–283]</li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="covenants">
+  <div class="sh"><span class="sb">말 IV-4</span><span class="st">말라기의 세 가지 언약</span><div class="sl"></div></div>
+  <div class="card">
+<h3>[2of2 284–292]</h3>
+<ol>
+<li><b>레위와의 언약</b> — 제사장들의 규례 [2of2 284] <span class="b-add bdg">강의안</span> 2:8</li>
+<li><b>조상들과의 언약</b> — 아브라함을 선택하시고 모세에게 주신 시내산 언약 [2of2 285] <span class="b-add bdg">강의안</span> 2:10</li>
+<li><b>결혼 언약</b> — 가정 안에서 [2of2 287] <span class="b-add bdg">강의안</span> 2:14 – 2:16</li>
+</ol>
+<ul>
+<li>예배에서, 공동체 안에서, 가정 안에서 언약을 지켜야 한다는 것입니다. [2of2 286–289]</li>
+<li>언약의 사자는 언약적 질서에서 잘못된 질서를 심판하고 ‘정교’(자막 <span class="asr">[?]</span>)를 통해 질서를 회복할 사자이며, 그리스도께서 오셔서 믿지 않는 자들을 심판하시고 믿는 자들을 구원하시는 사역을 말한다고 볼 수 있습니다. [2of2 289–292]</li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="ethic">
+  <div class="sh"><span class="sb">말 IV-5</span><span class="st">참된 예배는 언약적 윤리와 분리될 수 없다</span><div class="sl"></div></div>
+  <div class="card">
+<h3>[2of2 293–312]</h3>
+<ul>
+<li>말라기의 신학적 메시지 중 하나: <span class="say">“참된 예배는 언약적인 윤리와 분리될 수 없다라는 것입니다”</span> [2of2 294] [2of2 293–294] 예배와 삶의 여러 영역에서 언약적 책임이 나타납니다. [2of2 295]
+  <ul>
+  <li>흠 있는 제물을 드리는 것 [2of2 296]</li>
+  <li>제사장들이 직무를 감당하지 못한 것 — 레위 언약 위반 [2of2 297–298]</li>
+  <li>혼인을 중히 여기지 않고 배우자를 배신·이혼하고 배우자와 자녀를 학대하는 것 — 가정 안의 불성실 [2of2 299–301]</li>
+  <li>고아·과부·나그네 같은 가난한 자들과 품삯을 착취하는 것 [2of2 301]</li>
+  <li>십일조와 봉헌물을 제대로 드리지 않는 것 — 공동체를 훼손하는 행위 [2of2 302]</li>
+  </ul></li>
+<li><span class="say">“우리가 알아야 될 것은 어떤 외적인 종교적인 그 형식이나 틀, 이런 것들이 회복된다 할지라도 언약적인 신실함, 이것은 자동적으로 회복이 되지 않는다”</span> [2of2 303] — 언약적인 신실함은 마음의 모든 부분, 삶의 모든 영역에 관련되기 때문입니다. [2of2 303–304] <span class="b-exam bdg">⭐ 교수 강조</span></li>
+</ul>
+<h3>교수님의 예: 요시야의 개혁 [2of2 305–312]</h3>
+<ul>
+<li>교수님이 며칠 전 요시야의 개혁을 살펴보았는데, 요시야는 ‘문화세’(자막 <span class="asr">[?]</span> — [불명확] 후보: 므낫세, 아래 교정 참조)가 만든 모든 우상과 산당을 다 제거할 만큼 철저하게 개혁했지만, 하나님은 그 죄로 인해 성전과 예루살렘을 버리기로 하신 결정을 바꾸지 않으시고 멸망에 넘겨주셨습니다. [2of2 305–307] <span class="say">“너무나 두려운 마음이 들었는데요”</span> [2of2 308]</li>
+<li>왜 요시야의 개혁이 그 죄를 뒤집지 못했는가? 저질러 놓은 죄가 너무 컸고, 의로운 자들을 죽이며 공동체 안에서 흘린 피가 제대로 갚아지지 않았기 때문이라고 합니다. [2of2 308–310]</li>
+<li>의미: 외적인 종교 행위나 삶이 회복되어도 마음 구석구석이 회복되지 않는다면 형식적인 회복은 어떤 면에서 무의미합니다. 그런 노력 자체는 선하고 하나님 앞에 드려질 만하지만, 마음의 변화와 삶의 전 영역의 변화 없이는 큰 의미가 없다는 것입니다. [2of2 311–312]</li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="theodicy">
+  <div class="sh"><span class="sb">말 IV-6</span><span class="st">하나님의 공의 — 신정론적 응답</span><div class="sl"></div></div>
+  <div class="card">
+<h3>[2of2 313–317]</h3>
+<ul>
+<li><span class="say">“하나님의 공의는 현재 심판과 미래 나라에서 궁극적으로 이루어진다”</span> [2of2 313] 하나님은 지금 불의를 고발하시고 말씀으로 위로하시며 신원하겠다고 하시고, 종말론적으로 여호와의 날에는 억울함을 당한 자들에게 보상하시고 악을 행하는 자들을 분명히 심판하십니다. [2of2 314]</li>
+<li>말라기의 신정론적 응답: <span class="say">“하나님은 불의를 방치하시는 것이 아니다. 반드시 갚으시는 분이시다”</span> [2of2 316] [2of2 315–316] <span class="b-exam bdg">⭐ 교수 강조</span></li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="twelve">
+  <div class="sh"><span class="sb">말 IV-7</span><span class="st">12선지서의 결론으로서의 말라기</span><div class="sl"></div></div>
+  <div class="card">
+<h3>[2of2 317–331]</h3>
+<ul>
+<li><span class="say">“우리가 정리해야 되는 부분”</span> [2of2 317]: 말라기서는 12선지서의 맨 마지막 책으로서 12선지서를 결론짓습니다. 12선지서(자막 ‘12 손짓’)에 나온 중요한 종말론의 핵심 주제들이 말라기서에 열거되면서 마무리·정리됩니다. [2of2 317–319]</li>
+</ul>
+<div class="tw"><table><caption>교수님이 짝지은 12선지서의 주제와 말라기</caption><thead><tr><th>주제</th><th>앞 선지서</th><th>말라기</th><th>자막 줄</th></tr></thead><tbody>
+<tr><th>언약적 사랑</th><td>호세아 1–3장, 11장</td><td>1:2–5 언약적 신실함·사랑</td><td>320–321</td></tr>
+<tr><th>참된 예배와 윤리</th><td>아모스 5장, 미가 6장</td><td>같은 비판이 나타남</td><td>322</td></tr>
+<tr><th>하나님의 심판과 정의</th><td>호세아 4–10장, 미가 1·3장</td><td>3:5</td><td>323–324</td></tr>
+<tr><th>여호와의 날의 회개와 돌아옴</th><td>요엘 2장, 스가랴 1장</td><td>말라기에 나타남, 여호와의 날 요약</td><td>324–325</td></tr>
+<tr><th>남은 자 구원의 약속</th><td>아모스, 스바냐 등에 반복</td><td>말라기에서 맺음</td><td>326–327</td></tr>
+<tr><th>율법과 예언</th><td>12선지서의 언약 전통</td><td>4:4–6에서 종합하며 결론</td><td>328</td></tr>
+</tbody></table></div>
+<ul>
+<li>정경적으로 말라기가 말하는 것: 하나님은 언약적 사랑을 아직도 가지고 계시고, 지금 유다 백성의 불성실을 고발하시면서, 여호와의 날이 이르러 하나님의 공의가 나타날 것이므로 지금 <span class="say">“너희들이 나에게로 돌아오라”</span> [2of2 330] — 이것이 <span class="say">“말라기의 신학이다”</span> [2of2 331] [2of2 329–331]</li>
+</ul>
+</div>
+</div>
+
+<div class="sec" id="ntfulfill">
+  <div class="sh"><span class="sb">말 IV-8</span><span class="st">말라기와 신약 — 4:6 아버지들의 마음</span><div class="sl"></div></div>
+  <div class="card">
+<h3>[2of2 332–348]</h3>
+<ul>
+<li>나의 길을 준비하는 사자는 세례 요한에 대한 예언이고, 엘리야의 회개 사역(4:6)이 이어집니다. [2of2 332–334]</li>
+<li>4:6의 아버지와 자녀가 누구인가? 어떤 사람은 아버지 = 하나님 아버지, 자녀 = 이스라엘 백성으로 보아, 깨어진 언약을 회복하는 하나님의 마음과 백성들의 마음이 서로에게 돌아가는 것이고 세례 요한이 그런 사역을 위해 왔다고 해석합니다. [2of2 335–340] 교수님은 <span class="say">“그건 잘못된 해석이죠”</span> [2of2 340] 라고 합니다. [2of2 340]</li>
+<li>이유: ‘아버지의 마음’은 히브리어로 ‘예레브 아버트’(자막 <span class="asr">[?]</span>), <span class="say">“아버지 들의 마음이에요. 복수형입니다”</span> [2of2 342] — 그러므로 가정 안의 아버지들입니다. [2of2 341–344]</li>
+<li>가정 안의 아버지들의 마음이 자녀에게 돌이키는 것이 여호와의 날과 무슨 관계인가? 이것은 공동체 안에서의 언약적 회복을 말합니다. 메시아가 오고 여호와의 날이 와서 심판과 회복이 이루어질 때, 그 회복은 하나님과 백성 사이뿐 아니라 공동체 안에서, 그리고 가정 안에서의 관계 회복까지 이루어진다는 것입니다. [2of2 344–347]</li>
+<li>그래서 이 말씀은 <span class="say">“가정 안에서의 그 관계의 회복이 주님의 오심에 굉장히 중요한 결정적인 부분이다”</span> [2of2 348] 라는 것을 말한다고 볼 수 있습니다. [2of2 347–349] <span class="b-exam bdg">⭐ 교수 강조</span></li>
+</ul>
+</div>
+</div>
+
+<div class="emph"><h3>⭐ 말라기가 가르치는 세 가지 교훈 [2of2 349–355]</h3>
+<ol>
+<li><b>변함없는 사랑</b>: 하나님은 변함없는 언약적 사랑을 가지고 계시며, 이스라엘의 불성실함에도 언약을 포기하지 않으십니다. [2of2 350–351]</li>
+<li><b>예배와 삶의 신실성</b>: 하나님 앞에 드리는 예배와 신앙적인 삶의 신실함, <span class="say">“이 두 가지는 같이 간다”</span> [2of2 353] [2of2 352–353]</li>
+<li><b>공의와 소망</b>: 여호와의 날에 악한 자를 심판하시고 경외하는 자에게 구원과 치유를 주시는 공의로우신 하나님에 대한 소망을 <span class="say">“우리가 알아야 할 것입니다”</span> [2of2 354]</li>
+</ol>
+<p style="margin-top:6px">말라기가 가르치는 것: <span class="say">“성전의 회복은 성전의 재건 회복의 시작이지만, 하나님의 그 언약적인 신실성과 하나님의 공의가 그 궁극적인 그 완성, 궁극적인 회복을 완성한다”</span> [2of2 355]</p>
+</div>
+
+<div class="sec" id="synth">
+  <div class="sh"><span class="sb">말 IV-9</span><span class="st">학개·스가랴·말라기 — 포로 후 세 선지서의 회복 신학</span><div class="sl"></div></div>
+  <div class="card">
+<h3>세 책 종합 [2of2 356–375]</h3>
+<p>맨 앞에서 말했듯 학개·스가랴·말라기 세 권이 함께 회복의 신학을 말합니다. [2of2 356]</p>
+<div class="tw"><table><thead><tr><th>책</th><th>교수님 정리</th><th>자막 줄</th></tr></thead><tbody>
+<tr><th>학개</th><td>성전 재건이 핵심 메시지. 너희의 행위를 살피라, 우선순위를 살피라 — 기근이라는 언약적 저주를 돌아보고 다시 순종하여 우선순위를 회복하고 성전을 지어라. 그 성전에 하나님의 임재가 나중에 더 크게 나타날 것이라는 종말론적 약속.</td><td>357–361</td></tr>
+<tr><th>스가랴</th><td>너희는 내게로 돌아오라 그리하면 내가 너희에게로 돌아가리라 — ‘돌아간다’는 단어가 <span class="say">“언약의 회복에 있어서 가장 결정적인 그런 핵심”</span> [2of2 362]. 회복의 가장 기초적인 출발점은 하나님께로 돌아가는 것이며, 그때 메시아적 왕권과 ‘종결’(자막 <span class="asr">[?]</span>), 열방이 돌아오는 일이 나타난다. 학개처럼 성전 재건에서 시작했지만 종말론적 환상이 메시아 왕국과 메시아의 속죄까지 확장된다.</td><td>361–366</td></tr>
+<tr><th>말라기</th><td>종말론적 심판과 구원이 나타나기 전에 지금 어떻게 신실하게 살아야 하는가 — 지금 나에게로 돌아오라, 율법을 지키고 회개하라, 참된 예배와 관계를 회복하고 사회적 정의를 회복하라. 불의하고 불공평한 사회 속에서 하나님의 공의와 구원이 이루어지지 않는 것 같은 날이라도 하나님께서 언젠가 반드시 오셔서 공의를 행하시고 의로운 자를 구원하고 치유하실 날이 있다.</td><td>367–372</td></tr>
+</tbody></table></div>
+<ul>
+<li>학개·스가랴·말라기는 <span class="say">“성전재건이라는 역사적인 재건, 그리고 언약적인 공동체 회복을 통해서 종말론적인 공의를 완성하게 되는 이런 어떤 시나리오를 상정하고 있는 것이”</span> [2of2 373] 포로 후 세 선지서(자막 ‘포로후세선지서’)라고 할 수 있습니다. [2of2 372–373]</li>
+<li>마지막에 참고 문헌 목록을 보여 준다고 하지만(‘참고 문헌 목록입니다’) 목록 내용은 자막에 나오지 않습니다. [2of2 374–375]</li>
+</ul>
+</div>
+</div>
+
+<div class="verify" id="check">
+  <h3>자막 오인식 의심 [?] 및 교수 발언 [보충]</h3>
+  <p><b>[?] 자막 오인식 의심</b> (문맥 근거. 확정이 아니면 표기 그대로 둠): 전체 ‘학계’·‘학교’·‘합계’·‘학예서’→학개 · 1of2 1 등 ‘말라기 서예’·‘말라기 서’·‘말라기소’(1of2 145)·‘말라기스’(2of2 293)→말라기서 · 1of2 21–22 ‘타악’, ‘돌아누빔, 케투빔’ — 유대교 정경의 이름과 세 부분(오경·선지서·성문서)을 말한 대목으로, 히브리어 명칭 표기는 확정 불가 · 1of2 23 ‘히브리 정경자’ 불명 · 1of2 36–37, 71 ‘달이 오왕’→다리오왕 · 1of2 37 ‘520년부터 528년’ — 13주차 노트에서 스가랴 1–8장 날짜 범위를 520–518로 읽음(숫자 불확실) · 1of2 50 ‘인클루지어’(inclusio로 들림, 철자 미확인) · 1of2 55 ‘학교서’ · 1of2 57–58 ‘언약의 신실하라’→언약에 신실하라 · 1of2 65 ‘메데파사’→메대·바사 · 1of2 67 ‘한 십몇 년, 한 2, 3년’ 불명 · 1of2 69 ‘주전 55년’→1of2 102의 515년으로 읽힘 · 1of2 70 ‘4508년’, ‘4405년’ 숫자 불확실(에스라·느헤미야 귀환 연도) · 1of2 79 ‘심부름권’, ‘나이 사자’ · 1of2 84 ‘손자 이름’→선지자 이름? · 1of2 104 ‘예후다’→예후드 · 1of2 107 ‘에스라 느헤미야 3’·108 ‘헤미아사’ · 1of2 113, 118 ‘위기를 막고’→위기를 맞고 · 1of2 115 ‘흠씬 흠이 있는’ · 1of2 157 ‘공리’→공의(2of2 1) · 1of2 162–163 ‘돌아옵니다’, ‘돌아온’→돌아오라 · 1of2 164 ‘지리고’→드리고 · 1of2 201 ‘애써’→에서 · 1of2 202 ‘4절과 4절’ 불명(3–4절?) · 1of2 204 ‘에드먼’→에돔 · 1of2 205 ‘애서’→에서 · 1of2 209, 2of2 194, 203 ‘묘했다’→미워했다 · 1of2 212 ‘열쇠’→에서 · 1of2 213 ‘예수’→에서 · 1of2 220 ‘귀한 공동체’→귀환 공동체 · 1of2 239 ‘분양’→분향 · 1of2 250 ‘레이와 세운나의 언약’→레위와 세운 나의 언약 · 1of2 253 ‘비너스’ — 민수기 25장의 평화의 언약 대상(강의안 민25:11-13)으로, 이름 표기 확정 불가. [불명확] 후보: <b>비느하스</b> — 개역개정 민 25:11 ‘제사장 아론의 손자 엘르아살의 아들 비느하스가…’, 25:12 ‘그러므로 말하라 내가 그에게 내 평화의 언약을 주리니’, 25:13 ‘그와 그의 후손에게 영원한 제사장 직분의 언약이라…’가 교수님 설명(평화의 언약, 영원한 제사장 직분)과 맞음. 자막 표기로는 확정하지 않음 · 1of2 257 ‘레위 위의 언약’ · 1of2 261 ‘집계하는 자할’→집례하는 자 · 1of2 267 ‘이 에 유다’ · 1of2 278 ‘선교를 욕대게’→성결을 욕되게(말 2:11) · 1of2 290 ‘요나는 이혼하는 것과’→나는 · 1of2 293 ‘패쓰면서도’ · 2of2 16 ‘보관 보라’→보라 · 2of2 24 ‘엽기’→욥기 · 2of2 44 ‘보내 린이’ · 2of2 53 ‘2절부터 사전에’ 불명(2–4절?) · 2of2 59 ‘가늠하는 자’(개역개정은 ‘간음하는 자’), ‘삭세’→삯 · 2of2 119 ‘여섯 번째 논쟁은 요, 2.’ 불명 · 2of2 124 ‘잡아댄다’→잡아뗀다 · 2of2 153–154 ‘홉’→호렙, ‘윤례’→율례 · 2of2 164 ‘11개 이상 18장’→열왕기상 18장, ‘바울과 아세라 아스트라’→바알과 아세라 · 2of2 180 ‘공의로 인해’→공의로운 해 · 2of2 216 ‘예나의 사자’, ‘요나의 사자’→(내)나의 사자 · 2of2 217 ‘주님은 호와 자신’→여호와 자신, ‘곧 곳이라고’ · 2of2 226 ‘근처에’→근채, ‘저 버렸도다’ · 2of2 229–230 ‘회한’, ‘바하해양 근처’→박하·회향·근채 · 2of2 231 ‘혈과 믿음’ · 2of2 240 ‘경이로운 해’→공의로운 해 · 2of2 246 ‘외환관에서나온 송아지 같이띠리라’ · 2of2 289 ‘정교를 통해서’ 불명(정결?) · 2of2 306–310 ‘문화세’·‘문화사’ — 요시야 이전 왕의 이름으로 들리나 표기 확정 불가. [불명확] 후보: <b>므낫세</b> — 개역개정 왕하 23:26 ‘그러나 여호와께서 유다를 향하여 내리신 그 크게 타오르는 진노를 돌이키지 아니하셨으니 이는 므낫세가 여호와를 격노하게 한 그 모든 격노 때문이라’, 왕하 24:3–4 ‘…이는 므낫세의 지은 모든 죄 때문이며 또 그가 무죄한 자의 피를 흘려 그의 피가 예루살렘에 가득하게 하였음이라…’가 교수님 설명(요시야의 개혁에도 그 죄로 버리심, 의로운 자들의 피)과 맞음. 교수님이 이름을 또렷이 말한 것은 자막으로 확인되지 않으므로 사실로 확정하지 않음 · 2of2 309 ‘훈련들이’ 불명 · 2of2 319 ‘12 손짓’→12선지서 · 2of2 322 ‘미가스6장’→미가 6장 · 2of2 330 ‘고발고백 고발’ · 2of2 341 ‘예레브 아버트’ — ‘아버지들의 마음’의 히브리어 발음, 표기 확정 불가 · 2of2 359 ‘학예서’ · 2of2 365 ‘메시아적인 종결’ 불명 · 2of2 366 ‘학교서’ · 2of2 373 ‘포로후세선지서’→포로 후 세 선지서</p>
+  <p><b>[보충] 교수 발언과 성경 본문·강의안의 차이</b></p>
+  <ul>
+    <li><b>야곱과 에서(1of2 197):</b> ‘2장 마지막에 보면’(자막)이라고 하나 ‘내가 야곱을 사랑하였고 에서는 미워하였으며’는 개역개정 말 1:2 끝–1:3입니다.</li>
+    <li><b>아버지·주인(1of2 223):</b> ‘2장 6절’(자막)이라고 하나 아버지·주인 말씀은 말 1:6이고, 강의안도 둘째 논쟁을 1:6–2:9로 적습니다. (2:6–7은 1of2 257에서 따로 바르게 인용)</li>
+    <li><b>말 3:5의 목록(2of2 59):</b> 자막 ‘가늠하는 자’ — 개역개정은 ‘점치는 자에게와 간음하는 자에게와 거짓 맹세하는 자에게와…’입니다. 오인식일 가능성이 큽니다.</li>
+    <li><b>합 2:4(2of2 145):</b> 교수님은 ‘오직 의인은 믿음으로 말미암아 살리라’라고 말하고, 개역개정 합 2:4는 ‘의인은 그의 믿음으로 말미암아 살리라’입니다.</li>
+    <li><b>변화산(2of2 262):</b> 교수님은 엘리야와 모세가 예수님과 대화하며 ‘하나님 앞에 예배를 드리고 있었다’고 말하는데, 개역개정 마 17:3은 ‘모세와 엘리야가 예수와 더불어 말하는 것이 그들에게 보이거늘’입니다.</li>
+    <li><b>성전 완공 연도(1of2 68–69, 102):</b> 연표에서 ‘주전 55년’(자막)으로 들리나 같은 강의 102줄은 ‘주전 515 년’이므로 515년으로 적었습니다.</li>
+    <li><b>여섯째 논쟁의 범위(2of2 120–121):</b> 교수님은 ‘3장 13절로 18절 까지 혹은 4장 3절 까지’라고 하고, 강의안은 ‘3:13-4:3[3:21]’로 적습니다(1of2 173의 ‘2장 17절로 4장 3절까지’와 같은 끝).</li>
+    <li><b>하나님의 성품 3·6번(2of2 277–281, 강의안):</b> 교수님은 셋째를 ‘관계에 있어서 신실하신 분’, 여섯째를 ‘공의의 하나님’으로 말하고, 강의안은 ‘G은 Is의 아버지이자 창조주이시다(2:10)’, ‘G은 정직하시다(3:13)’로 적습니다. 둘 다 적었습니다.</li>
+    <li><b>일치 확인:</b> 1:8 총독(1of2 103), 1:10–11(1of2 235–240), 2:4·2:5·2:8 레위 언약(1of2 250), 2:10–11(1of2 269–277), 2:16(1of2 290), 2:17(2of2 3–8), 3:1(2of2 16), 3:6–8, 3:10(2of2 68–93), 3:13–14, 3:16(2of2 122–136), 4:1–2(2of2 142–149), 4:4–6(2of2 153–159), 롬 9:13, 마 23:23은 개역개정 본문과 내용이 같습니다(교수님 낭독의 작은 어구 차이는 본문 블록으로 대신함).</li>
+  </ul>
+</div>
+
+<div class="foot">
+  한국침례신학대학교 신학대학원 2026학년도 2학기 예언문학연구입문 · 담당 오성호 교수<br>
+  강의 녹취(1of2·2of2)와 강의안 바탕 정리
+</div>
+
+</div>
+
+</body>
+</html>
