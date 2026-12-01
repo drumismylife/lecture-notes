@@ -640,6 +640,27 @@ const SITE_DATA = {
           },
           tools: [
             {
+              name: "기말고사 연습 문제지",
+              icon: "📝",
+              desc: "기말고사 자주색(시험) 부분 빈칸 100개 — 문제마다 채점 버튼으로 바로 정답 확인",
+              href: "output/2026-2/evan/final_quiz.html",
+              isNew: true
+            },
+            {
+              name: "기말고사 랜덤 문제 게임 (객관식)",
+              icon: "🎲",
+              desc: "카드 34장 무작위 — 모든 빈칸 3지선다, 틀린 카드는 다시 나옴",
+              href: "output/2026-2/evan/final_game.html",
+              isNew: true
+            },
+            {
+              name: "기말고사 랜덤 문제 게임 (주관식)",
+              icon: "✍️",
+              desc: "모든 빈칸을 직접 입력 — 카드 34장 무작위, 암송 구절은 장절 없이 써도 정답",
+              href: "output/2026-2/evan/final_game_typed.html",
+              isNew: true
+            },
+            {
               name: "중간고사 연습 문제지",
               icon: "📝",
               desc: "중간고사 공란 기준 빈칸 184개 — 문제마다 채점 버튼으로 바로 정답 확인(48번 논문 문제 포함)",
