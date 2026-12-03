@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>전도학개론 14주차(종강) — 10강 Follow up(알파코스·TEE·침례자 성경공부) · 11강 전도신학 요약 · 12강 능력전도</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1a1109; --card:#241811; --subcard:#2e2016; --accent:#e08a4a; --accent2:#f0b888;
+  --bible:#f0b888; --exam:#c96b5a; --exam-bg:#2d1a16; --green:#7ab87a; --gold:#c49a3c;
+  --teal:#c49a3c; --text:#f0ebe4; --text2:#aa9a8a; --border:#3a2a1a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR',-apple-system,sans-serif;font-size:15px;line-height:1.78;-webkit-text-size-adjust:100%}
+.wrap{max-width:900px;margin:0 auto;padding:24px 18px 80px}
+
+.hdr{text-align:center;padding:32px 18px 26px;border:1px solid var(--border);border-radius:16px;background:linear-gradient(150deg,#140d06,#1e140c 60%,#2c1c10)}
+.eye{font-size:11.5px;font-weight:600;letter-spacing:.1em;color:var(--accent);margin-bottom:10px}
+.hdr h1{font-family:'Noto Serif KR',serif;font-size:1.5rem;font-weight:700;line-height:1.3}
+.hdr .prof{color:var(--text2);font-size:13px;margin-top:8px}
+
+.intro{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:15px 17px;margin:16px 0 6px;font-size:13.5px;color:var(--text2)}
+.intro b{color:var(--text)}
+
+.toc{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 24px}
+.toc a{font-size:12px;color:var(--text2);border:1px solid var(--border);border-radius:20px;padding:5px 12px;text-decoration:none;transition:.15s}
+.toc a:hover{color:var(--text);border-color:var(--accent);background:var(--subcard)}
+
+.sec{margin:24px 0}
+.sh{display:flex;align-items:center;gap:11px;margin:0 0 13px}
+.sb{font-size:11px;font-weight:700;letter-spacing:.06em;color:#1a1109;background:var(--accent);padding:3px 9px;border-radius:4px;white-space:nowrap}
+.st{font-size:1.06rem;font-weight:700;color:var(--text)}
+.sl{flex:1;height:1px;background:linear-gradient(to right,var(--border),transparent)}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:11px;padding:15px 17px;margin:11px 0}
+.card h3{font-size:14px;color:var(--accent2);margin-bottom:8px;font-weight:700}
+.card p{font-size:13.5px;color:var(--text2);margin:5px 0}
+.card ul{margin:6px 0 4px 18px}
+.card ol{margin:6px 0 4px 18px}
+.card li{font-size:13.5px;color:var(--text2);margin:4px 0}
+.card b{color:var(--text)}
+
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:9px;margin:10px 0}
+table{border-collapse:collapse;width:100%;min-width:360px;font-size:13.5px}
+caption{caption-side:top;text-align:left;font-size:12.5px;color:var(--text2);padding:7px 10px;background:var(--subcard)}
+th,td{padding:8px 11px;border:1px solid var(--border);text-align:left;vertical-align:top}
+thead th{background:var(--subcard);color:var(--accent2);font-size:12.5px}
+tbody th{background:#231508;color:var(--text2);font-weight:500;font-size:12.5px;white-space:nowrap}
+tr:hover td{background:rgba(224,138,74,.06)}
+
+.bdg{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:4px;vertical-align:middle;margin-left:4px}
+.b-exam{background:rgba(201,107,90,.16);color:var(--exam);border:1px solid rgba(201,107,90,.45)}
+.b-sup{background:rgba(196,154,60,.15);color:var(--teal);border:1px solid rgba(196,154,60,.4)}
+.b-add{background:rgba(224,138,74,.15);color:var(--accent2);border:1px solid rgba(224,138,74,.4)}
+
+.emph{background:linear-gradient(180deg,rgba(201,107,90,.1),transparent);border:1px solid rgba(201,107,90,.3);border-left:3px solid var(--exam);border-radius:10px;padding:13px 16px;margin:11px 0}
+.emph h3{color:var(--exam);font-size:13.5px;font-weight:700;margin-bottom:6px}
+.emph p,.emph li{font-size:13px;color:var(--text2)}
+.emph b{color:var(--text)}
+
+.sup{overflow-wrap:anywhere;background:rgba(196,154,60,.07);border:1px dashed rgba(196,154,60,.4);border-radius:9px;padding:11px 15px;margin:10px 0;font-size:12.5px;color:var(--text2)}
+.sup .tag{color:var(--teal);font-weight:700}
+
+.vq{color:var(--bible);font-style:italic}
+.loc{font-size:11px;color:var(--text2);margin-left:2px}
+.tq{color:var(--accent2)}
+.say{color:var(--accent2)}
+.asr{color:var(--text2);border-bottom:1px dotted var(--text2);font-size:12.5px}
+
+.story{background:var(--subcard);border:1px solid var(--border);border-radius:10px;padding:13px 16px;margin:9px 0}
+.story h3{color:var(--accent2);font-size:13px;margin-bottom:6px}
+.story p{font-size:13px;color:var(--text2);margin:4px 0}
+
+.verify{background:var(--subcard);border:1px solid var(--border);border-radius:11px;padding:16px 18px;margin-top:30px;font-size:13px;color:var(--text2)}
+.verify h3{color:var(--text);font-size:14px;margin-bottom:8px}
+.verify .row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.verify .stat{font-size:11.5px;padding:3px 10px;border-radius:14px;border:1px solid var(--border)}
+.verify ul{margin:8px 0 0 18px;font-size:12.5px}
+.verify p{margin:6px 0}
+
+.vref{font-size:13px;margin:6px 0;color:var(--text2)}
+.vref b{color:var(--accent2);font-weight:600;margin-right:4px}
+.vref sup{font-size:10px;color:var(--text2);margin:0 2px}
+.foot{text-align:center;color:var(--text2);font-size:11.5px;margin-top:32px;padding-top:14px;border-top:1px solid var(--border)}
+@media(max-width:560px){.wrap{padding:16px 12px 60px}.hdr h1{font-size:1.28rem}}
+</style>
+
+<style id="lnotes-back-btn-style">
+#lnotes-back-btn {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: rgba(20, 20, 28, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(180, 140, 60, 0.35);
+  border-radius: 20px;
+  color: #c9a84c;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+  cursor: pointer;
+}
+#lnotes-back-btn:hover {
+  background: rgba(30, 28, 20, 0.95);
+  border-color: rgba(180, 140, 60, 0.7);
+  transform: translateX(-2px);
+}
+#lnotes-back-btn svg {
+  flex-shrink: 0;
+}
+@media (max-width: 600px) {
+  #lnotes-back-btn {
+    top: 10px;
+    left: 10px;
+    padding: 7px 11px;
+    font-size: 12px;
+  }
+}
+</style>
+</head>
+<body><a id="lnotes-back-btn" href="../../../index.html">
+  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M9 2L4 7L9 12" stroke="#c9a84c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  강의 목록
+</a>
+<div class="wrap">
+<div class="hdr">
+  <div class="eye">전도학개론 · 14주차(2026.12.03) · 2026학년도 2학기 · 종강</div>
+  <h1>10강 Follow up ③ 알파코스·TEE·침례자 성경공부 / 11강 전도신학 요약(학기 전체 복습) / 12강 능력전도</h1>
+  <div class="prof">담당 김완 교수 · 10강 슬라이드 17~31 · 11강 슬라이드 1~23 · 12강 슬라이드 3, 9~16</div>
+</div>
+
+<div class="intro">
+  수업은 <b>기말고사 안내 → 10강 Follow up 이어서(알파코스 → TEE → 침례자 성경공부 → 교수의 새 교재) → 11강 전도신학 요약 1~11(이번 학기 전체 복습, 시험 범위) → 12강 능력전도(은사중단주의, 윔버, 신유의 근거, 교수의 경험) → 함께 기도</b> 순이었고, 이 시간으로 종강했습니다. 슬라이드에만 있고 교수가 말하지 않은 내용은 <span class="b-add bdg">슬라이드</span>, 교수 발언·영상·슬라이드와 본문의 차이는 <span class="b-sup bdg">보충</span>, 음성인식 교정은 <span class="asr">[ASR 교정]</span>, 확신 없는 부분은 [?]로 표시했습니다. 괄호 속 숫자(녹취 N)는 녹취 파일의 글자 위치입니다(전체 41,319자).
+</div>
+
+<div class="toc">
+  <a href="#final">📝 기말고사 안내</a>
+  <a href="#exam-box">📝 시험·강조</a>
+  <a href="#followup">1. 10강 Follow up 이어서</a>
+  <a href="#theo">2. 11강 전도신학 요약</a>
+  <a href="#power">3. 12강 능력전도</a>
+  <a href="#end">4. 종강</a>
+  <a href="#sup">5. 보충</a>
+</div>
+
+<div class="sec" id="final">
+  <div class="emph">
+    <h3>📝 기말고사 안내 (교수님 말씀)</h3>
+    <ul>
+      <li><b>시간·방식</b>: 7시, 중간고사와 같은 방식. <span class="say">“기가고사랑 똑같이 7시에 보도록 하겠습니다”</span> <span class="loc">(녹취 0)</span> <span class="asr">[ASR 교정: 기가고사→중간고사]</span></li>
+      <li><b>자리</b>: 줄을 띄어 앉기. <span class="say">“이쪽 줄 뛰고 이쪽 쭉 이렇게 해서 앉으시면 좋습니다”</span> <span class="loc">(녹취 38)</span> <span class="asr">[ASR 교정: 뛰고→띄고]</span></li>
+      <li><b>준비물</b>: 파란색·빨간색이 나오는 볼펜. <span class="say">“파란색 빨간색 나오는 볼펜 좀 있으시면 제점왕이 좋으니까 꼭 갖고 오십시오”</span> <span class="loc">(녹취 74)</span> <span class="asr">[ASR 교정: 제점왕→채점하기]</span> [?]</li>
+      <li><b>범위·자료</b>: 이미 올려 준 자료 그대로, 중간고사와 똑같다. <span class="say">“제가 다 올려드렸고 중간고사랑 똑같습니다”</span> <span class="loc">(녹취 118)</span></li>
+      <li><b>답은 강의안의 정확한 단어로</b>: 시험 문제를 미리 다 알려 주고 그대로 치르므로, 뜻이 같아도 다른 말이 아니라 강의안의 단어 그대로 쓸 것. <span class="say">“시험 문제를 다 알려드리고서 그냥 그대로 치는 것이기 때문에 여러분들 그냥 내용판에 정확한 단어들으로만 꼭 남겨주시면 좋을 것 같습니다”</span> <span class="loc">(녹취 183)</span> <span class="asr">[ASR 교정: 내용판→강의안]</span> [?]</li>
+      <li><b>왜 이런 방식인가(예전 방식 설명)</b>: 원래 시험은 중간고사 ‘칼빈주의와 알미니안주의에 대해 논하라’, 기말고사 ‘여러분이 개발한 전도 전략을 쓰시오’ 같은 서술형이었고 조교가 채점했다. 지금은 조교가 없고 약 180명의 답안을 볼 자신이 없어 이 방식으로 한다. 깊이 있는 내용을 묻지 못해 미안하다고도 했다. <span class="say">“기말고사는 여러분들이 개발한 전도 전략을 쓰시오”</span> <span class="loc">(녹취 374)</span> · <span class="say">“저는 조교도 없고 그렇게 해서 180명권을 볼 수 있는 자신도 없고”</span> <span class="loc">(녹취 430)</span> · <span class="say">“죄송하긴 합니다. 잘 깊이 있는 내용을 물어봐야 되는데”</span> <span class="loc">(녹취 260)</span></li>
+      <li><b>왜 어려워졌나</b>: 원래는 아주 쉬웠는데 만점자가 많아 학교가 동점자를 없애 달라고 해서, 최상위권 변별력 때문에 어려워졌다. <span class="say">“만점자가 많아서 그렇습니다”</span> <span class="loc">(녹취 540)</span> · <span class="say">“좀 동점자를 없애달라 그래가지고 최상위권 변변력 하느라고 그랬습니다”</span> <span class="loc">(녹취 576)</span> <span class="asr">[ASR 교정: 변변력→변별력]</span></li>
+      <li><b>부담 갖지 말 것</b>: <span class="say">“적당히만 하시면 점수는 잘 드립니다”</span> <span class="loc">(녹취 638)</span></li>
+      <li><b>TEE는 약자만</b>(10강 TEE 부분에서): 약자 TEE만 쓰면 되고, 풀어 쓴 이름은 쓰라고 하지 않겠다는 뜻으로 읽힙니다. <span class="say">“TE 시험은 요것만 쓰시면 됩니다. TEE 때문자 요거 쓰라고 안 그럴 테니까 T만 쓰시면 돼”</span> <span class="loc">(녹취 13539)</span> <span class="asr">[ASR 교정: TE·T→TEE]</span> (‘때문자’는 ‘대문자’로 보임 — 대문자로 풀어 쓴 영어 이름은 쓰지 않아도 된다는 뜻 [?])</li>
+      <li><b>기말 1번 = 이번 학기에 전도한 세 명</b>(11강 11번 끝에서): 내가 ‘일곱 번째’가 되면 감사하고, 되지 못해도 감사하라. 이번 기말 때문에 복음을 전한 것도 전도다. <span class="say">“기말고사 1번 시험문제를 해서 세 명에게 전도를 하는데 만약 여러분 일곱 번째가 되면 감사하십시오”</span> <span class="loc">(녹취 27386)</span> · <span class="say">“요번 기말고사 때는 복음을 전했어요”</span> <span class="loc">(녹취 26729)</span></li>
+    </ul>
+  </div>
+</div>
+<div class="sec" id="exam-box">
+  <div class="emph">
+    <h3>📝 시험·강조 포인트</h3>
+    <p><b>11강 전도신학 요약 1~11번 전체가 시험 범위라고 했습니다.</b> <span class="say">“모든 거 이번 학기 있었던 거 전부 다 압축 지금부터 10분 동안 시험에 나옵니다”</span> <span class="loc">(녹취 19260)</span> — 번호별 내용은 §2 표.</p>
+    <ul>
+      <li><span class="b-exam bdg">시험</span> <b>11강 3번 — 인류 역사의 가장 중요한 두 사건(Two Cardinal events)</b> = ① <b>성육신</b> ② <b>오순절 성령강림</b>. ‘두 가지 쓰시오’로 나온다는 취지이고, 따라 말하게 했습니다. ‘성령 임함’은 오답. <span class="say">“가 중요한 건 가지 쓰시오 첫 번째가 성”</span> <span class="loc">(녹취 19658)</span> · <span class="say">“그것은 오순절 성령 강림입니다. 따라서 할게요. 오순절 성령 강림”</span> <span class="loc">(녹취 20560)</span> · <span class="say">“지난 학기에 오순절 성령 임함 이렇게 쓰신 분 계신데 땡이에요 성령 강림”</span> <span class="loc">(녹취 20603)</span><br>오순절 성령강림의 핵심은 방언 여부가 아니라 <b>알아들을 수 있는 말로 복음을 전하게 하시려는 하나님의 열망</b>. <span class="say">“가장 결정적이고 중요한 일은 알아들을 수 있는 말로”</span> <span class="loc">(녹취 21161)</span> · <span class="say">“그것이 인류 역사에서 가장 중요한 사건입니다”</span> <span class="loc">(녹취 21237)</span></li>
+      <li><span class="b-exam bdg">시험</span> <b>11강 1번</b> 불신자는 죄로 인해 죽은 상태 · <b>11강 2번</b> 죽은 자를 살리는 것은 오직 성령님 — 인간은 아무것도 할 수 없다. <span class="say">“죽은 자를 살릴 수 있는 능력은 성령님만이 아세요”</span> <span class="loc">(녹취 19538)</span> <span class="asr">[ASR 교정: 아세요→하세요]</span></li>
+      <li><span class="b-exam bdg">시험</span> <b>11강 4번(노란색)</b> 전도는 오직 성령님이 하신다, 사람은 순종하여 쓰임받을 뿐. <span class="say">“4번 노란색 시작”</span> <span class="loc">(녹취 21263)</span> · <span class="say">“성령 하나님이 주도권을 잡고 하시는 거예요”</span> <span class="loc">(녹취 21362)</span></li>
+      <li><span class="b-exam bdg">시험</span> <b>11강 5번</b> 전도의 두 부르심 = <b>전도자의 외적 소명 vs 성령님의 내적 소명</b>, 둘이 일치할 때 회심. <span class="say">“두 가지 소명이 일치될 때 이 회심이 일어나는 것이죠”</span> <span class="loc">(녹취 21801)</span></li>
+      <li><span class="b-exam bdg">시험</span> <b>11강 6번</b> 하나님은 전도의 미련한 것으로 사람들을 구원하시길 원하셨다(전도자에게 큰 영광).</li>
+      <li><span class="b-exam bdg">시험</span> <b>11강 7번</b> 그들이 알아들을 수 있는 말로(성육신의 원리) = <b>눈높이 교육</b>, 대상 그룹에 맞춘 전도. <span class="say">“전도를 하는 것이죠. 중요한 것이죠”</span> <span class="loc">(녹취 22661)</span></li>
+      <li><span class="b-exam bdg">시험</span> <b>11강 8번</b> 사람들이 전도를 어려워하는 이유 = <b>전도의 결과를 본인이 책임지려고 하기 때문</b>(소리 내어 읽게 함). <span class="say">“왜 사람들이 전도를 어려워합니까 읽으십시오 시작 전도의 결과를 본인이 책임지려고 하기 때문”</span> <span class="loc">(녹취 22725)</span></li>
+      <li><span class="b-exam bdg">시험</span> <b>11강 9번(노란색)</b> 하나님의 일하심을 보고 그분의 이끄심에 순종하라 — 어떤 사역도 기도보다, 성령보다 앞서지 말라. <span class="say">“어떤 사역도 어떤 류도 기도보다 성령보다 앞서는 안 되는 것입니다”</span> <span class="loc">(녹취 23256)</span></li>
+      <li><span class="b-exam bdg">시험</span> <b>11강 10번</b> 이미 희어져 추수하게 되었다 — 추수할 것이 많고 순종할 사람이 없을 뿐. <span class="say">“추수할 것이 많다 순종할 사람이 없을 뿐이다”</span> <span class="loc">(녹취 25210)</span></li>
+      <li><span class="b-exam bdg">시험</span> <b>11강 11번(대단원)</b> 심는 자나 거두는 자나 상급은 똑같다 — 평균 약 일곱 번 복음을 들으면 믿는다, 내가 꼭 일곱 번째일 필요는 없다. <span class="say">“뿌리는 자나 거두는 자나 상급은 똑같습니다”</span> <span class="loc">(녹취 27215)</span></li>
+      <li><b>강조</b> 지상명령(마 28:19-20)을 함께 외움 — 네 동사 중 세 번째 ‘침례(세례)를 베풀라’의 중요성. <span class="say">“대임력 외워 보겠습니다”</span> <span class="loc">(녹취 16967)</span> <span class="asr">[ASR 교정: 대임력→대위임령]</span></li>
+      <li><b>강조</b> 침례의 두 의미 — ① 예수님과 함께 죽고 산다 ② 교회 공동체의 일원으로 소속된다. <span class="say">“침리의 첫 번째 이미는 예수 함께 죽고 산다는 것이고”</span> <span class="loc">(녹취 16357)</span> · <span class="say">“우리 에 굉장 중요한 가침입니다”</span> <span class="loc">(녹취 16423)</span></li>
+      <li><b>강조</b> 능력전도 — 능력만으로도 안 되고 말과 능력 둘 다 중요하다(§3 ③).</li>
+      <li><b>강조</b> 병 낫기를 위해 기도하라는 것은 권유가 아니라 명령(약 5:16). <span class="say">“병났기를 위해서 기도하라는 건 명령입니까 권유입니까? 명령”</span> <span class="loc">(녹취 32658)</span></li>
+      <li><b>강조</b> 신유의 근거 = 사 53:5 → 마 8:16-17 → 벧전 2:24. <span class="say">“신유의 근거는 이것이에요”</span> <span class="loc">(녹취 33626)</span></li>
+      <li><b>따라 하게 한 문장</b>(능력전도 결론): “내가 믿는 예수는 병을 고치는 예수”. <span class="say">“따라서 하세요”</span> <span class="loc">(녹취 40200)</span> · <span class="say">“내가 믿는 예수는 병을 고치는 예수라고 얘기해요”</span> <span class="loc">(녹취 40215)</span></li>
+      <li><b>추천</b> 알파코스를 ‘압도적으로’ 추천(가장 큰 이유는 싸다는 것). <span class="say">“압도적으로 추천합니다 알파코스”</span> <span class="loc">(녹취 945)</span></li>
+    </ul>
+  </div>
+</div>
+<div class="sec" id="followup">
+  <div class="sh"><span class="sb">1</span><span class="st">10강 Follow up 이어서 — 알파코스 · TEE · 침례자 성경공부</span><div class="sl"></div></div>
+  <div class="card"><p>강의자료: <b>10강 Follow up.pptx</b> 슬라이드 17~31 (지난주 13주차 노트는 슬라이드 16에서 멈춤). 교수는 지난주에 이어 Follow up(초신자 양육) 교재들을 계속 본다고 시작했습니다. <span class="say">“지난주에 이어서 팔로우 계속해서 좀 보도록 하겠습니다”</span> <span class="loc">(녹취 659)</span></p></div>
+
+  <div class="card">
+    <h3>① 알파코스 (슬라이드 17~23)</h3>
+    <ul>
+      <li><b>정의</b><span class="b-add bdg">슬라이드</span> 17: 기독교 신앙의 기초를 탐색하도록 돕는 10~12주 과정의 전도·양육 프로그램. 영국 런던 Holy Trinity Brompton(HTB) 교회에서 시작. <span class="say">“알파코스에는 홀리지니티 브런타운에서”</span> <span class="loc">(녹취 775)</span> <span class="asr">[ASR 교정: 홀리지니티 브런타운→Holy Trinity Brompton]</span></li>
+      <li><b>ALPHA 약자</b>: 교수는 앞 글자 몇 개만 말했습니다 — A = Anyone can come(아무나 오십시오), L = Learning and laughter(배움과 웃음) [?], P = 음식(파스타) [?]. <span class="say">“알파가 이거 약자인데 애니언 컴 아무나 오십시오”</span> <span class="loc">(녹취 869)</span> · <span class="say">“러닝 앤 프터 배움과 옷은 파스타 음식 먹고”</span> <span class="loc">(녹취 897)</span> <span class="asr">[ASR 교정: 애니언 컴→Anyone can come, 옷은→웃음]</span></li>
+      <li><b>교수의 평가</b>: 평생 섬긴 모든 프로그램 중 최고, 특히 <b>40~50대 남성</b>을 예수 믿게 하는 데 강력하다. <span class="say">“4, 50대 남성들이 예수 믿게 하는데 끝발 납니다”</span> <span class="loc">(녹취 4706)</span></li>
+    </ul>
+    <div class="tw"><table>
+      <caption>알파코스 운영 유형 — 교수가 말한 순서 (슬라이드 20 ‘5가지 종류’)</caption>
+      <thead><tr><th>유형</th><th>내용</th></tr></thead>
+      <tbody>
+        <tr><th>잔치 알파</th><td>음식을 성대하게 차려 마음을 여는 방식. 위원장이 바뀔 때마다 반찬이 하나씩 늘어 생긴 <b>한국에만 있는</b> 형태라고 함. <span class="say">“이 잔치할 파코스는 한국만 있는 거였더라고”</span> <span class="loc">(녹취 1881)</span></td></tr>
+        <tr><th>심플 알파</th><td>전 세계 대부분의 형태 — 점심시간에 커피·도넛, 집에서 피자 정도로 간단히. 교회 목장(셀·구역) 전도 축제에 쓰기 가장 좋다. <span class="say">“대부분은 심플알 파커스예요”</span> <span class="loc">(녹취 2197)</span> · <span class="say">“목장 전도 축제를 따로 기획할 때 제일 쓰기 좋은 게 알파코스다”</span> <span class="loc">(녹취 2432)</span></td></tr>
+        <tr><th>선교적 알파</th><td>일터·군부대·캠퍼스, 번화가 극장을 빌린 심야 알파, 교도소. <span class="say">“선교적 알파코스가 있는데 일터 군부대 캠퍼스에”</span> <span class="loc">(녹취 2502)</span></td></tr>
+        <tr><th>학교(캠퍼스) 알파</th><td>미션스쿨·기독교 대학의 종교교육 시간을 한 학기 알파로 돌려 크게 성공했다고 함.</td></tr>
+        <tr><th>브릿지 알파</th><td>초등부→중등부, 고등부→대학청년부로 올라갈 때 생기는 ‘누수’를 막으려고 올라오는 학생들의 수련회(2박 3일)를 알파로 진행. <span class="say">“올라오는 애들을 데리고 내기 수련회를 알파로 돌리는 거예요”</span> <span class="loc">(녹취 3263)</span> (‘내기’의 바른 읽기 미상 [?])</td></tr>
+      </tbody>
+    </table></div>
+    <ul>
+      <li><b>과정(주제)</b><span class="b-add bdg">슬라이드</span> 23 일정표 1~15과: 더 나은 삶은 없는가 / 예수님은 누구신가 / 왜 돌아가셨는가 / 어떻게 믿음을 가질 수 있는가 / 왜·어떻게 기도 / 성경 / 하나님은 어떻게 인도하시는가 / 성령의 날(8~11과) / 어떻게 악에 대항 / 왜·어떻게 전도 / 하나님은 오늘도 치유하시는가 / 교회란 무엇인가. 교수도 같은 순서로 읽고 성령의 날을 알파의 꽃이라 했습니다. <span class="say">“성령의 날이 알파코스의 꽃입니다”</span> <span class="loc">(녹취 3487)</span></li>
+      <li><b>기간</b>: 12주가 적당, 11주로도 해 봤고, 8주는 거의 불가능. <span class="say">“보통 12주 정도 하는 게 딱 적당하고”</span> <span class="loc">(녹취 3659)</span> · <span class="say">“팔주는 이거는 거의 불가능하고”</span> <span class="loc">(녹취 3709)</span></li>
+      <li><b>한 번의 모임 구성</b>(슬라이드 22 시간계획: 세팅 → 스태프 모임 → 환영·식사 → 광고(레크·특송) → 찬양 → 토크(주제 영상) → 소그룹 나눔 → 스태프 피드백): 교수 설명은 <b>식사 → 레크리에이션 → 노래 두 곡(첫 곡은 건전가요, 둘째 곡은 복음을 설명하는 찬양) → 약 20분 영상 → 느낀 점 나눔</b>. 식사는 간단히(교수 교회는 도시락으로 통일 — 다음 위원장이 반찬을 늘리지 않게). <span class="say">“첫 번째 곡은 건전가요. 두 번째 곡은 복음을 설명할 수 있는 찬양 딱 두 곡만 해요”</span> <span class="loc">(녹취 6990)</span></li>
+      <li><b>소그룹의 핵심 — 리더가 반박하지 않는다</b>: 무엇이든 말하고 물을 수 있고, 5~6주차까지 리더는 ‘예수 믿으라’는 말을 하지 않는다. 먼저 관계를 쌓는다. <span class="say">“핵심은 리더가 절대로 딴지를 걸 수가 없어요”</span> <span class="loc">(녹취 7855)</span> · <span class="say">“알파는 5주 6주가 될 때까지 예수님 믿으라 소리를 하면 안 돼요”</span> <span class="loc">(녹취 11185)</span></li>
+      <li><b>흐름</b>: 4~5주쯤 말문이 트이고 서로 친해짐 → 8주차 1박 2일 <b>성령의 날</b>(모든 과정이 이날을 위해 짜여 있음 — 성령님을 경험·체험으로, 인격적으로 만나는 날). <span class="say">“핵심이 8주 차에 있는 성령의 날”</span> <span class="loc">(녹취 8460)</span> · <span class="say">“성령님을 경험으로 체험으로 인격적으로 본인이 만나는 날”</span> <span class="loc">(녹취 8597)</span></li>
+      <li><b>연결</b>: 교수가 섬긴 교회는 전도팀 → 알파코스 → ‘베타코스’(기초성경공부에 해당)로 이어지는 체계였다. <span class="say">“전도팀 그 다음에 알파코스 베타코스 이루지는 이 시스템”</span> <span class="loc">(녹취 4351)</span></li>
+      <li><b>가격</b><span class="b-add bdg">슬라이드</span> 18 ‘Alpha Korea – 싸다!!’: 교수가 추천하는 가장 결정적 이유. 5만 원 정도, Zoom으로 수료 가능, 아무 때나 신청. <span class="say">“제가 이걸 추천하는 가장 결정적인 이유는 싸기 때문입니다”</span> <span class="loc">(녹취 12516)</span> · <span class="say">“5만원인가 몇 개 안 하고 줌으로 할 수 있어요”</span> <span class="loc">(녹취 12572)</span></li>
+      <li><b>교수의 한마디</b>: 사람들은 기독교를 감싼 ‘포장지’ 때문에 기독교를 욕하지, 알맹이인 예수 그리스도를 욕하는 사람은 본 적이 없다. <span class="say">“기독교를 감싸고 있는 포장지가 더러워서 기독교를 욕하지”</span> <span class="loc">(녹취 12300)</span></li>
+    </ul>
+    <p class="sup"><span class="tag">영상</span> 수업 중 ‘알파 소개 영상’을 틀었습니다(교수 말 아님): 영국의 한 작은 교회에서 시작, 지금까지 2,900만 명이 경험, 11주가량, 매주 식사·토크·소그룹. (영상의 2,900만 명·11주가량은 슬라이드 17의 ‘1,000만 명 이상’·‘10~12주’와 다릅니다.) 이어 짧은 영상에서 창시자(녹취 ‘니키 건’ [?])가 법률가로서 증거를 살펴보지도 않고 기독교를 틀렸다고 단정했음을 깨닫고 성경을 다시 읽다 예수님을 만났다는 이야기를 소개했습니다. <span class="say">“지금 이분이 알파코스 창시자 니키 건이죠”</span> <span class="loc">(녹취 11824)</span></p>
+    <div class="story"><h3>교수의 알파 경험 (한 줄)</h3><p>교수는 5년간 알파 담당으로 섬겼고, 알코올 중독이었고 폭행으로 교도소를 다녀온 한 남성이 성령의 날 밤 성령을 체험한 뒤 다음 날 아내와 자녀에게 회개의 편지를 썼던 일을 가장 감동적인 사례로 들었습니다. 성령의 날에도 감동이 없었다는 사람조차 ‘교회가 생각보다 따뜻한 곳’이라는 간증을 남기고 다음 해 스태프로 섬겼다고 합니다.</p></div>
+  </div>
+
+  <div class="card">
+    <h3>② TEE — Theological Education by Extension (슬라이드 25~29)</h3>
+    <ul>
+      <li><b>약자는 시험</b> — 위 기말 안내대로 <b>TEE</b>만 쓰면 됩니다. <span class="b-add bdg">슬라이드</span> 25의 풀이: Theological Education by Extension(신학 연장 교육). 녹취의 교수 풀이: ‘연장에 의한 신학교육’.</li>
+      <li><b>배경</b>(교수 설명): 20세기 중반 아시아·아프리카(슬라이드는 아시아·아프리카·라틴아메리카)의 폭발적 부흥으로 교회가 늘었는데, 신학교는 수도에만 있었다. 부족 마을의 똑똑한 사람을 수도로 보내 공부시키면 돌아오지 않았다. 신학교를 곳곳에 세우거나 교수를 보낼 돈이 없으니 <b>교재만으로 신학교육이 되게 하자</b> → 세계 최고 수준의 학자들이 모여 문제 하나에 500시간을 들여 만든 교재. <span class="say">“수도에 머물러요. 다시 돌아오지 않아요”</span> <span class="loc">(녹취 13037)</span> · <span class="say">“교재를 만들자 사람이 갈 수 없는데 교재만 갖고서”</span> <span class="loc">(녹취 13184)</span> · <span class="say">“문제당 500시간을 들었다고 그래요”</span> <span class="loc">(녹취 13344)</span></li>
+      <li><span class="b-add bdg">슬라이드</span> 25 역사: 1960년대 라틴아메리카 과테말라 장로교 신학교에서 시작 → 1970년대 국제기관 지원 → 1980~90년대 아프리카·아시아 확산 → 2000년대 SEAN 교재로 세계 표준화(110개국 이상).</li>
+      <li><b>교수가 TEE를 가장 좋아하는 이유 = 과가 많아서</b>(빠진 게 없음 — 거듭남·회개·믿음·순종·하나님의 가족·성령 충만·성경·기도·사탄·전도·침례·주의 만찬·지역교회·하나님의 인도하심 등). ‘맞히면 100점’이라며 학생들에게 물은 뒤 답한 이유입니다. 표지 디자인은 나쁘니 겉모습에 속지 말라. <span class="say">“과가 많기 때문에 그렇습니다”</span> <span class="loc">(녹취 14008)</span> · <span class="say">“절대로 겉 껍데기와 표지에 속지 말아주세요”</span> <span class="loc">(녹취 13781)</span> (<span class="b-add bdg">슬라이드</span> 26: ‘앞에 나온 어떤 기초성경공부 교재보다 가장 많은 과… 영적전쟁, 침례, 성찬, 교회, 하나님의 인도하심’)</li>
+      <li><b>운영 방법</b>: 문제를 풀고 그 답으로 나누는 것이 전부. 답이 교재 안(아래쪽)에 있어 옮겨 쓰게 되어 있다 — 군대에서 많이 퍼진 이유. 나눔 질문이 삶을 깊이 파고들어 목사인 교수도 울며 나눴다고 합니다. <span class="say">“문제에 대한 답이 안에 있어”</span> <span class="loc">(녹취 14446)</span></li>
+      <li><b>과정</b>: <b>풍성한 생명 = 기초성경공부</b>, <b>풍성한 빛 = 성서개관</b>, ‘TEE의 꽃’은 <b>예수 그리스도의 생애</b>. 전체 과정은 3년 반쯤 걸리고 예수 그리스도의 생애까지 하면 신학교 3학년 과정을 다룬다고 함. <span class="say">“풍성한 생명이 기초성경 공부 과정이고”</span> <span class="loc">(녹취 15323)</span> · <span class="say">“신학교에서 3학년까지의 모든 과정을 커버를 하게 돼 있어요”</span> <span class="loc">(녹취 15506)</span> (<span class="b-add bdg">슬라이드</span> 28: ‘20년을 해도 다 쓰지 못할 성경공부 자료’)</li>
+      <li><b>비용</b>: 직접 가서 세미나를 들어야 하고 16만 원 정도(알파는 5만 원, 집에서 가능). <span class="say">“16만 원입인가 그래요”</span> <span class="loc">(녹취 15242)</span> · 슬라이드 27의 두 단체(티 코리아 / KTEE) 중 교수는 티 코리아를 권했습니다. <span class="say">“티코리아 좋아요”</span> <span class="loc">(녹취 15083)</span></li>
+      <li><b>교수의 활용</b><span class="b-add bdg">슬라이드</span> 29 ‘풍성한 생명 1년, 풍성한 빛 1년: 주중에 나누고 주일에 하나씩 설교’: 청년부 리더를 먼저 가르치고 리더가 소그룹을 인도, 그 주 주제로 설교 — 2년간 진행. <span class="say">“그 주간에 그 과외에 해당되는 주제로 설교하고 그래서 2년 동안 했었던”</span> <span class="loc">(녹취 15946)</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>③ 침례자 성경공부 (슬라이드 30~31)</h3>
+    <ul>
+      <li><b>침례 교육(baptism class)을 가르칠 수 있어야</b> 한다. 교수가 영국 옥스퍼드에서 공부하며 번역·제작한 교재를 소개(링크 제공 예정). <span class="say">“여러분이 바티즘의 클래스를 가리킬 수 있어야 됩니다”</span> <span class="loc">(녹취 16098)</span></li>
+      <li><b>교재 구성</b>: 구원의 확신 점검 → 침례의 첫 번째 의미 → 침례의 두 번째 의미 → 믿음의 고백.</li>
+      <li><b>침례의 두 의미</b>: ① 예수님과 함께 죽고 함께 산다 ② 교회 공동체의 일원으로 소속된다. <span class="say">“침리의 첫 번째 이미는 예수 함께 죽고 산다는 것이고”</span> <span class="loc">(녹취 16357)</span> · <span class="say">“교회 공동체의 일원으로 소속된다는 것이죠”</span> <span class="loc">(녹취 16398)</span> <span class="asr">[ASR 교정: 침리·이미→침례·의미]</span></li>
+      <li><span class="b-add bdg">슬라이드</span> 30 ‘Q. 왜 침례자 성경공부를 해야 하는가?’ — 구원의 확신, 침례의 의미, 공동체의 일원이 됨, 침례 받는 방법, 구원간증문 작성법을 알려 줘야 한다.</li>
+      <li><b>지상명령 함께 외우기</b>(교수가 외우게 함): 네 동사 — ① 가라 ② 제자로 삼으라 ③ 침례(세례)를 베풀라 ④ 가르쳐 지키게 하라. 특히 세 번째 동사의 중요성 — 예수님이 명령하신 것이고 제자 삼기의 한 축. <span class="say">“동사가 네 개인데”</span> <span class="loc">(녹취 17123)</span> · <span class="say">“세 번째 동상의 중차대성을 얼마나 이해하십니까”</span> <span class="loc">(녹취 17215)</span> <span class="asr">[ASR 교정: 동상→동사]</span>
+        <p class="vref"><b>마 28:19-20</b> <span class="vq"><sup>19</sup> 그러므로 너희는 가서 모든 민족을 제자로 삼아 아버지와 아들과 성령의 이름으로 세례를 베풀고 <sup>20</sup> 내가 너희에게 분부한 모든 것을 가르쳐 지키게 하라 볼지어다 내가 세상 끝날까지 너희와 항상 함께 있으리라 하시니라</span></p></li>
+      <li><span class="b-add bdg">슬라이드</span> 31: 교수가 만든 ‘전 세계의 침례식’ 영상 — 교회 이름·마크를 일부러 넣지 않았으니 침례 교육 때 마음껏 쓰라(저작권 없음). <span class="say">“저작권 없어요”</span> <span class="loc">(녹취 17656)</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>④ 교수의 새 기초성경공부 교재 — PPT 없음</h3>
+    <p>기존 교재들이 아쉬워 <b>『기독교 신앙의 기초』</b>(16과 정도)를 새로 썼고 다음 주 출간 예정. 가장 큰 차이는 <b>구원의 확신 바로 다음에 ‘성령 하나님은 누구신지, 성령님과 어떻게 동행하는지’</b>를 넣은 것(성화의 핵심은 성령님과의 동행이라는 확신). 마지막 과는 전도·선교. 방학 중 Zoom 모임도 열 예정. <span class="say">“기독교 신앙의 기초라는 건데 제가 16과 정도 썼습니다”</span> <span class="loc">(녹취 17899)</span> · <span class="say">“성령인과 우리가 어떻게 동행하는지를 다루는 것을 구원의 확신 바로 다음에”</span> <span class="loc">(녹취 18066)</span></p>
+  </div>
+</div>
+<div class="sec" id="theo">
+  <div class="sh"><span class="sb">2</span><span class="st">11강 전도신학 요약 — 이번 학기 전체 복습 <span class="b-exam bdg">시험</span></span><div class="sl"></div></div>
+  <div class="card"><p>강의자료: <b>11강 전도신학요약.pptx</b> 슬라이드 1~23 전체(제목: 전도할 때 생각할 신학적 개념). 교수는 ‘이번 학기 전부를 압축했다, 10분 동안 하는 것이 시험에 나온다’며 1~11번을 빠르게 읽어 나갔습니다. 시작하며 교수가 약속했던 세 가지(재밌게, 은혜가 되게, 써먹을 것만)를 지켰다고 했습니다. <span class="say">“재밌게 하겠다. 은혜가 되게 하겠다. 그리고 써먹을 것만 가르겠다”</span> <span class="loc">(녹취 19172)</span></p>
+  <p><span class="b-add bdg">슬라이드</span> 2 ‘평생의 고민 — 사람들은 왜 전도를 어려워할까? 어떻게 성도들이 능력 있는 전도자가 되도록 할까?’ 교수: <span class="say">“이것이 저의 평생의 고민입니다”</span> <span class="loc">(녹취 19358)</span></p></div>
+  <div class="tw"><table>
+    <caption>전도신학 요약 1~11 (제목은 슬라이드 원문, ‘교수 설명’은 녹취)</caption>
+    <thead><tr><th>번호 (슬라이드)</th><th>명제 · 성경</th><th>교수 설명</th></tr></thead>
+    <tbody>
+      <tr><th>1 (3~4)</th><td><b>불신자는 죄로 인해 죽은 상태이다.</b> 엡 2:1, 2:5. <span class="b-add bdg">슬라이드</span> 4: 병든 상태(복음이라는 약을 받아먹을 수 있음)인가, 죽은 상태(성령님의 전적인 은혜 없이는 살아날 수 없음)인가?</td><td><span class="say">“불신자는 죄로 인 죽은 상태다”</span> <span class="loc">(녹취 19428)</span> <span class="asr">[ASR 교정: 인→인해]</span></td></tr>
+      <tr><th>2 (5)</th><td><b>죽은 자가 살아남은 오직 성령님만 하신다(인간은 아무것도 할 수 없다).</b> 요 3:5-8.</td><td>개인의 경건의 능력으로 죽은 자를 살릴 수 없다. <span class="say">“인간은 아무것도 할 수 없어요”</span> <span class="loc">(녹취 19580)</span></td></tr>
+      <tr><th>3 (6~11)</th><td><b>세상에서 가장 위대한 전도자는 하나님이시다</b>(Our God is a Missionary God, 엡 1:3-5).<br><b>인류 역사의 가장 중요한 두 사건(Two Cardinal events)</b>: ① <b>성육신(Incarnation)</b> — 눅 19:10, 갈 4:4-5 ② <b>오순절 성령강림(Pentecost)</b> — 행 2:1-11.<br><span class="b-add bdg">슬라이드</span> 8: 전도의 계획 — 아버지 하나님 / 전도의 수행 — 아들 하나님 / 전도의 능력 — 성령 하나님.</td><td><b>성육신</b> = 잃어버린 자를 찾으려고 하나님이 친히 인간이 되신 것, 가장 위대한 전도자의 첫걸음. 선교(mission)가 ‘사명을 위해 보냄’이라면 예수님이 역사상 가장 위대한 선교사. <span class="say">“성육신이 잃어버린 자를 찾으려고 하나님이 친히 인간이 되신 것이잖아요”</span> <span class="loc">(녹취 19719)</span><br>비유: 개미에게 나를 이해시킬 유일한 방법은 내가 개미가 되는 것. <span class="say">“유일한 방법은 내가 개미가 되는 것이”</span> <span class="loc">(녹취 20407)</span> · <span class="say">“성육신은 전능자가 육체를 입고 인간이 되어서 하나님이 우리를 사랑했다는 것을 친히 몸으로 말씀하신 사건”</span> <span class="loc">(녹취 20429)</span><br>용어: <span class="say">“이거를 신앙용어로 Two Cadin 이벤트 이렇게 부르는데요”</span> <span class="loc">(녹취 20510)</span> <span class="asr">[ASR 교정: Two Cadin→Two Cardinal]</span><br><b>오순절 성령강림</b>: 특징은 알아들을 수 없는 방언이 아니라 각 사람이 ‘난 곳 방언(자기 언어)’으로 하나님의 큰일을 들은 것 — 바벨탑에서 흩으신 언어를 다시 모으신 사건. 성령이 임하시면 나타나는 가장 결정적인 일은 방언 여부가 아니라 <b>알아들을 수 있는 말로 예수 그리스도의 복음을 증거하기 원하시는 하나님의 열망</b>이 드러나는 것. <span class="say">“창세기의 바벨탑 사건은 언어를 흩으셨어요”</span> <span class="loc">(녹취 20947)</span> · <span class="say">“알아들을 수 있는 말로 내주 예수 교수의 복음을 증거하기를 원하는 하나님의 열망이 드러나는 것이에요”</span> <span class="loc">(녹취 21177)</span> <span class="asr">[ASR 교정: 내주 예수 교수→(내) 주 예수 그리스도]</span></td></tr>
+      <tr><th>4 (12~13) 노란색</th><td><b>전도는 오직 성령님이 하신다. 사람은 단지 순종하여 쓰임받을 뿐이다.</b> 고전 12:3, 고전 2:4, 행 1:8.<br><b>하나님의 주권과 인간의 책임의 관계</b>: 모든 것은 성령님이 하시되, 온 삶을 다해 순종하는 자를 통해 일하신다. 골 1:29, 고전 15:10.</td><td>전도의 주도권은 성령 하나님께. 하나님은 언제나 사람을 도구로 쓰신다 — 왜 나 같은 사람을 쓰시는지 다 이해할 수는 없지만 큰 영광. <span class="say">“하나님은 언제나 사람을 도구로 사용해서”</span> <span class="loc">(녹취 21470)</span></td></tr>
+      <tr><th>5 (14)</th><td><b>성령님께서 죄인의 마음을 뒤흔드시고, 깨닫게 하시고 변화시키지 않으면 전도자의 애씀은 아무런 열매를 실제로 맺을 수 없다.</b><br><b>전도의 2가지 부르심</b>: 전도자의 외적 소명(Outer calling of an evangelist) vs 성령님의 내적 소명(Inner calling of the Spirit).</td><td>두 소명이 일치할 때 회심이 일어난다. 100% 그렇게 되는 경우는 없다 — 빌리 그레이엄 <span class="asr">[ASR 교정: 빌리그리안→빌리 그레이엄]</span>도 4분의 1(25%)이 회심하면 대단한 전도자라 했다는 것. <span class="say">“한 25% 4분의 1이 회심하면 어마어마한 전도자라고 했어요”</span> <span class="loc">(녹취 22007)</span></td></tr>
+      <tr><th>6 (15)</th><td><b>하나님은 전도의 미련한 것으로 사람들을 구원하시길 원하셨다(이것이 전도자에게는 너무나 큰 영광이다).</b> 고전 1:21, 고전 3:9 — 창조주께서 연약한 사람을 ‘동역자’라 부르심.</td><td><span class="say">“왜 우주의 창조주께서는 나 같은 자를 사용하실까?”</span> <span class="loc">(녹취 22082)</span></td></tr>
+      <tr><th>7 (16)</th><td><b>전도는 그들의 정황에서 그들이 ‘알아들을 수 있는 말’로 해야 한다(성육신의 원리).</b> 예수님이 하늘의 영광을 버리고 사람이 되신 것이 가장 극적인 타문화권 선교.</td><td>쉽게 말해 <b>눈높이 교육</b>. 바울처럼(고전 9:22) 대상 그룹에 맞춰 전도. <span class="say">“조금 더 쉽게 얘기하면 눈높이 교육을 하라”</span> <span class="loc">(녹취 22478)</span> · <span class="say">“그 타격그룹에 맞춰서 전도를 하는 것이죠”</span> <span class="loc">(녹취 22649)</span> <span class="asr">[ASR 교정: 타격그룹→타깃 그룹]</span></td></tr>
+      <tr><th>8 (17)</th><td><b>힘을 다해 전도했으면 결과는 하나님께 맡겨야 한다(본인이 주권자 하나님인가?)</b><br>Q. 왜 사람들은 전도를 어려워하는가? — <b>전도의 결과를 본인이 책임지려고 하기 때문이다.</b> 고전 3:6.</td><td>들은 사람이 다 믿어야 한다는 생각은 교만 — 예수님·바울의 전도에도 거부한 사람이 있었다. 주님은 ‘영접시키라’가 아니라 ‘복음을 전하라’고 하셨다. <span class="say">“주님 우리 보고 복음을 전하라 그러셨지. 전한 다음의 결과는 하나님께 맡기는 것이에요”</span> <span class="loc">(녹취 23147)</span></td></tr>
+      <tr><th>9 (18~19) 노란색</th><td><b>하나님의 일하심을 보고 그분의 이끄심에 순종하라 — 어떤 사역도 어떤 전도도 기도보다 성령보다 앞서지 말라.</b> 요 4:28-34(수가성 여인 이야기 끝부분) — “나의 양식은 나를 보내신 이의 뜻을 행하며 그의 일을 온전히 이루는 이것이니라.”</td><td>‘제 삶과 가정을 무엇을 위해 쓰시기 원하십니까’ 늘 여쭙고 그 인도에 순종하라 — 사역의 크기나 돈이 아니라 성령님 이끄심과의 일치가 중요. 인도하심은 본인만 분별할 수 있다. <span class="say">“번 노란색 시작 하나님의 일하심을 보고 그분의 이끄심에 순종하라”</span> <span class="loc">(녹취 23220)</span></td></tr>
+      <tr><th>10 (20)</th><td><b>이미 희어져 추수하게 되었다.</b> 지금 시대가 전도하기 어려운 것이 아니라, 하나님이 보시는 것을 보고 순종할 자가 문제. 요 4:35, 마 9:37-38.</td><td>‘전도가 안 되는 시대, 다음 세대 위기’라는 말은 일제강점기·6·25 이후에도, 30년 전·20년 전에도 똑같이 있었다(선교 역사 전공자로서 확인). 뉴스를 믿을지 주님 말씀을 믿을지 결정하라. <span class="say">“추수할 것이 많다 순종할 사람이 없을 뿐이다”</span> <span class="loc">(녹취 25210)</span> · <span class="say">“저는 하나님 말씀을 믿기로 결정했어요”</span> <span class="loc">(녹취 25012)</span></td></tr>
+      <tr><th>11 (21~23) 대단원</th><td><b>심는 자나 거두는 자나 상급은 똑같다.</b> Q. 한 사람이 예수님을 영접하려면 복음을 몇 번 들어야 할까? 요 4:36-38, 고전 3:6-8.<br><span class="b-add bdg">슬라이드</span> 23: 모든 영혼은 회심의 타이밍이 다르다. 당장 열매가 안 보여도 반드시 언젠가 열매 맺는다. 내가 반드시 7번째가 될 필요는 없다.</td><td>11번 명제는 교수가 로이 피쉬 박사(슬라이드 21 ‘로이피쉬 인터뷰’)의 수업에서 배운 것 — 피쉬가 마지막 수업에서, 이것을 성경에서 처음 발견해 널리 퍼뜨린 사람이 자기라는 걸 알려 달라고 했다는 일화. <span class="say">“닥터피씨가 마지막 죽기 전 수업 가운데 이거를 성경에서 제일 처음 발견한 사고 전 세계에 널리 퍼진 사람이 자기라는 걸 알려달라고 했어”</span> <span class="loc">(녹취 25325)</span> <span class="asr">[ASR 교정: 닥터피씨·롤피쉬→로이 피쉬 박사]</span><br>‘7번’ 통계는 전도학 박사논문(수천 명 대상)의 결과로 소개: 평균 <b>약 7번</b> 복음을 들으면 믿는다(보험 가입 권유는 13번, 영화 속 콜라 노출은 20번쯤이라는 비교). <span class="say">“몇 천명을 박사학위 논문으로 썼어요”</span> <span class="loc">(녹취 25804)</span> 한 학생이 슬라이드를 미리 보고 ‘7번’이라 답함. 평균일 뿐 3번·11번일 수도 있다. 군대에서 수천 명이 돌아온 것도 그 전에 주일학교·중고등부 행사·할머니의 기도가 있었기 때문 — 1~6번째도 전도다. 사과나무 8년·밤나무 12년을 기다리듯, 심는 복음은 낭비가 아니다. <span class="say">“대략 일곱 번쯤 복음을 들으면 예수를 믿더라라는 그런 얘기가 있어요”</span> <span class="loc">(녹취 25974)</span> · <span class="say">“여러분이 일곱 번째가 돼야 된다는 생각을 버리십시오”</span> <span class="loc">(녹취 26682)</span></td></tr>
+    </tbody>
+  </table></div>
+  <div class="card">
+    <h3>성경 본문 (개역개정)</h3>
+    <p class="vref"><b>엡 2:1</b> <span class="vq"><sup>1</sup> 그는 허물과 죄로 죽었던 너희를 살리셨도다</span></p><p class="vref"><b>엡 2:5</b> <span class="vq"><sup>5</sup> 허물로 죽은 우리를 그리스도와 함께 살리셨고 (너희는 은혜로 구원을 받은 것이라)</span></p><p class="vref"><b>요 3:5</b> <span class="vq"><sup>5</sup> 예수께서 대답하시되 진실로 진실로 네게 이르노니 사람이 물과 성령으로 나지 아니하면 하나님의 나라에 들어갈 수 없느니라</span></p><p class="vref"><b>눅 19:10</b> <span class="vq"><sup>10</sup> 인자가 온 것은 잃어버린 자를 찾아 구원하려 함이니라</span></p><p class="vref"><b>갈 4:4-5</b> <span class="vq"><sup>4</sup> 때가 차매 하나님이 그 아들을 보내사 여자에게서 나게 하시고 율법 아래에 나게 하신 것은 <sup>5</sup> 율법 아래에 있는 자들을 속량하시고 우리로 아들의 명분을 얻게 하려 하심이라</span></p><p class="vref"><b>행 2:4</b> <span class="vq"><sup>4</sup> 그들이 다 성령의 충만함을 받고 성령이 말하게 하심을 따라 다른 언어들로 말하기를 시작하니라</span></p><p class="vref"><b>행 2:8</b> <span class="vq"><sup>8</sup> 우리가 우리 각 사람이 난 곳 방언으로 듣게 되는 것이 어찌 됨이냐</span></p><p class="vref"><b>행 2:11</b> <span class="vq"><sup>11</sup> 그레데인과 아라비아인들이라 우리가 다 우리의 각 언어로 하나님의 큰 일을 말함을 듣는도다 하고</span></p><p class="vref"><b>고전 12:3</b> <span class="vq"><sup>3</sup> 그러므로 내가 너희에게 알리노니 하나님의 영으로 말하는 자는 누구든지 예수를 저주할 자라 하지 아니하고 또 성령으로 아니하고는 누구든지 예수를 주시라 할 수 없느니라</span></p><p class="vref"><b>고전 2:4</b> <span class="vq"><sup>4</sup> 내 말과 내 전도함이 설득력 있는 지혜의 말로 하지 아니하고 다만 성령의 나타나심과 능력으로 하여</span></p><p class="vref"><b>행 1:8</b> <span class="vq"><sup>8</sup> 오직 성령이 너희에게 임하시면 너희가 권능을 받고 예루살렘과 온 유대와 사마리아와 땅 끝까지 이르러 내 증인이 되리라 하시니라</span></p><p class="vref"><b>골 1:29</b> <span class="vq"><sup>29</sup> 이를 위하여 나도 내 속에서 능력으로 역사하시는 이의 역사를 따라 힘을 다하여 수고하노라</span></p><p class="vref"><b>고전 15:10</b> <span class="vq"><sup>10</sup> 그러나 내가 나 된 것은 하나님의 은혜로 된 것이니 내게 주신 그의 은혜가 헛되지 아니하여 내가 모든 사도보다 더 많이 수고하였으나 내가 한 것이 아니요 오직 나와 함께 하신 하나님의 은혜로라</span></p><p class="vref"><b>고전 1:21</b> <span class="vq"><sup>21</sup> 하나님의 지혜에 있어서는 이 세상이 자기 지혜로 하나님을 알지 못하므로 하나님께서 전도의 미련한 것으로 믿는 자들을 구원하시기를 기뻐하셨도다</span></p><p class="vref"><b>고전 3:9</b> <span class="vq"><sup>9</sup> 우리는 하나님의 동역자들이요 너희는 하나님의 밭이요 하나님의 집이니라</span></p><p class="vref"><b>고전 3:6</b> <span class="vq"><sup>6</sup> 나는 심었고 아볼로는 물을 주었으되 오직 하나님께서 자라나게 하셨나니</span></p><p class="vref"><b>요 4:34</b> <span class="vq"><sup>34</sup> 예수께서 이르시되 나의 양식은 나를 보내신 이의 뜻을 행하며 그의 일을 온전히 이루는 이것이니라</span></p><p class="vref"><b>요 4:35</b> <span class="vq"><sup>35</sup> 너희는 넉 달이 지나야 추수할 때가 이르겠다 하지 아니하느냐 그러나 나는 너희에게 이르노니 너희 눈을 들어 밭을 보라 희어져 추수하게 되었도다</span></p><p class="vref"><b>마 9:37-38</b> <span class="vq"><sup>37</sup> 이에 제자들에게 이르시되 추수할 것은 많되 일꾼이 적으니 <sup>38</sup> 그러므로 추수하는 주인에게 청하여 추수할 일꾼들을 보내 주소서 하라 하시니라</span></p><p class="vref"><b>요 4:36-37</b> <span class="vq"><sup>36</sup> 거두는 자가 이미 삯도 받고 영생에 이르는 열매를 모으나니 이는 뿌리는 자와 거두는 자가 함께 즐거워하게 하려 함이라 <sup>37</sup> 그런즉 한 사람이 심고 다른 사람이 거둔다 하는 말이 옳도다</span></p><p class="vref"><b>고전 3:8</b> <span class="vq"><sup>8</sup> 심는 이와 물 주는 이는 한가지이나 각각 자기가 일한 대로 자기의 상을 받으리라</span></p>
+  </div>
+  <p class="card">끝나고 짝과 ‘느낀 점·깨달은 점·적용할 점’을 4분간 나눴습니다. <span class="say">“아주 짧게 느낀 점 깨달은 점 적용할 점 둘씩 나누겠습니다”</span> <span class="loc">(녹취 27804)</span></p>
+</div>
+<div class="sec" id="power">
+  <div class="sh"><span class="sb">3</span><span class="st">12강 능력전도(Power Evangelism) · 신유</span><div class="sl"></div></div>
+  <div class="card"><p>강의자료: <b>12강 능력전도.pptx</b> — 다룬 슬라이드 3, 9~16(슬라이드 17은 빈 슬라이드). 교수는 시간이 모자라 슬픈 듯 ‘다 얘기할 시간이 없다’를 여러 번 말했습니다. <span class="say">“이런 것들을 나누고 싶은데 시간이 다 되었군요 슬프다”</span> <span class="loc">(녹취 31779)</span></p>
+  <p><span class="b-add bdg">슬라이드</span> 2 정의(교수가 읽지는 않음): 예수 그리스도의 이름의 권세와 성령의 초자연적인 능력으로 신유·축귀·성령 받음 등 기적과 표적을 행하여 마음을 열고 복음을 전하는 방식 — 말씀 전달을 넘어 하나님의 능력을 체험하게 하여 복음을 받아들이도록 이끄는 방법.</p></div>
+
+  <div class="card">
+    <h3>① 은사중단주의(Cessationism)와 성령운동의 네 입장</h3>
+    <p>네 입장 분류는 슬라이드에 없습니다. 용어 ‘은사 중단론’과 ‘제3의 물결’은 슬라이드 5(강의계획 7주차)에 있습니다. 교수는 ‘치유와 복음전도’ 과목을 따로 열고 싶다고 했습니다(슬라이드 4~7이 그 강의계획). <span class="say">“이 치유와 복음전도에 대해서 제발 강의를 열 수 있기를 그토록 바라는 것”</span> <span class="loc">(녹취 28560)</span></p>
+    <ul>
+      <li><b>은사중단주의</b>: 성경이 기록되기 전까지만 은사가 있었고, 기록된 뒤에는 신유·방언·통역·예언 같은 은사는 사라지고 이성적으로 받아들일 수 있는 은사(사랑·믿음 등)만 남았다는 입장. 보수적인 교회들에 아직 있으나, 지금은 주장하는 신학자가 극소수라고 함. <span class="say">“세세션 리즘을 은사 중단주의라”</span> <span class="loc">(녹취 27985)</span> · <span class="say">“은사 중단주의는 성경이 기록되기 전까지만 하나님 은사들이 있었고 성경이 기록된 다음에는”</span> <span class="loc">(녹취 28057)</span></li>
+      <li><b>성령운동에 대한 네 입장</b>(교수 설명 순서):
+        <ol>
+          <li>Classical Pentecostal <span class="asr">[ASR 교정: 녹취 ‘클래시컬펜타코스’]</span> — 고전적 은사주의 운동 <span class="say">“클래시컬펜타코스가 있고 고전적 음사주의 운동”</span> <span class="loc">(녹취 29070)</span></li>
+          <li>Modified Pentecostal <span class="asr">[ASR 교정: 녹취 ‘모디파인트 펜타코스’]</span> — 수정된 은사주의 운동 <span class="say">“모디파인트 펜타코스도 있고 수정된 은사주의 운동”</span> <span class="loc">(녹취 29101)</span></li>
+          <li>Open but Cautious <span class="asr">[ASR 교정: 녹취 ‘오픈버코셔스’]</span> — 열려 있되 폐해는 경계한다(교수가 배운 남침례교의 기본 입장) <span class="say">“오픈버코셔스라는 게 있습니다”</span> <span class="loc">(녹취 29150)</span> · <span class="say">“열려있을 되 패해는 경계한다”</span> <span class="loc">(녹취 29746)</span> <span class="asr">[ASR 교정: 남친 얘기→남침례교]</span></li>
+          <li>Cessationism <span class="asr">[ASR 교정: 녹취 ‘세세에이셔널리즘’]</span> — 은사중단주의 <span class="say">“네 번째가 세세에이셔널리즘이에요 은사중단주의”</span> <span class="loc">(녹취 29179)</span></li>
+        </ol></li>
+      <li><b>은사중단주의가 힘을 잃은 과정</b>(교수 설명): 은사가 끝났다고 했는데 병이 낫는 일이 계속 일어나자 ‘선교지에서는 가능하다’로 입장을 바꿨고, 그러자 ‘어디가 선교지냐, 미국도 선교지다’라는 반론이 나와 지금은 거의 주장하는 사람이 없다고 함. <span class="say">“선교지는 가능하다. 그리고서”</span> <span class="loc">(녹취 29403)</span> · <span class="say">“내가 보기에 미국이 섬교지다”</span> <span class="loc">(녹취 29484)</span></li>
+      <li>교수가 말한 ‘우리 학교’는 교수 임용 때 ‘방언을 인정하지 않는다’에 서명하게 했다고 함. <span class="say">“방언을 인정하지 않는다에 사인을 해야 교수 임명시켰어요”</span> <span class="loc">(녹취 28933)</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>② 존 윔버와 제3의 물결 · 한국과 미국 (슬라이드 3)</h3>
+    <ul>
+      <li>‘그런 현상이 다 귀신이나 플라시보냐, 하나님이 하신 것이면 왜 보수적 복음주의와 신학교 강단에는 없느냐’고 도전한 사람이 <b>존 윔버</b>. 그의 신학교 신유 강좌는 수업 중 치유가 일어나 매우 유명해졌고, 그는 <b>제3의 물결</b>의 중심에 서게 되었다. 폐해가 많았던 것도 사실. <span class="say">“도전을 했던 것이 좌임버가 되겠습니다”</span> <span class="loc">(녹취 30334)</span> <span class="asr">[ASR 교정: 좌임버→윔버]</span> · <span class="say">“제3의 물결의 중추에 서게 됐었어요”</span> <span class="loc">(녹취 30577)</span> (강좌가 열린 학교 이름은 녹취가 깨져 확정 못함 [?])</li>
+      <li><span class="b-add bdg">슬라이드</span> 3 윔버 인용: “우리는 ‘말(Word)’만 가진 기독교가 아니라 ‘능력(Power)’을 겸비한 기독교를 회복해야 한다. 이것은 초대교회의 표준이었다.”</li>
+      <li><b>한국과 미국의 차이</b>(슬라이드 3과 같은 취지, 수치는 교수 말): 한국에서는 예언기도하는 성도 한 명만 있어도 경계하지만, 미국의 은사주의 교단에는 수천 명 규모의 예언사역 학교가 있다. 미국 신학자들은 지난 100여 년 은사운동의 폐해를 분류·정리해 막는 원칙을 30~40년 전에 이미 연구해 두었는데 한국에 소개되지 않았을 뿐이다. <span class="say">“한국에서는 교회에서 예언기도하는 사람 권사님 한 명만 난리가 나거든”</span> <span class="loc">(녹취 30657)</span> · <span class="say">“이미 연구가 30년 전 40년 전에 끝나 있더라고요. 근데 그게 한국에 소개가 안 됐을 뿐이에요”</span> <span class="loc">(녹취 31608)</span></li>
+      <li>신학교 훈련의 목적: 무슨 일이 일어나도 성경적으로 확증되지 않으면 한 걸음도 내딛지 않게 하는 것. <span class="say">“성경적으로 내가 납득이 안 되면 한 걸음도 내딜 수 없게 만들어”</span> <span class="loc">(녹취 31290)</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>③ 능력전도의 필요성 (슬라이드 9~12)</h3>
+    <ul>
+      <li><span class="b-add bdg">슬라이드</span> 9: 예수님과 제자들의 전도는 반드시 그분의 이름을 증거하는 데 따르는 기사와 이적이 동반되었다. 교수: 능력만으로 전도해도 안 되지만, <b>말과 능력 둘 다</b> 중요하다. <span class="say">“능력만 전도해도 안 되지만”</span> <span class="loc">(녹취 31986)</span> · <span class="say">“말과 능력 둘 다가 전도에 되는 것은 장히 중요한 것이”</span> <span class="loc">(녹취 32001)</span> <p class="vref"><b>살전 1:5</b> <span class="vq"><sup>5</sup> 이는 우리 복음이 너희에게 말로만 이른 것이 아니라 또한 능력과 성령과 큰 확신으로 된 것임이라 우리가 너희 가운데서 너희를 위하여 어떤 사람이 된 것은 너희가 아는 바와 같으니라</span></p><p class="vref"><b>고전 4:20</b> <span class="vq"><sup>20</sup> 하나님의 나라는 말에 있지 아니하고 오직 능력에 있음이라</span></p></li>
+      <li><span class="b-add bdg">슬라이드</span> 10 막 16:15-18: 말로만이 아니라 병을 고치며 전도하는 것이 주님의 뜻임이 자명하다. <span class="say">“말로만 전도하는 게 아니라 병을 고치면서 전도하는 게 역시 주님의 뜻인 것이 너무나 자명하잖아요”</span> <span class="loc">(녹취 32158)</span> <p class="vref"><b>막 16:15-18</b> <span class="vq"><sup>15</sup> 또 이르시되 너희는 온 천하에 다니며 만민에게 복음을 전파하라 <sup>16</sup> 믿고 세례를 받는 사람은 구원을 얻을 것이요 믿지 않는 사람은 정죄를 받으리라 <sup>17</sup> 믿는 자들에게는 이런 표적이 따르리니 곧 그들이 내 이름으로 귀신을 쫓아내며 새 방언을 말하며 <sup>18</sup> 뱀을 집어올리며 무슨 독을 마실지라도 해를 받지 아니하며 병든 사람에게 손을 얹은즉 나으리라 하시더라</span></p></li>
+      <li><span class="b-add bdg">슬라이드</span> 11 요 16:23-24: 예수 이름의 권세를 주셨다. (슬라이드의 요일 5:14는 읽지 않음) <p class="vref"><b>요 16:23-24</b> <span class="vq"><sup>23</sup> 그 날에는 너희가 아무 것도 내게 묻지 아니하리라 내가 진실로 진실로 너희에게 이르노니 너희가 무엇이든지 아버지께 구하는 것을 내 이름으로 주시리라 <sup>24</sup> 지금까지는 너희가 내 이름으로 아무 것도 구하지 아니하였으나 구하라 그리하면 받으리니 너희 기쁨이 충만하리라</span></p></li>
+      <li><span class="b-add bdg">슬라이드</span> 12 약 5:14-16: 15절 ‘구원’은 영혼 구원이 아니라 <b>병이 낫는 것</b>(녹취 ‘헬라우가 소주’ — 헬라어 ‘소조’로 읽음 [?]). 16절 ‘병이 낫기를 위하여 서로 기도하라’는 <b>명령</b>. <span class="say">“구원은 고친다는 뜻이에요”</span> <span class="loc">(녹취 32460)</span> · <span class="say">“병났기를 위해서 기도하라는 건 명령입니까 권유입니까? 명령”</span> <span class="loc">(녹취 32658)</span> <p class="vref"><b>약 5:14-16</b> <span class="vq"><sup>14</sup> 너희 중에 병든 자가 있느냐 그는 교회의 장로들을 청할 것이요 그들은 주의 이름으로 기름을 바르며 그를 위하여 기도할지니라 <sup>15</sup> 믿음의 기도는 병든 자를 구원하리니 주께서 그를 일으키시리라 혹시 죄를 범하였을지라도 사하심을 받으리라 <sup>16</sup> 그러므로 너희 죄를 서로 고백하며 병이 낫기를 위하여 서로 기도하라 의인의 간구는 역사하는 힘이 큼이니라</span></p></li>
+      <li>교수 고백: 부목사 시절 기도는 하면서도 낫기를 조금도 기대하지 않았고, 10년 동안 감기 한 번 낫는 것을 못 봤다 — 병은 믿어야 낫는다. <span class="say">“병은 믿어야 나아요”</span> <span class="loc">(녹취 33311)</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>④ 신유(Divine Healing)의 근거 (슬라이드 13~16) — 사 53:5 → 마 8:16-17 → 벧전 2:24</h3>
+    <ul>
+      <li><b>사 53:5</b>(슬라이드 14): 영어 ‘by his wounds we are healed’ — 현재 시제·수동. <span class="say">“신유의 근거는 이것이에요”</span> <span class="loc">(녹취 33626)</span> <p class="vref"><b>사 53:5</b> <span class="vq"><sup>5</sup> 그가 찔림은 우리의 허물 때문이요 그가 상함은 우리의 죄악 때문이라 그가 징계를 받으므로 우리는 평화를 누리고 그가 채찍에 맞으므로 우리는 나음을 받았도다</span></p></li>
+      <li><b>보수 신학자들의 반론</b>: 문맥(찔림·상함·징계)을 보면 죄에서의 구원이지 병이 낫는 것이 아니다. <span class="say">“죄에 대한 구원을 얘기하는 거다. 병 났는 거 얘기”</span> <span class="loc">(녹취 33972)</span></li>
+      <li><b>교수의 답 — 마 8:16-17</b>(슬라이드 15): 예수님이 병을 고치신 일을 이사야 말씀의 성취로 신약이 직접 인용했다 — 사 53:5 앞부분은 죄에서의 구원, ‘채찍에 맞음으로 나음’은 병의 치유임을 신약이 박아 넣었으므로, 예수님이 십자가에서 질병도 담당하셨음을 부인할 수 없다. <span class="say">“53장 5절에서 앞부분은 우리 죄에서 영원히 구원 받는 것이지만 채찍에 맞음으로 나음을 입었다라고 얘기하는 것은 병에 해서 낳는 것임을 신약에 아예 박아 넣으셨어요”</span> <span class="loc">(녹취 34126)</span> <p class="vref"><b>마 8:16-17</b> <span class="vq"><sup>16</sup> 저물매 사람들이 귀신 들린 자를 많이 데리고 예수께 오거늘 예수께서 말씀으로 귀신들을 쫓아 내시고 병든 자들을 다 고치시니 <sup>17</sup> 이는 선지자 이사야를 통하여 하신 말씀에 우리의 연약한 것을 친히 담당하시고 병을 짊어지셨도다 함을 이루려 하심이더라</span></p></li>
+      <li><b>벧전 2:24</b>(슬라이드 16, 헬라어 ἰάθητε = 부정과거 수동 2인칭 복수): 이사야는 오실 분을 내다보며 말했고, 베드로는 십자가와 승천 이후에 ‘너희는 이미 나았다’고 썼다. 십자가의 앞면은 죄의 저주를, 뒷면은 질병을 짊어지심 — 이것을 믿는 믿음이 신유의 근거. <span class="say">“이사야 시대 때는 이렇게 얘기했어요”</span> <span class="loc">(녹취 34581)</span> · <span class="say">“십자가의 뒷면에는 그의 채찍에 맞으심으로 우리의 질병을 짊어지신 것이다. 이것을 믿는 믿음이 신유의 근거예요”</span> <span class="loc">(녹취 34801)</span> <p class="vref"><b>벧전 2:24</b> <span class="vq"><sup>24</sup> 친히 나무에 달려 그 몸으로 우리 죄를 담당하셨으니 이는 우리로 죄에 대하여 죽고 의에 대하여 살게 하려 하심이라 그가 채찍에 맞음으로 너희는 나음을 얻었나니</span></p></li>
+    </ul>
+  </div>
+
+  <div class="story"><h3>교수의 경험 (한 줄)</h3><p>첫 담임(군목) 시절 ‘왜 내 사역에는 불이 없느냐’며 2주간 하루 수 시간씩 금식하며 기도한 뒤 예배 중 회중 전체가 울기 시작했고, 이후 출석이 크게 늘고 깁스를 한 장병이 기도 후 목발을 던지고 걷는 등 치유가 일어났다고 간증했습니다. <span class="say">“목발을 집어던지고”</span> <span class="loc">(녹취 38354)</span></p></div>
+
+  <div class="card">
+    <h3>⑤ 결론 — 능력전도는 관념이 아니다</h3>
+    <p>성령님은 복음이 증거되고 예수의 이름이 높여지는 일, <b>전도를 위해서라면</b> 오늘도 병을 고치신다. 가족이 병들면 내가 믿는 예수는 병을 고치는 예수이고, 관념적인 예수가 아니라 지금도 살아 계셔서 기도를 듣는 예수라고 말하며 복음을 전하라(따라 말하게 함). <span class="say">“내가 믿는 예수는 관념적인 예수가 아니라 지금도 살아계시고 우리의 기도를 듣는 예수라고 얘기를 해요”</span> <span class="loc">(녹취 40243)</span> <span class="say">“성령님은 복음이 증거되는 것을 위해서라면 예수의 이름을 높이는 것을 위해서라면”</span> <span class="loc">(녹취 39938)</span> · <span class="say">“내가 믿는 예수는 병을 고치는 예수라고 얘기해요”</span> <span class="loc">(녹취 40215)</span> · <span class="say">“능력 전도는 관념이 아니야”</span> <span class="loc">(녹취 40400)</span></p>
+    <p>마지막에 아픈 곳이 있는 사람을 위해 서로 손을 얹고(남녀끼리는 손만 내밀고) 1분간 함께 기도하고 마쳤습니다. <span class="say">“서로를 위해서 한 1분간만 같이”</span> <span class="loc">(녹취 40924)</span> 매 학기 마지막 수업에서 병이 낫는 것을 경험했다고 했습니다. <span class="say">“저는 매 학기마다 리클래스에서 병나는 것을 경험했어요”</span> <span class="loc">(녹취 40866)</span></p>
+  </div>
+
+  <div class="card">
+    <h3>미진도 (12강에서 다루지 않은 슬라이드)</h3>
+    <ul>
+      <li>슬라이드 2 — 고전 2:4-5와 ‘능력전도란?’ 정의</li>
+      <li>슬라이드 4~7 — ‘치유와 복음전도’ 15주 강의계획(1부 신학적 기초 / 2부 세계관과 선교 인류학 / 3부 실제와 적용 / 위험성과 윤리·통합적 선교)</li>
+      <li>슬라이드 8 — 필수 교재·참고문헌</li>
+      <li>슬라이드 11 중 요일 5:14</li>
+    </ul>
+  </div>
+</div>
+
+<div class="sec" id="end">
+  <div class="sh"><span class="sb">4</span><span class="st">종강</span><div class="sl"></div></div>
+  <div class="card"><p>이 시간으로 이번 학기 전도학개론 수업이 끝났습니다. 교수는 ‘전도학이 도움이 되었느냐’고 물으며, 야간에 오는 학생들을 생각해 힘과 열정을 다해 강의했다고 돌아보았습니다. <span class="say">“힘과 열정을 다하여 강의했다”</span> <span class="loc">(녹취 19099)</span> 교수가 약속했던 세 가지 — 재밌게, 은혜가 되게, 써먹을 것만 — 를 지켰다고 했고, 11강 요약을 ‘대단원의 막’이라 부르며 <span class="say">“뿌리는 자나 거두는 자나 상급은 똑같습니다”</span> <span class="loc">(녹취 27215)</span>로 학기 내용을 맺었습니다. 마지막 시간은 능력전도와 함께 드린 치유 기도로 끝났습니다. 남은 것은 기말고사(7시, 중간고사와 같은 방식, 1번은 이번 학기에 전도한 세 명)입니다. <span class="say">“대단원의 막입니다”</span> <span class="loc">(녹취 25279)</span></p></div>
+</div>
+<div class="sec" id="sup">
+  <div class="sh"><span class="sb">5</span><span class="st">교수 말·영상·슬라이드와 본문의 차이 (보충)</span><div class="sl"></div></div>
+  <div class="card">
+<div class="sup"><span class="tag">보충</span> ① 교수는 오순절 성령강림이 ‘창세기 6장’의 바벨탑 사건을 받아친다고 했으나 <span class="say">“창세기에 6장에 보면 바벨탑 사건을”</span> <span class="loc">(녹취 20911)</span>, 바벨탑 사건은 <b>창세기 11장</b>입니다. <p class="vref"><b>창 11:9</b> <span class="vq"><sup>9</sup> 그러므로 그 이름을 바벨이라 하니 이는 여호와께서 거기서 온 땅의 언어를 혼잡하게 하셨음이니라 여호와께서 거기서 그들을 온 지면에 흩으셨더라</span></p></div>
+<div class="sup"><span class="tag">보충</span> ② 7번에서 교수가 인용한 바울의 말 ‘한 영혼이라도 얻고자’는 개역개정 고전 9:22에서 “아무쪼록 몇 사람이라도 구원하고자 함이니”입니다. <p class="vref"><b>고전 9:22</b> <span class="vq"><sup>22</sup> 약한 자들에게 내가 약한 자와 같이 된 것은 약한 자들을 얻고자 함이요 내가 여러 사람에게 여러 모습이 된 것은 아무쪼록 몇 사람이라도 구원하고자 함이니</span></p></div>
+<p class="sup"><span class="tag">보충</span> ③ 지상명령 암송은 개역개정대로(‘세례를 베풀고’) 했고, 네 동사를 설명할 때 세 번째를 ‘침례를 주라’고 했습니다(침례교 용어). 본문 §1의 ‘침례(세례)’는 이 때문입니다.</p>
+<p class="sup"><span class="tag">보충</span> ④ 알파 소개 영상의 ‘2,900만 명·11주가량’, 슬라이드 17의 ‘1,000만 명 이상·10~12주’, 교수의 ‘12주가 적당’은 서로 다릅니다. 영상은 코스 길이를 “일반적으로 8~12주”라고도 했는데(녹취 ‘8초’), 교수는 8주는 거의 불가능하다고 했습니다. <span class="say">“코스의 길이는 일반적으로 8초에서 12주인데”</span> <span class="loc">(녹취 10959)</span></p>
+<p class="sup"><span class="tag">보충</span> ⑤ 11강 슬라이드 12의 고전 2:4 인용은 “지혜의 권하는 말로”(개역개정과 다른 번역)이고, 개역개정은 “설득력 있는 지혜의 말로”입니다(본문은 §2).</p>
+  </div>
+</div>
+
+<div class="foot">전도학개론 14주차(종강) · 김완 교수 · M.Div 강의 아카이브</div>
+
+</div>
+</body>
+</html>

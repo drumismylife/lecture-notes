@@ -721,7 +721,9 @@ const SITE_DATA = {
             { week: 13, title: "복음전도의 모델 ② 헨리 블랙가비 — 패턴보다 하나님의 음성 / 10강 Follow up(양육)과 기초성경공부 교재", date: "2026.11.26", files: [
             { type: "notes", label: "강의노트", href: "output/2026-2/evan/week13.html" }
           ] },
-            { week: 14, title: "", date: "", files: [] },
+            { week: 14, title: "10강 Follow up ③ 알파코스·TEE·침례자 성경공부 / 11강 전도신학 요약(학기 전체 복습) / 12강 능력전도", date: "2026.12.03", files: [
+            { type: "notes", label: "강의노트", href: "output/2026-2/evan/week14.html" }
+          ] },
             { week: 15, title: "", date: "", files: [] }
           ]
         },
