@@ -771,7 +771,7 @@ const SITE_DATA = {
             { week: 13, title: "평화의 윤리와 용서의 윤리", date: "2026.11.23", files: [
             { type: "notes", label: "강의노트", href: "output/2026-2/ethic/week13.html" }
           ] },
-            { week: 14, title: "자유와 책임의 윤리", date: "2026.12.04", files: [
+            { week: 14, title: "제21강 자유와 책임의 윤리", date: "2026.12.04", files: [
             { type: "notes", label: "강의노트", href: "output/2026-2/ethic/week14.html" }
           ] },
             { week: 15, title: "", date: "", files: [] }
