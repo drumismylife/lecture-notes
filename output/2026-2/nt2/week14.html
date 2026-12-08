@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>신약성서II — 14주차 유다서 · 요한서신 · 요한계시록</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f0f1e; --card:#161628; --subcard:#1e1e34; --accent:#7f93e0; --accent2:#a3b3e8;
+  --bible:#8ea8f0; --exam:#c96b5a; --exam-bg:#2d1a16; --green:#7ab87a; --gold:#c9a84c;
+  --teal:#6ab8c8; --text:#e8eaf5; --text2:#9498aa; --border:#2d2d4a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR',-apple-system,sans-serif;font-size:15px;line-height:1.78;-webkit-text-size-adjust:100%}
+.wrap{max-width:900px;margin:0 auto;padding:24px 18px 80px}
+
+.hdr{text-align:center;padding:32px 18px 26px;border:1px solid var(--border);border-radius:16px;background:linear-gradient(150deg,#0a0a16,#12121f 60%,#1a1a30)}
+.eye{font-size:11.5px;font-weight:600;letter-spacing:.1em;color:var(--accent);margin-bottom:10px}
+.hdr h1{font-family:'Noto Serif KR',serif;font-size:1.5rem;font-weight:700;line-height:1.3}
+.hdr .prof{color:var(--text2);font-size:13px;margin-top:8px}
+
+.intro{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:15px 17px;margin:16px 0 6px;font-size:13.5px;color:var(--text2)}
+.intro b{color:var(--text)}
+
+.toc{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 24px}
+.toc a{font-size:12px;color:var(--text2);border:1px solid var(--border);border-radius:20px;padding:5px 12px;text-decoration:none;transition:.15s}
+.toc a:hover{color:var(--text);border-color:var(--accent);background:var(--subcard)}
+
+.sec{margin:24px 0}
+.sh{display:flex;align-items:center;gap:11px;margin:0 0 13px}
+.sb{font-size:11px;font-weight:700;letter-spacing:.06em;color:#0f0f1e;background:var(--accent);padding:3px 9px;border-radius:4px;white-space:nowrap}
+.st{font-size:1.06rem;font-weight:700;color:var(--text)}
+.sl{flex:1;height:1px;background:linear-gradient(to right,var(--border),transparent)}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:11px;padding:15px 17px;margin:11px 0}
+.card h3{font-size:14px;color:var(--accent2);margin-bottom:8px;font-weight:700}
+.card p{font-size:13.5px;color:var(--text2);margin:5px 0}
+.card ul{margin:6px 0 4px 18px}
+.card li{font-size:13.5px;color:var(--text2);margin:4px 0}
+.card b{color:var(--text)}
+
+.tw{overflow-x:auto;border:1px solid var(--border);border-radius:9px;margin:10px 0}
+table{border-collapse:collapse;width:100%;min-width:360px;font-size:13.5px}
+caption{caption-side:top;text-align:left;font-size:12.5px;color:var(--text2);padding:7px 10px;background:var(--subcard)}
+th,td{padding:8px 11px;border:1px solid var(--border);text-align:left;vertical-align:top}
+thead th{background:var(--subcard);color:var(--accent2);font-size:12.5px}
+tbody th{background:#171730;color:var(--text2);font-weight:500;font-size:12.5px;white-space:nowrap}
+tr:hover td{background:rgba(127,147,224,.06)}
+td{color:var(--text2)}
+td b{color:var(--text)}
+
+.bdg{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:4px;vertical-align:middle;margin-left:4px}
+.b-exam{background:rgba(201,107,90,.16);color:var(--exam);border:1px solid rgba(201,107,90,.45)}
+.b-sup{background:rgba(106,184,200,.15);color:var(--teal);border:1px solid rgba(106,184,200,.4)}
+.b-add{background:rgba(127,147,224,.15);color:var(--accent2);border:1px solid rgba(127,147,224,.4)}
+.b-ppt{background:rgba(201,168,76,.12);color:var(--gold);border:1px solid rgba(201,168,76,.4)}
+
+.emph{background:linear-gradient(180deg,rgba(201,107,90,.08),transparent);border:1px solid rgba(201,107,90,.3);border-left:3px solid var(--exam);border-radius:10px;padding:13px 16px;margin:11px 0}
+.emph h3{color:var(--exam);font-size:13.5px;font-weight:700;margin-bottom:6px}
+.emph p,.emph li{font-size:13px;color:var(--text2)}
+
+.sup{background:rgba(106,184,200,.06);border:1px dashed rgba(106,184,200,.4);border-radius:9px;padding:11px 15px;margin:10px 0;font-size:12.5px;color:var(--text2)}
+.sup .tag{color:var(--teal);font-weight:700}
+
+.bq{background:rgba(142,168,240,.06);border:1px solid rgba(142,168,240,.25);border-left:3px solid var(--bible);border-radius:9px;padding:10px 14px;margin:9px 0;font-size:13px;color:var(--text2)}
+.bq .ref{color:var(--bible);font-weight:700;font-size:12px;display:block;margin-bottom:3px}
+.vq{color:var(--bible);font-style:italic}
+.say{color:var(--text);font-style:normal}
+.ref{font-size:11px;color:var(--gold);border:1px solid rgba(201,168,76,.35);border-radius:4px;padding:0 6px;margin-left:3px;white-space:nowrap}
+
+.verify{background:var(--subcard);border:1px solid var(--border);border-radius:11px;padding:16px 18px;margin-top:30px;font-size:13px;color:var(--text2)}
+.verify h3{color:var(--text);font-size:14px;margin-bottom:8px}
+.verify h4{color:var(--accent2);font-size:13px;margin:16px 0 6px}
+.verify .row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.verify .stat{font-size:11.5px;padding:3px 10px;border-radius:14px;border:1px solid var(--border)}
+.verify ul{margin:8px 0 0 18px;font-size:12.5px}
+
+.foot{text-align:center;color:var(--text2);font-size:11.5px;margin-top:32px;padding-top:14px;border-top:1px solid var(--border)}
+@media(max-width:560px){.wrap{padding:16px 12px 60px}.hdr h1{font-size:1.28rem}}
+
+.oneline{background:linear-gradient(90deg,rgba(127,147,224,.14),transparent);border-left:3px solid var(--accent);border-radius:6px;padding:9px 14px;margin:0 0 10px;font-size:14px;color:var(--text);font-weight:500}
+.oneline:before{content:"한 줄 결론 ";font-size:11px;font-weight:700;color:var(--accent2);letter-spacing:.05em;margin-right:6px}
+.sum{background:linear-gradient(160deg,#161628,#1a1a30);border:1px solid var(--accent);border-radius:14px;padding:18px 20px;margin:18px 0 8px}
+.sum h2{font-family:'Noto Serif KR',serif;font-size:1.05rem;color:var(--accent2);margin-bottom:8px}
+details{border:1px solid var(--border);border-radius:10px;background:rgba(30,30,52,.55);margin:10px 0}
+details>summary{cursor:pointer;padding:9px 14px;font-size:13px;color:var(--accent2);font-weight:500;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary:before{content:"▸ ";color:var(--accent)}
+details[open]>summary:before{content:"▾ "}
+details[open]>summary{border-bottom:1px solid var(--border)}
+details>.dbody{padding:4px 12px 10px}
+</style>
+
+<style id="lnotes-back-btn-style">
+#lnotes-back-btn {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: rgba(20, 20, 28, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(180, 140, 60, 0.35);
+  border-radius: 20px;
+  color: #c9a84c;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+  cursor: pointer;
+}
+#lnotes-back-btn:hover {
+  background: rgba(30, 28, 20, 0.95);
+  border-color: rgba(180, 140, 60, 0.7);
+  transform: translateX(-2px);
+}
+#lnotes-back-btn svg {
+  flex-shrink: 0;
+}
+@media (max-width: 600px) {
+  #lnotes-back-btn {
+    top: 10px;
+    left: 10px;
+    padding: 7px 11px;
+    font-size: 12px;
+  }
+}
+</style>
+</head>
+<body><a id="lnotes-back-btn" href="../../../index.html">
+  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M9 2L4 7L9 12" stroke="#c9a84c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  강의 목록
+</a>
+<div class="wrap">
+
+<div class="hdr">
+  <div class="eye">신약성서 II · 14주차 (12/7) · 2026학년도 2학기</div>
+  <h1>유다서 · 요한일서·이서·삼서 · 요한계시록</h1>
+  <div class="prof">담당 이영민 교수 (Abraham Y. Lee Ph.D.) · 종강</div>
+</div>
+<div class="intro"><span class="say">이렇게 표시한 문장</span>은 녹취 원문 그대로(인식 오류는 [?], 바른 읽기는 괄호), <span class="ref">@숫자</span>는 녹취 파일 안의 글자 위치입니다(T1 = 전반부, T2 = 후반부). <span class="b-ppt bdg">슬라이드</span>는 슬라이드에만 있는 내용, <span class="bdg b-sup">[보충]</span>은 바로잡거나 덧붙인 설명입니다. 성경은 개역개정입니다.</div>
+<div class="toc">
+<a href="#exam">★ 기말시험 안내</a>
+<a href="#points">◆ 강조 대목</a>
+<a href="#sec1">1 유다서</a>
+<a href="#sec2">2 유다서 신학적 주제</a>
+<a href="#sec3">3 요한서신 배경</a>
+<a href="#sec4">4 요한일·이·삼서</a>
+<a href="#sec5">5 분열과 죄</a>
+<a href="#sec6">6 사랑·결론</a>
+<a href="#sec7">7 계시록 4·5장</a>
+<a href="#sec8">8 세 문학 형태</a>
+<a href="#sec9">9 읽는 방식·666</a>
+<a href="#sec10">10 천년왕국·저자</a>
+<a href="#sec11">11 신학적 주제</a>
+<a href="#sec12">12 종강</a>
+<a href="#src">[?] 목록 · 출처</a>
+</div>
+
+<div class="sup"><span class="tag">[수업 구성]</span> 유다서(T1@308~) → 요한서신(T1@11607~, 쉬는 시간 뒤 T2@0~) → 요한계시록(T2@6080~) → 기말시험 안내(T2@20795~).</div>
+
+<div class="sec" id="exam">
+  <div class="sh"><span class="sb">★</span><span class="st">기말시험 안내 (교수 직접 안내)</span><div class="sl"></div></div>
+  <div class="oneline">LMS 온라인 시험 · O/X 15문제 + 서술형 1문제 = 총 16문제 · 13일 저녁 8시에 열려 다음 날 하루 · 시작하면 90분, 다시 열 수 없음.</div>
+<div class="emph">
+<h3>★ 응시 방법</h3>
+<ul>
+<li><b>LMS로만 응시</b>(교실에 오지 않아도 됨), <b>13일 저녁 8시에 열어 다음 날 하루</b>: <span class="say">따 발고사 의장 따로 여지[?] LMS로만 보시거든요. 여기 안 오셔도 되고 제가 그 전날 13일 날 저녁 8시에 열어서 그 다음날 하루를 다 열어드릴 거예요.</span><span class="ref">T2@21623</span></li>
+<li><b>90분</b>: <span class="say">그러니까 편하신 때 90분 여흘이면[?] 90분 동안 열려요.</span><span class="ref">T2@21710</span> (열면 90분)</li>
+<li><b>한 번 닫히면 다시 열 수 없음</b>: <span class="say">한 번 다치면[?] 다시 못 열어요. 주의하시고</span><span class="ref">T2@21743</span> ('다치면' = 닫히면)</li>
+<li><b>자료</b>: <span class="say">그 다음에 자료는 옆에 안 놓으셔도 되고요.</span><span class="ref">T2@21767</span></li>
+<li><b>한 문제씩 넘기는 형식</b>: <span class="say">순서는 1번 문제가 나오고 여러분들이 클릭하고도 넘긴 다음 문제를 누르면 그 다음 문제가 나오는 형식이에요.</span><span class="ref">T2@21803</span></li>
+<li><b>문항 수</b>: <span class="say">그렇게 해서 총 16 문제를 할 거예요. 근데 총 푸는 시간이 제가 생각에는 그렇게 길지 않으실 거예요.</span><span class="ref">T2@21865</span></li>
+</ul>
+</div><div class="emph">
+<h3>★ O/X 15문제</h3>
+<ul>
+<li><span class="say">기말고사는 이미 올려져 있고요. 15 문제는 O엑스[?] 퀴즈 문제가 O 퀴즈 읽으시면 그냥 탁탁탁탁 할 수 있는 제 생각엔.</span><span class="ref">T2@20833</span></li>
+<li>세세한 암기는 묻지 않음: <span class="say">자세한 거 외우시려고 하는 거 저 별로 안 바란다고 그랬죠 예를 들면 몇 년도에 바울이 어디에서 무슨 책을 썼다 이런 건 별로 제가 안 좋아해요.</span><span class="ref">T2@20902</span></li>
+<li>예 ①: <span class="say">아울에서 신[?] 중에 가장 낙관적인 책은 빌립보서일걸요.</span><span class="ref">T2@21001</span> ('아울에서 신' = 바울서신)</li>
+<li>예 ②(공동체 읽기): <span class="say">그 편지가 써지면 사람들 앞에서 어떤 이가 읽어주는 공동체를 읽기를 한단다든가 OX 뭐 이런 거니까</span><span class="ref">T2@21056</span></li>
+<li><span class="say">제가 주로 자주 말씀드렸던 것들이 나올 거고 상세한 것들을 여쭙는 게 아니라 좀 넓은 돈[?]을 드시고</span><span class="ref">T2@21112</span> ('넓은 돈' = 넓은 눈) <span class="say">신약성서를 이해하는 특별히 서신서를 이해하는 데 있어서 제가 여러분들과 안내자로서 자주 말씀드렸던 것들을 상기하시면 그렇게 어려울 것은 없어 보이고</span><span class="ref">T2@21167</span></li>
+<li>복습 방법: <span class="say">이 서신이 어떤 의미가 있는지 정도만 이렇게 생각하시면 돼요. 어떤 의미가 있는지 구체적인 건 들어가지 마시고</span><span class="ref">T2@21276</span></li>
+</ul>
+</div><div class="emph">
+<h3>★ 시험 범위</h3>
+<ul>
+<li>학생 질문: <span class="say">시험 범위는 로마서부터인가요?</span><span class="ref">T2@21354</span> 교수는 "아주 좋은 질문"이라며 아래처럼 답했습니다.</li>
+<li><span class="say">시험 범위는 사실 아까 좀 전에 말씀드린 공동체 읽기 같은 거 들어가 있는 것처럼 일반 사회상[?]에 있는 것도 몇 가지가 있고요.</span><span class="ref">T2@21383</span></li>
+<li><span class="say">전혀 어렵진 않고 바울서신을 주로 보시면 됩니다.</span><span class="ref">T2@21455</span></li>
+</ul>
+</div><div class="emph">
+<h3>★ 마지막 서술형 문제 — "신약성서란 무엇인가"</h3>
+<ul>
+<li><span class="say">그리고 맨 마지막 문제는 제가 이미 드렸죠?</span><span class="ref">T2@21483</span> <span class="say">그걸 준비하셔서 보시면 되고</span><span class="ref">T2@21510</span></li>
+<li><span class="say">전체를 아우러서 우러서 보음서[?]는 안 했지만 우리가 같이 여행하면서 둘러본 거를 토대로 해서 신약성서란 무엇인가 이렇게 써 보시면 돼요.</span><span class="ref">T2@21546</span> ('보음서' = 복음서)</li>
+</ul>
+</div><div class="emph">
+<h3>★ 시험에 안 나온다고 한 것 · 안내 시점</h3>
+<ul>
+<li>요한일서가 우상을 섬기지 말라는 말로 끝나는 이유(요일 5:21): <span class="say">어쨌든 이유가 있었을 거예요. 기말고사는 안 나와요.</span><span class="ref">T1@14833</span></li>
+<li>후반부를 시작하며: <span class="say">수업을 조금 먼저 나가고 기말고사 중간에 좀 말씀드릴게요.</span><span class="ref">T2@57</span> (실제 상세 안내는 수업 끝에)</li>
+</ul>
+</div>
+</div>
+<div class="sec" id="points">
+  <div class="sh"><span class="sb">◆</span><span class="st">교수가 힘주어 말한 대목</span><div class="sl"></div></div>
+<div class="emph">
+<h3>◆ 강조한 말 (직접 인용)</h3>
+<ul>
+<li><b>하팍스(단번에)</b> — 함께 따라 읽게 함: <span class="say">여기에 나온 헬라우[?] 단어 핫팍스[?]라고 하는 건데요 한번 같이 해보실래요?</span><span class="ref">T1@7425</span></li>
+<li><b>계시록의 중심 = 4·5장</b>: <span class="say">요한계시록 사장과 5장이 요한계시록을 보는 전체의 중심점이에요.</span><span class="ref">T2@8365</span></li>
+<li><b>"아닐걸"</b>(세상을 다스리는 이는 황제가 아니다): <span class="say">이 대화가 유한계시록에[?] 어쩌면 전부라고 보시면 돼요. 아닐 걸 크게 하셔야 돼요.</span><span class="ref">T2@9584</span></li>
+<li><b>계시 = 드러냄</b>: <span class="say">그러니까 유한계시록[?]을 생각할 땐 항상 뭔가를 계속 드러내준다 이렇게 생각할시면 돼요.</span><span class="ref">T2@6429</span></li>
+<li><b>예언은 현재의 문제</b>: <span class="say">과거와 미래가 이러니까 현재 어떻게 할 것이냐 선택하라 소리예요.</span><span class="ref">T2@11319</span></li>
+<li><b>휴거는 없다</b>: <span class="say">미리 말씀드리면 요한계시록에 휴고[?]는 없습니다.</span><span class="ref">T2@14217</span> ('휴고' = 휴거)</li>
+<li><b>열쇠는 예수 그리스도</b>: <span class="say">예수 그리스도를 보는 것이 게시록[?]을 보는 키입니다. 그래서 4장과 5장을 말씀드리는 거예요.</span><span class="ref">T2@19495</span></li>
+</ul>
+</div>
+</div>
+<div class="sec" id="sec1">
+  <div class="sh"><span class="sb">1</span><span class="st">유다서 (Ιουδα Επιστολη) — 목적·내용·저자·상황</span><div class="sl"></div></div>
+  <div class="oneline">교회에 가만히 들어온 위험한 사람들을 경고하고 성도를 지키려는 짧고 강한 편지.</div>
+<div class="card">
+<h3>목적</h3>
+<p>제목은 "유다가 쓴 편지"라는 뜻. <span class="say">유다서는 교회로 몰래 들어온 위험한 침입자들에 대해 사람들에게 경고하는 데 관심이 있습니다.</span><span class="ref">T1@549</span> 교수는 "첩보 영화 같다"고 덧붙인 뒤, 이 문장은 교재 저자 마크 포웰의 표현이며 매우 적절해 보인다고 했습니다.<span class="ref">T1@601</span></p>
+<div class="bq"><span class="ref">유 1:4 (개역개정)</span>이는 가만히 들어온 사람 몇이 있음이라 그들은 옛적부터 이 판결을 받기로 미리 기록된 자니 경건하지 아니하여 우리 하나님의 은혜를 도리어 방탕한 것으로 바꾸고 홀로 하나이신 주재 곧 우리 주 예수 그리스도를 부인하는 자니라</div>
+<p>요한서신·계시록은 요한과 관련된 공동체의 이야기를 함께 나누므로 묶어서 보고, 유다서는 따로 떼어 보라고 안내했습니다.<span class="ref">T1@308</span></p>
+</div><div class="card">
+<h3>내용 흐름</h3>
+<div class="tw"><table>
+<caption>유다서의 내용 (슬라이드·수업)</caption>
+<thead><tr><th>절</th><th>내용</th></tr></thead>
+<tbody>
+<tr><th>1:1-2</th><td>야고보의 형제 유다가 보내는 인사말과 축복</td></tr>
+<tr><th>3-4</th><td>은혜를 방탕한 것으로 왜곡하는 불경건한 사람들의 침입 때문에 정통신앙을 옹호하는 편지를 쓸 수밖에 없었음</td></tr>
+<tr><th>5-7</th><td>과거에 하나님이 악한 사람들을 벌하신 경우들</td></tr>
+<tr><th>8-10</th><td>"꿈꾸는 자들"도 마찬가지로 멸망받을 것</td></tr>
+<tr><th>11-16</th><td>거친 언어와 여러 유대 문헌에서 인용한 표현으로 예언자적 "저주" 선언</td></tr>
+<tr><th>17-23</th><td>믿음의 신실함을 위한 권면</td></tr>
+<tr><th>24-25</th><td>넘어지지 않게 보호하시는 하나님에 대한 송영</td></tr>
+</tbody></table></div>
+</div><div class="card">
+<h3>저자: 예수님의 형제 유다</h3>
+<ul>
+<li>전통적으로 복음서에 나오는 예수의 네 형제 중 하나인 유다와 연결됩니다. <span class="b-ppt bdg">슬라이드</span> 마 13:55; 막 6:3<span class="ref">T1@1295</span></li>
+</ul><div class="bq"><span class="ref">마 13:55 (개역개정)</span>이는 그 목수의 아들이 아니냐 그 어머니는 마리아, 그 형제들은 야고보, 요셉, 시몬, 유다라 하지 않느냐</div><ul>
+<li>자신을 "예수의 형제"라 하지 않고 "야고보의 형제"라고 씁니다: <span class="say">참 겸손한 표현이지요.</span><span class="ref">T1@1659</span></li>
+<li>예수의 형제들은 지상 생애 동안에는 믿지 않았으나, 십자가·부활·승천을 경험하며 믿게 되고 예루살렘 교회를 힘 있게 섬겼습니다.<span class="ref">T1@1660</span> <span class="b-ppt bdg">슬라이드</span> 막 3:21; 요 7:1-5</li>
+</ul><div class="bq"><span class="ref">행 1:14 (개역개정)</span>여자들과 예수의 어머니 마리아와 예수의 아우들과 더불어 마음을 같이하여 오로지 기도에 힘쓰더라</div>
+</div><div class="card">
+<h3>수신자 — 지리가 아니라 신학으로 규정된 독자</h3>
+<div class="bq"><span class="ref">유 1:1 (개역개정)</span>예수 그리스도의 종이요 야고보의 형제인 유다는 부르심을 받은 자 곧 하나님 아버지 안에서 사랑을 얻고 예수 그리스도를 위하여 지키심을 받은 자들에게 편지하노라</div><p>베드로서와 달리 지역을 밝히지 않습니다. <span class="say">그래서 지리적으로 보다는 신학적으로 규정된 독자들에게 이렇게 보낸다고 이해를 하는 것입니다.</span><span class="ref">T1@2205</span></p>
+</div><div class="card">
+<h3>강한 어조 — 갈라디아서에 버금감</h3>
+<ul>
+<li>갈라디아서의 저주 선언(녹취 <span class="say">안notema esto[?]</span><span class="ref">T1@2401</span>, 아나테마 에스토)에 버금갑니다. 갈라디아서처럼 회개를 촉구하지 않습니다.</li>
+<li>교수의 짐작: 초기 교회에는 어떤 선을 넘으면, 성도들이 영향받지 않게 하는 것이 최선이라고 판단하는 모습이 있는 듯합니다.<span class="ref">T1@2560</span></li>
+</ul>
+</div><div class="card">
+<h3>들어온 사람들은 누구인가</h3>
+<ul>
+<li><b>스스로 그리스도인이라고 여긴 듯함</b> — 애찬(ἐν ταῖς ἀγάπαις ὑμῶν) 참여가 단서. <span class="b-ppt bdg">슬라이드</span> (헬라어 표기)</li>
+</ul><div class="bq"><span class="ref">유 1:12 (개역개정)</span>그들은 기탄 없이 너희와 함께 먹으니 너희의 애찬에 암초요 자기 몸만 기르는 목자요 바람에 불려가는 물 없는 구름이요 죽고 또 죽어 뿌리까지 뽑힌 열매 없는 가을 나무요</div><ul>
+<li>아가페는 "사랑"만이 아니라 함께 모여 먹는 주의 만찬을 부르는 말이기도 했습니다.<span class="ref">T1@2854</span></li>
+<li>애찬에 참여하려면 침례가 조건. 처음에는 바로 침례를 주기도 했지만, 다른 목소리들이 생기자 어느 시기부터는(특정 불가) 성경과 사도의 가르침을 배우게 하고 금식 등으로 신실함을 확인한 뒤 침례를 주었습니다. 즉 이들은 그 검증을 다 거친 셈입니다.<span class="ref">T1@2969</span></li>
+<li><b>일반 교인은 아닌 듯함</b>("자기 몸만 기르는 목자") — 부드럽게 권위를 내세웠고 따르는 사람이 있어 교회가 어려워졌습니다.<span class="ref">T1@3562</span></li>
+<li><b>은혜를 방탕으로</b>: <span class="say">그들은 하나님의 죄 용서를 죄를 지을 수 있는 자유로 혼동한 방탕한 그리스도인들일 수도 있다라고 보여져요.</span><span class="ref">T1@4201</span></li>
+<li><b>"꿈꾸는 사람들"</b>(1:8): 권위를 업신여기고 알지 못하는 것을 비방. 사도적 전승·공동체의 합의·장로의 결정 같은 객관적 권위를 아래에 놓고 자기 주장과 체험을 위에 둔 듯합니다(100% 확정은 아니고, 깊이 연구한 학자들의 견해).<span class="ref">T1@4415</span> <span class="b-ppt bdg">슬라이드</span> 황홀경·환상 체험에 더 큰 가치를 두는 초영적인(hyper-spiritual) 그리스도인일 수 있음</li>
+</ul>
+</div><div class="card">
+<h3>유대인 그리스도인에게 보낸 것으로 짐작</h3>
+<ul>
+<li>저자가 완전히 유대인 배경. 베드로는 고넬료 일(부정한 음식 환상을 세 번 겪고서야 감)처럼 유대 배경에만 머물지 않았고 바울의 동역자들과도 연결이 보이지만, 야고보·유다는 유대적 배경이 짙습니다. 그래서 돌볼 수 있는 대상도 유대 배경 그리스도인일 가능성이 큽니다.<span class="ref">T1@4665</span></li>
+<li><span class="b-ppt bdg">슬라이드</span> 유대 전통의 사용</li>
+</ul>
+</div><div class="card">
+<h3>결과: 교회의 분열(1:19)과 목회적 돌봄</h3>
+<p><span class="b-ppt bdg">슬라이드</span> 분열은 침입자들이 일부 교인의 지지를 받았음을 암시합니다.</p>
+<p><span class="say">이 사람들이 자신의 삶의 방식에 따른 믿음을 퍼뜨리고 있다는 거예요.</span><span class="ref">T1@5572</span> 단순히 말과 행동이 다른 방탕한 신자의 문제가 아닙니다. 유다는 먼 곳에서의 목회적 돌봄으로 이 편지를 꼭 보내야 했습니다.<span class="ref">T1@5600</span></p>
+</div>
+</div>
+<div class="sec" id="sec2">
+  <div class="sh"><span class="sb">2</span><span class="st">유다서 신학적 주제와 결론</span><div class="sl"></div></div>
+  <div class="oneline">심판의 확실성 · 단번에 주신 사도적 믿음 · 외경 인용.</div>
+<div class="card">
+<h3>① 심판의 확실성</h3>
+<ul>
+<li>거짓 성도들의 운명은 이미 정해졌고 빠져나갈 곳이 없습니다(1:4, 13b-15).<span class="ref">T1@5771</span> <span class="say">유다는 그들에게 회개를 요청하지 않고 저주를 선언합니다.</span><span class="ref">T1@6124</span></li>
+</ul><div class="bq"><span class="ref">유 1:14-15 (개역개정)</span>아담의 칠대 손 에녹이 이 사람들에 대하여도 예언하여 이르되 보라 주께서 그 수만의 거룩한 자와 함께 임하셨나니 이는 뭇 사람을 심판하사 모든 경건하지 않은 자가 경건하지 않게 행한 모든 경건하지 않은 일과 또 경건하지 않은 죄인들이 주를 거슬러 한 모든 완악한 말로 말미암아 그들을 정죄하려 하심이라 하였느니라</div><ul>
+<li>교회는 보통 잘못에 관용적이고 교수도 좋은 자세라고 보지만, 선을 넘으면 성도를 보호하려고 결단합니다. 현대에도 필요한 때가 있을 수 있고 이런 예가 지침·기준이 됩니다.<span class="ref">T1@6181</span></li>
+<li><span class="b-ppt bdg">슬라이드</span> 모든 죄인에게 자비로워야 하지만, 더 큰 관심은 영향받을 수 있는 사람들을 보호하는 데 있음</li>
+</ul><div class="bq"><span class="ref">유 1:22-23 (개역개정)</span>어떤 의심하는 자들을 긍휼히 여기라 또 어떤 자를 불에서 끌어내어 구원하라 또 어떤 자를 그 육체로 더럽힌 옷까지도 미워하되 두려움으로 긍휼히 여기라</div><ul>
+<li>반면 들어온 사람들에게는 "화 있을진저"(1:11): <span class="say">은혜로 덮기에는 이미 벗어났다라는 것을 인식을 발신자만 하는 것이 아니라 수신자들도 하고 있지 않나 싶습니다.</span><span class="ref">T1@6889</span></li>
+<li>교수의 생각: 이름은 유다지만 소식을 듣고 생각하고 쓰는 과정에 여러 명이 함께했을 가능성이 큽니다: <span class="say">이건 개인의 결정이 아닐 가능성이 큽니다.</span><span class="ref">T1@7225</span></li>
+</ul>
+</div><div class="card">
+<h3>② 사도적 믿음</h3>
+<div class="bq"><span class="ref">유 1:20 (개역개정)</span>사랑하는 자들아 너희는 너희의 지극히 거룩한 믿음 위에 자신을 세우며 성령으로 기도하며</div><div class="bq"><span class="ref">유 1:3 (개역개정)</span>사랑하는 자들아 우리가 일반으로 받은 구원에 관하여 내가 너희에게 편지하려는 생각이 간절하던 차에 성도에게 단번에 주신 믿음의 도를 위하여 힘써 싸우라는 편지로 너희를 권하여야 할 필요를 느꼈노니</div><ul>
+<li>"단번에" = 하팍스(ἅπαξ, once for all <span class="b-ppt bdg">슬라이드</span>): 한 번 주어졌고 온전하므로 더하거나 빼거나 수정할 수 없는 지극히 거룩한 믿음.<span class="ref">T1@7381</span></li>
+<li>(보너스) 구약·신약에 단 한 번만 나와 뜻을 알기 어려운 표현은 "하팍스 레고메나"라고 부릅니다: <span class="say">Hot박스 레고메나[?]라고 불러요. 단 한 번 나오는 표현</span><span class="ref">T1@7673</span></li>
+<li>사도적 전승은 정경을 이해하는 가장 근본적 기준인데, 들어온 사람들은 그것을 자기 체험 밑에 둔 듯합니다.<span class="ref">T1@7692</span></li>
+</ul>
+</div><div class="card">
+<h3>③ 외경의 인용</h3>
+<ul>
+<li>정경 형성은 더해 가는 과정이 아니었습니다. 받아들일 만한 책은 이미 넉넉했고, 몇 권은 빼야 할지 오갔습니다(베드로후서, 오늘 배울 요한계시록도 그런 책).<span class="ref">T1@8017</span></li>
+<li>외경은 정경에 들어오지 않았지만 널리 읽혀 큰 도움을 준 좋은 경건서적 정도. 공동체 읽기로도 자주 읽혔을 것입니다.<span class="ref">T1@8300</span></li>
+<li><span class="say">외경 읽으셔야 돼요.</span><span class="ref">T1@8528</span> 구약 외경은 천주교 성경에 "제2전경[?]"(제2정경)으로 들어 있습니다.<span class="ref">T1@8604</span> 개신교 입장에서는 신앙을 배우기보다 당시의 생각·행동·문화를 이해하는 데 큰 도움이 됩니다. 학자들이 많이 읽고 성경 이해에 쓰는 책들입니다.<span class="ref">T1@8491</span></li>
+<li>유다는 교회가 널리 읽어 받는 사람들이 무리 없이 받아들일 내용을 인용했습니다.<span class="ref">T1@8966</span></li>
+</ul><div class="tw"><table>
+<caption>인용의 두 예 (교재에서 교수가 고른 것)</caption>
+<thead><tr><th>인용</th><th>출처</th></tr></thead>
+<tbody>
+<tr><th>자기 처소를 떠난 천사들을 심판의 날까지 가두심(1:6)</th><td>에녹 1서 <span class="b-ppt bdg">슬라이드</span> 6-8장, 주전 3세기의 유대 외경 문헌</td></tr>
+<tr><th>천사장 미가엘이 모세의 시체에 관해 마귀와 변론(1:9)</th><td>출처 불분명 — 현존 문헌에서 찾을 수 없음</td></tr>
+</tbody></table></div><ul>
+<li><span class="say">인용은 찬사의 또 다른 표현이라고 받아들였다는 거죠.</span><span class="ref">T1@9407</span></li>
+<li>유다는 정경에 대해 다소 개방적이고 느슨한 입장으로 보이며, 그런 시기가 있었음을 증거합니다. <span class="b-ppt bdg">슬라이드</span> 오늘날 이런 인용은 정경 개념이 아직 유동적이던 시기의 특유한 글로 간주됩니다.</li>
+</ul>
+</div><div class="card">
+<h3>유다서 결론</h3>
+<ul>
+<li><span class="b-ppt bdg">슬라이드</span> 읽기 불편하다면 커다란 해를 끼치는 종교 문제라는 불편한 주제를 다루기 때문일 것.</li>
+<li>교수의 이견: <span class="say">저는 꼭 이렇게 동의하진 않아요.</span><span class="ref">T1@9807</span> 교회를 지키려는 사람들이 불편함을 먼저 생각했을지 의문이며, 당시에는 꼭 다뤄야 하는 현실의 주제였습니다.<span class="ref">T1@9800</span></li>
+<li>"모두가 믿고 싶은 대로 믿게 하라"는 식의 관용을 취할 수 없는 이유를 설명해 줍니다.<span class="ref">T1@10050</span></li>
+<li>베드로후서 저자가 유다서를 자료로 쓴 듯 — 이 문제는 한 교회만의 것이 아니었고, 어떤 목소리를 신뢰할지, 다양한 믿음 표현의 타당성을 무엇으로 정할지 계속 씨름해야 했음을 보여 줍니다.<span class="ref">T1@10150</span></li>
+</ul>
+</div><div class="card">
+<h3>질문과 답</h3>
+<ul>
+<li><b>왜 상대 주장을 조목조목 반박하지 않았나?</b> 갈라디아서는 설명이 필요한 대상에게 쓴 것 같고, 유다서는 이미 상황을 알고 있어(외경 인용도 다 아는 내용) 자세한 설명보다 딱 잘라 말해 주는 것이 도움이 되었을 것(100%는 아님).<span class="ref">T1@10671</span></li>
+<li><b>예수의 형제 중에 아버지와 같은 이름 요셉?</b> 조상의 이름을 물려주는 것은 존중·사랑·영예. 같은 이름은 흔했고 "예수"도 드문 이름이 아니었습니다. 히브리 전통은 "바-"(아들)를 붙여 구별: 바요나 시몬 = 요한의 아들 시몬.<span class="ref">T1@11100</span></li>
+</ul>
+</div>
+</div>
+<div class="sec" id="sec3">
+  <div class="sh"><span class="sb">3</span><span class="st">요한서신의 배경 — 요한 문헌과 에베소</span><div class="sl"></div></div>
+  <div class="oneline">요한복음·요한서신·요한계시록은 에베소의 요한 공동체가 공유한 사상 안에서 이해한다.</div>
+<div class="card">
+<h3>요한 문헌과 역사 흐름</h3>
+<ul>
+<li>요한 관련 문서: 요한복음(이 과목에서는 다루지 않음), 요한서신 세 편, 요한계시록. 비슷한 시기의 글로 봅니다.<span class="ref">T1@11607</span></li>
+</ul><div class="tw"><table>
+<caption>수업에서 짚은 연표 (어림, 정확한 특정은 어려움)</caption>
+<thead><tr><th>때</th><th>일</th></tr></thead>
+<tbody>
+<tr><th>35년 정도</th><td>부활·승천 뒤 교회가 서기 시작. 유대교와 긴장하지만 아직 완전히 분리되지 않음</td></tr>
+<tr><th>70년</th><td>유대전쟁 패배, 예루살렘 성전 파괴(전쟁은 몇 년에 걸침)</td></tr>
+<tr><th>132~135년</th><td>코쿠바 혁명[?] — 유대 정체성이 완전히 사라지고 흩어짐</td></tr>
+</tbody></table></div><ul>
+<li>성전이 무너지자 사람들은 피해 옮겨갔고, <span class="say">사도 요한과 요한을 따르던 사람들이 옮겨간 곳이 에베소로 이해해요.</span><span class="ref">T1@12643</span> (아시아주의 수도, 계시록 일곱 교회 중 하나)</li>
+<li>그곳에서 가르침이 전승되고 글이 남았습니다. 세 서신에는 요한복음의 빛과 어둠, 선재하신 말씀 같은 사상이 녹아 있고, 가까이에서 배운 "사랑받는 제자"를 통해 공유된 것으로 봅니다.<span class="ref">T1@12832</span></li>
+</ul>
+</div><div class="card">
+<h3>"하나님은 사랑이시다"</h3>
+<ul>
+<li>이 명시적 표현은 성경에 두 번, 요한일서에 나옵니다(4:8, 16).<span class="ref">T1@13145</span></li>
+</ul><div class="bq"><span class="ref">요일 4:8 (개역개정)</span>사랑하지 아니하는 자는 하나님을 알지 못하나니 이는 하나님은 사랑이심이라</div><div class="bq"><span class="ref">Powell (슬라이드)</span>"'하나님이 사랑하고 계시다'라는 말 이상의 의미를 가진다. 사랑은 단지 하나님의 행위나 특성 중 하나만이 아니라, 하나님의 본질적 속성이며 항상 고려해야 할 궁극적인 속성이다. 사랑은 하나님의 모든 말씀과 행위의 동기가 되는데, 이는 인자한 말씀뿐만 아니라 가혹한 말씀도, 그리고 구원과 자비의 행위뿐만 아니라 심판과 형벌의 행위에도 마찬가지이다"</div><ul>
+<li>놀라운 점: 좋은 상황이 아니었습니다. 갈등과 불화 속에서 교회를 나간 사람들이 자기 가르침을 전하는 선교사 노릇을 했고, 저자는 그들이 돌아와도 받아 주지 말라고 합니다. 그런 상황에서도 세 서신의 핵심에는 "하나님은 사랑이시다"가 있습니다.<span class="ref">T1@13578</span></li>
+</ul>
+</div>
+</div>
+<div class="sec" id="sec4">
+  <div class="sh"><span class="sb">4</span><span class="st">요한일서·이서·삼서의 내용</span><div class="sl"></div></div>
+  <div class="oneline">일서는 빛과 어둠·거짓 선지자 분별, 이서는 거짓 교훈 경계, 삼서는 환대 칭찬과 선을 행하라는 권면.</div>
+<div class="card">
+<h3>요한일서</h3>
+<ul>
+<li>개인적 경험에서 나온 "생명의 말씀" 서문(1:1-4) — 듣고 보고 만졌다.<span class="ref">T1@13986</span></li>
+<li>어둠 속에서 행함과 하나님의 빛 가운데 행함의 대조(1:5-2:2 <span class="b-ppt bdg">슬라이드</span>)</li>
+<li>하나님의 사랑과, 사랑하라는 계명에 순종하는 자들(2:3-11) <span class="b-ppt bdg">슬라이드</span></li>
+<li>거짓 선지자를 구별하는 <b>두 시금석</b>(이어 다시 사랑, 4:7-21 <span class="b-ppt bdg">슬라이드</span>): ① 예수가 육체로 오신 것을 고백하지 않는 것 ② 처음부터 보존된 전승(하팍스)에 주의하지 않는 것<span class="ref">T1@14144</span></li>
+<li>①은 <span class="say">요한의 핵심이에요 요한의 핵심</span><span class="ref">T1@14260</span> — 예수는 선재하신 말씀이시며 육신을 입고 오신 신이자 사람. "예수의 영이 육체의 옷을 입었다가 십자가 직전에 떠났다(고통을 못 받으니까)"는 주장에 요한은 크게 반대합니다.<span class="ref">T1@14260</span></li>
+<li>믿음과 기도의 권면(5:1-20) <span class="b-ppt bdg">슬라이드</span>, 우상 숭배 경고로 끝(5:21). 교수는 왜 그렇게 끝나는지 잘 모르겠다며, 학부 때 성서고사에 이 문제가 나온 일화를 말했습니다(기말고사에는 안 나옴).<span class="ref">T1@14516</span></li>
+</ul>
+</div><div class="card">
+<h3>요한이서</h3>
+<ul>
+<li>"장로"가 "택하심을 받은 부녀와 그의 자녀들"에게(1-2)</li>
+<li>자녀들의 신실함 언급(4), 서로 사랑하고 계명을 지키라(5-6)</li>
+<li>적그리스도를 조심하고 그리스도의 교훈을 지키지 않는 사람을 받아들이지 말라(7-11), 방문 기대와 인사(12-13)</li>
+<li><span class="say">헬라어로 교회를 가르키는 에클레시아라는 단어가 여성형이에요.</span><span class="ref">T1@15099</span> 그래서 "부녀"는 교회를, "자녀"는 성도를 에둘러 부른 것일 가능성. 요한은 쉬운 말에 둘 이상의 뜻을 담아 생각하게 합니다. 메시지에는 큰 영향이 없습니다.<span class="ref">T1@15000</span></li>
+</ul>
+</div><div class="card">
+<h3>요한삼서</h3>
+<ul>
+<li>"장로"가 사랑하는 "가이오"에게(1). 건강을 바라고 선교사(나그네)를 잘 보살핀 것을 칭찬(3-8) <span class="b-ppt bdg">슬라이드</span> "형제"와 "나그네"(ξένους, v5)</li>
+</ul><div class="bq"><span class="ref">요삼 1:7-8 (개역개정)</span>이는 그들이 주의 이름을 위하여 나가서 이방인에게 아무 것도 받지 아니함이라 그러므로 우리가 이같은 자들을 영접하는 것이 마땅하니 이는 우리로 진리를 위하여 함께 일하는 자가 되게 하려 함이라</div><ul>
+<li>장로의 권위를 무시하고 "으뜸 되기를 좋아하는" 디오드레베를 실명으로 책망(9-10)</li>
+<li>가이오에게 선을 행하라는 권면, 존경받는 데메드리오 언급, 방문 계획과 인사(11-15)</li>
+<li><span class="say">선을 행하는 것에 대해서 신약 성서의 저자들은 놓치지 않아요.</span><span class="ref">T1@15722</span></li>
+</ul>
+</div><div class="card">
+<h3>간략한 관찰</h3>
+<ul>
+<li>일서는 익명, 이·삼서는 "장로"라 부르는 누군가가 씀. 익명 = 발신자가 기록되지 않은 것(네 복음서도 익명, 원래 제목은 "마태에 따른 복음" 식).<span class="ref">T1@15852</span></li>
+<li>순서를 알 증거는 서신 안에 없고, <b>길이</b>순으로 배열해 이름 붙인 듯. 구약의 대예언서·소예언서 배열과 비슷. 교수: 예언자들의 별명은 "하나님의 호루라기" — 늘 "돌아오세요"라고 외칩니다.<span class="ref">T1@16110</span></li>
+<li>일서는 서신의 형태가 보이지 않고(발신자·수신자 없음) 신학적 소논문(<span class="b-ppt bdg">슬라이드</span> treatise or tract)으로 보지만, 초기 교회부터 서신으로 여겨 왔습니다. (서신의 네 가지 형식은 자세히 묻지 않겠다고 함)<span class="ref">T2@100</span></li>
+<li>초기 교회는 세 서신을 사도 요한의 것으로 여겼고, 요한복음의 언어와 신학이 깊이 스며 있음은 비교적 분명합니다. <span class="b-ppt bdg">슬라이드</span> 도표 27.2, Powell, 548 참조</li>
+<li>요한복음 이후 거의 같은 시기로 추정: <span class="say">즉 요한이 남긴 작품은 90년대로 생각하시면 돼요.</span><span class="ref">T2@500</span></li>
+</ul>
+</div><div class="tw"><table>
+<caption>요한서신 비교</caption>
+<thead><tr><th></th><th>요한일서</th><th>요한이서</th><th>요한삼서</th></tr></thead>
+<tbody>
+<tr><th>발신</th><td>익명</td><td>"장로"</td><td>"장로"</td></tr>
+<tr><th>수신</th><td>나오지 않음</td><td>택하심을 받은 부녀와 그의 자녀들</td><td>가이오</td></tr>
+<tr><th>핵심</th><td>생명의 말씀, 빛과 어둠, 거짓 선지자 분별, 사랑</td><td>서로 사랑·계명, 거짓 교훈자 거절</td><td>선교사 환대 칭찬, 디오드레베 책망, 선을 행하라</td></tr>
+</tbody></table></div>
+</div>
+<div class="sec" id="sec5">
+  <div class="sh"><span class="sb">5</span><span class="st">가정교회의 분열과 신학적 주제 ① 죄</span><div class="sl"></div></div>
+  <div class="oneline">죄를 지을 수밖에 없는 현실을 인정하면서도 죄 짓지 않는 삶을 향하게 한다.</div>
+<div class="card">
+<h3>배경: 가정교회와 분열</h3>
+<ul>
+<li>여러 지역의 가정교회(house churches)들이 교제·환대·도움으로 이어진 배경. 그 교회들 사이에 갈등과 분열이 일어났습니다.<span class="ref">T2@460</span></li>
+<li><span class="say">초기 교회의 대표적인 교회 형태는 가정교회입니다.</span><span class="ref">T2@693</span> 회당이 예수를 거부하는 가운데, 재력 있는 사람들이 집을 열어 모였습니다.<span class="ref">T2@720</span></li>
+<li>교수는 지금의 가정교회 사례(미국의 서울 침례교회 등)를 들며, 교회를 연다면 가정교회 형태를 택할 것 같다고 했습니다.<span class="ref">T2@930</span></li>
+</ul><p><b>요한서신이 부정적으로 보는 사람들</b><span class="ref">T2@1500</span></p><div class="tw"><table>
+<caption>부정적 평가 여섯 부류 (슬라이드)</caption>
+<thead><tr><th>부류</th><th>본문</th></tr></thead>
+<tbody>
+<tr><th>죄가 없다고 주장하는 자</th><td>요일 1:8-9</td></tr>
+<tr><th>하나님을 안다면서 계명을 지키지 않는 자</th><td>요일 1:6; 2:4</td></tr>
+<tr><th>하나님을 사랑한다면서 형제자매를 사랑하지 않는 자</th><td>요일 2:9, 11; 3:10-18; 4:8, 20</td></tr>
+<tr><th>세상과 세상에 있는 것들을 사랑하는 자</th><td>요일 2:15-16; 4:5; 5:19</td></tr>
+<tr><th>예수가 그리스도라는 진리를 부인하는 자</th><td>요일 2:22</td></tr>
+<tr><th>예수가 육체로 오셨음을 부인하는 자</th><td>요이 1:7</td></tr>
+</tbody></table></div>
+</div><div class="card">
+<h3>죄 — 현실과 이상의 긴장</h3>
+<ul>
+<li>한편: 그리스도 안에 거하는 자는 죄를 짓지 않고(3:6), 하나님께로부터 난 자는 죄를 지을 수 없다(3:9).</li>
+<li>다른 한편: 죄가 없다는 말은 자기를 속이고 하나님을 거짓말쟁이로 만드는 것(1:8, 10).<span class="ref">T2@1784</span></li>
+<li>실제로는 죄를 지을 수밖에 없음을 인정하지만, 죄 짓지 않는 삶을 추구하게 하려는 것. 이 한 절에 둘이 조화됩니다.</li>
+</ul><div class="bq"><span class="ref">요일 2:1 (개역개정)</span>나의 자녀들아 내가 이것을 너희에게 씀은 너희로 죄를 범하지 않게 하려 함이라 만일 누가 죄를 범하여도 아버지 앞에서 우리에게 대언자가 있으니 곧 의로우신 예수 그리스도시라</div><ul>
+<li><span class="say">그분들이 준 거를 생활의 규칙으로 이해하는 순간 우리들의 자유는 사라져요. 그분들이 전해준 건 하나님 나라의 가치관이에요.</span><span class="ref">T2@2241</span></li>
+<li>가치관은 아직 다 이루어지지 않았지만 늘 추구하는 방향. 넘어져도 대언자 예수를 기억하고 다시 일어나 걷습니다. <span class="say">죄를 안 지어야 그리스도의 사람이야 이렇게 말하는 거랑 너무너무 다른 얘기예요.</span><span class="ref">T2@2529</span></li>
+<li>"해야 한다, 하지 말아야 한다"로만 가면 그리스도를 빼 버리는 상태가 다시 됩니다(갈라디아서 때처럼). 자유 가운데 선한 일을 선택하는 것.<span class="ref">T2@2660</span></li>
+</ul>
+</div><div class="card">
+<h3>"사망에 이르는 죄"(5:16-17)</h3>
+<div class="bq"><span class="ref">요일 5:16-17 (개역개정)</span>누구든지 형제가 사망에 이르지 아니하는 죄 범하는 것을 보거든 구하라 그리하면 사망에 이르지 아니하는 범죄자들을 위하여 그에게 생명을 주시리라 사망에 이르는 죄가 있으니 이에 관하여 나는 구하라 하지 않노라 모든 불의가 죄로되 사망에 이르지 아니하는 죄도 있도다</div><ul>
+<li><span class="b-ppt bdg">슬라이드</span> 대부분의 해석자는 영적 죽음을 초래하는 죄로 이해. 특별히 심각한 죄인지, 고의적·지속적인 죄인지 여러 견해가 있으나 확실한 결론은 없음. (NIV: sin that leads to death)</li>
+<li>교수의 생각: 발신자와 수신자는 어느 정도 알고 있었을 것. 공감하고 있으면 설명을 더 하지 않습니다.<span class="ref">T2@3300</span></li>
+<li><span class="say">분명한 게 한 가지 있는데 분명하지 않다는 게 분명한 거예요.</span><span class="ref">T2@3560</span> 교수도 한때는 성령께 짓는 죄(<span class="say">성령 해방죄[?]</span><span class="ref">T2@3676</span>, 성령 훼방죄)와 연결해 콕 집어 말한 적이 있지만 지금은 단정하지 않습니다.</li>
+<li>매우 심각한 것을 가리키며, 선을 넘어 잘못을 퍼뜨려 많은 사람을 사망으로 끄는 일과 연관 있지 않을까 <b>조심스럽게</b> 생각해 본다고 했습니다.<span class="ref">T2@3750</span></li>
+</ul>
+</div>
+</div>
+<div class="sec" id="sec6">
+  <div class="sh"><span class="sb">6</span><span class="st">신학적 주제 ② 사랑 · 요한서신 결론</span><div class="sl"></div></div>
+  <div class="oneline">"서로 사랑" — 계명을 지키고, 하나님과 예수를 본받고, 궁핍한 형제자매와 나누는 것.</div>
+<div class="card">
+<h3>서로 사랑</h3>
+<p>서로 사랑하라는 권면이 일곱 번 반복됩니다. <span class="b-ppt bdg">슬라이드</span> 요일 3:11, 14, 23; 4:7, 11, 12; 요이 1:5 (참조 요일 3:10, 18; 4:8, 19, 20-21; 5:2)</p>
+<p>바울(고전 13:4-8)처럼 상세히 풀지는 않습니다. 교수 개인의 읽기로는, 바울의 목록은 하나님과 함께하며 경험한 사랑이 아닐까 합니다.<span class="ref">T2@4159</span></p><div class="tw"><table>
+<caption>요한서신이 보여 주는 사랑 세 가지</caption>
+<thead><tr><th></th><th>내용</th></tr></thead>
+<tbody>
+<tr><th>① 계명 지킴</th><td>사랑하는 사람의 뜻을 행한다 — 요일 5:2-3. <span class="b-ppt bdg">슬라이드</span> 그래서 "새 계명"이 실제로는 옛 계명(요일 2:7; 요이 1:5)</td></tr>
+<tr><th>② 본받음</th><td>하나님(요일 4:9-11)과 예수(요일 3:16)를 닮고 예수처럼 사는 것</td></tr>
+<tr><th>③ 나눔</th><td>궁핍한 형제자매에게 재물을 나누는 것(요일 3:17) — 공동체 안의 사랑을 구체적으로 보여 주는 유일한 예</td></tr>
+</tbody></table></div><div class="bq"><span class="ref">요일 3:17 (개역개정)</span>누가 이 세상의 재물을 가지고 형제의 궁핍함을 보고도 도와 줄 마음을 닫으면 하나님의 사랑이 어찌 그 속에 거하겠느냐</div><ul>
+<li>유대사회도 자선을 높이 여겼지만 죄인은 대상에서 끊겼습니다. <span class="say">그리스도인들은 죄인을 가리지 않아요. 나누는 것은.</span><span class="ref">T2@5152</span></li>
+<li>바울도 예루살렘 회의 뒤 가난한 자를 돌보라는 말을 듣고 늘 하는 일이라고 답했습니다.<span class="ref">T2@4873</span></li>
+<li>요한서신은 이웃 사랑이나 원수 사랑이 아니라 <b>"서로 사랑"</b>을 강조합니다(요한복음처럼).<span class="ref">T2@5182</span></li>
+</ul>
+</div><div class="card">
+<h3>결론 — 목욕탕 일화</h3>
+<p>교회 역사가 유세비우스가 전하는 사도 요한 이야기. <span class="b-ppt bdg">슬라이드</span> 유세비우스(약 260-339년경)의 기록이며, 폴리캅(약 69-155)에게 들었다고 하는 이레니우스(약 130-202년경)도 전합니다. 교수는 폴리캅이 사도 요한의 직접 제자이며 순교했다고 설명했습니다. <span class="bdg b-sup">[보충]</span> 수업에서는 유세비우스가 폴리캅에게서 들었다고 적은 것처럼 말했으나, 슬라이드 기준으로는 유세비우스가 이레니우스를 인용하고, 폴리캅에게서 들었다고 하는 사람은 이레니우스입니다.<span class="ref">T2@5325</span></p>
+<div class="bq"><span class="ref">Eusebius, Ecclesiastical History 3.28.6, citing Irenaeus, Adv. haer. 3.3.4 (슬라이드)</span>"어느 날 사도 요한은 목욕을 하기 위해 목욕탕에 갔다. 그런데 케린투스(초기 영지주의자, 요한을 반대하는 자)가 목욕탕 안에 있는 것을 발견하자 그는 그 지점에서 물러나 문 쪽으로 뛰어갔다. … '어서 밖으로 나가라. 지금 진리의 적 케린투스가 안에 있으니 건물이 무너질까 두렵다'"</div>
+<p><span class="b-ppt bdg">슬라이드</span> Powell: 아마 사실은 아닐 것이지만 초기 교회의 인기 있는 전설이 되었고, 요한이 이단·거짓 교리를 매우 심각하게 받아들인 사람으로 기억되었음을 보여 줍니다.</p>
+<p>교수의 이견: <span class="say">저는 동의는 조금 덜 해요. 여기에 일어났을 가능성이 높을 수 있다고 봐요.</span><span class="ref">T2@5849</span></p>
+</div>
+</div>
+<div class="sec" id="sec7">
+  <div class="sh"><span class="sb">7</span><span class="st">요한계시록 (Αποκαλυψις Ιωαννου) — 드러냄, 그리고 4·5장</span><div class="sl"></div></div>
+  <div class="oneline">감추는 책이 아니라 드러내는 책. 중심은 4·5장의 예배: 다스리는 이는 보좌에 앉으신 분, 승리는 죽임당한 어린 양을 통해.</div>
+<div class="card">
+<h3>제목 = 드러냄</h3>
+<ul>
+<li>아포칼립시스 = 드러냄. 그래서 "요한계시록의 비밀이 풀렸다"는 말은 맞지 않습니다.<span class="ref">T2@6156</span></li>
+<li>"계시"가 "묵시록"보다 낫습니다(묵시라는 말은 생각이 닫히게 함). 묵시도 본래 드러냄을 말하는 용어입니다.<span class="ref">T2@6300</span></li>
+<li>개론의 한계가 있으니 더 궁금하면 학교의 요한계시록 전공 교수에게 물어보라고 추천했습니다.<span class="ref">T2@7900</span></li>
+</ul>
+</div><div class="card">
+<h3>4·5장 — 전체의 중심점 (예배 장면)</h3>
+<ul>
+<li>앞부분은 주님과 요한의 만남과 편지들, 4장에서 요한이 들려 올라가 예배를 봅니다. 예배는 <b>실체</b>를 보여 주는 것.<span class="ref">T2@8400</span></li>
+<li>"보좌에 앉으신 이" — 이름을 밝히지 않고 정관사를 써서 "보좌에 앉아 있는 자"라고 표현하는 헬라어식 방법.<span class="ref">T2@8600</span></li>
+<li>누가 이 세상을 다스리는가? "로마 황제" 같아 보여도 <span class="say">아닐걸 이 목소리가 엄청 힘있게 들리시길 바래요. 요한이 바라는 거예요.</span><span class="ref">T2@8932</span></li>
+<li>24장로의 예배. 힘센 천사가 봉인된 두루마리를 가져오지만 열 사람이 없어 요한이 웁니다. 장로 하나가 "울지 말라, 유다의 사자"라고 알립니다(힘에는 힘을 기대하게 함).<span class="ref">T2@9084</span></li>
+<li>그런데 눈을 돌려 보니 죽임당한 것 같은 어린 양: <span class="say">죽임당함을 통해서 승리케 하셨다는 것을 보여주세요.</span><span class="ref">T2@9554</span></li>
+</ul>
+</div>
+</div>
+<div class="sec" id="sec8">
+  <div class="sh"><span class="sb">8</span><span class="st">경험하는 책 · 세 가지 문학 형태 · 묵시 문서의 특징</span><div class="sl"></div></div>
+  <div class="oneline">서신 + 예언 + 묵시. 모두 첫 독자의 현재와 이어져 있다.</div>
+<div class="card">
+<h3>감각으로 경험하는 책</h3>
+<ul>
+<li><span class="b-ppt bdg">슬라이드</span> 다양한 색, 전쟁의 소음과 천둥, 저주받은 자의 울부짖음과 구원받은 자의 노래 — 거의 한순간도 고요함이 없음.<span class="ref">T2@9650</span></li>
+</ul><div class="bq"><span class="ref">Powell (슬라이드)</span>"어떤 의미에서 요한계시록은 자주 상상력에 호소하고 있기 때문에 그것을 '해석하려고 하면' 그 내용을 오해할 수 있다. 그것은 설명해야 할 책이 아니라 경험해야 할 책이다."</div>
+</div><div class="card">
+<h3>① 서신</h3>
+<ul>
+<li>서신으로 시작하고(1:4-8) 서신으로 끝남(22:21). 일곱 교회에 보낸 것으로 추정(1:11).<span class="ref">T2@10260</span></li>
+<li><span class="b-ppt bdg">슬라이드</span> 일부 바울서신처럼 여러 공동체에서 회람. 내용 일부는 그 교회들의 상황·질문과 연관될 수 있음 → 실제 상황과 연관 있다고 보는 것이 좋습니다.</li>
+<li>바울의 글이 우리 삶과 동떨어진 것이 아니었듯이 보라는 취지입니다.<span class="ref">T2@10002</span></li>
+</ul>
+</div><div class="card">
+<h3>② 예언</h3>
+<div class="bq"><span class="ref">계 1:3 (개역개정)</span>이 예언의 말씀을 읽는 자와 듣는 자와 그 가운데에 기록한 것을 지키는 자는 복이 있나니 때가 가까움이라</div><ul>
+<li>헬라어로 "읽는 자"는 단수, "듣는 자"·"지키는 자"는 복수 — <b>공동체 읽기</b>.<span class="ref">T2@10581</span></li>
+<li>듣고 배우는 데서 끝나지 않고, 읽는 이·듣는 이·지키려는 이 모두, 곧 하나님의 메시지를 받은 모든 사람이 복되다.<span class="ref">T2@10750</span></li>
+<li><span class="b-ppt bdg">슬라이드</span> 22:7, 10, 18-19. 말씀은 하나님의 목적이 이루어질 때 일어날 일에 대한 권면·경고로 볼 수 있음.</li>
+<li><span class="say">예언은 다 현재와 관련된 있는 거예요.</span><span class="ref">T2@11261</span> 예언자는 백성이 위험한 길로 갈 때 나타나 "돌아오라"고 외치는 "하나님의 호루라기". 여기서 현재는 <b>1차 독자</b>의 현재입니다.<span class="ref">T2@11300</span></li>
+</ul>
+</div><div class="card">
+<h3>③ 묵시(아포칼립시스)</h3>
+<ul>
+<li>1세기 전후 몇백 년 동안 유대인·그리스도인이 읽은 묵시 문서가 고고학적으로 많이 발견됨.<span class="ref">T2@11601</span></li>
+<li>상징이 지배적(기이한 생물·광경·사건), <b>이원론적</b>(삶과 죽음, 빛과 어둠). 전형적 주제: 종말, 악의 패배, 의인의 정당성.</li>
+<li>서신 연구가 바울서신 이해를 도왔듯, 묵시 장르 연구가 계시록 이해를 돕습니다.<span class="ref">T2@12025</span></li>
+</ul><p><b>묵시 문서의 공통 특징</b> (교수가 빠르게 읽음)<span class="ref">T2@12321</span></p><ul>
+<li>익명성(pseudonymous)</li>
+<li>고난·박해 중인 사람들에게 전달</li>
+<li>위기 때 믿음을 지키도록 동기 부여</li>
+<li>수·색깔 등 많은 상징</li>
+<li>천사와 귀신 같은 영적 존재</li>
+<li>상상의 생물·기이한 짐승</li>
+<li>영적 존재가 해석해 주는 초자연적 환상</li>
+<li>해석되어야 할 불길한 징조의 꿈</li>
+<li>하늘·영적 영역으로의 신비한 여행</li>
+<li>현 시대에 궁극적 결말이 있다는 역사관</li>
+<li>임박한 세상 변화를 드러내는 비밀</li>
+<li>우주적 대재난 예고</li>
+<li>제의적 배경과 요소(제단·성전·찬송)</li>
+<li>참되지만 감추어진 현재 상황의 계시</li>
+<li>선악이 분명한 철저한 이원론</li>
+<li>결정론적 역사관(모두 하나님의 계획대로)</li>
+<li>염세적 예고(상황은 점점 악화)</li>
+<li>남은 자들의 소망은 철저히 신적 개입에 달림</li>
+</ul><p>핵심: 모든 역사를 주관하시는 분은 주님 — "아닐걸".<span class="ref">T2@12935</span></p>
+</div>
+</div>
+<div class="sec" id="sec9">
+  <div class="sh"><span class="sb">9</span><span class="st">계시록을 어떻게 읽어 왔나 — 세 접근 · 666 · 장르로 읽기</span><div class="sl"></div></div>
+  <div class="oneline">역사적 접근의 이점이 크고, 관념적 접근은 그 위에 서야 한다.</div>
+<div class="card">
+<h3>세 가지 접근</h3>
+<div class="tw"><table>
+<caption>접근 방식 (약 2000년의 해석을 셋으로 분류)</caption>
+<thead><tr><th></th><th>관점</th><th>일곱 서신(2-3장)</th><th>짐승의 수 666/616(13:18)</th></tr></thead>
+<tbody>
+<tr><th>역사적</th><td>기록된 때·장소와 연관. 당시 일에 대한 진리를 드러냄</td><td>소아시아 일곱 교회에 보낸 실제 편지</td><td>게마트리아로 계산해 로마 황제 네로</td></tr>
+<tr><th>관념적(idealist)</th><td>우주적 주제·상징. 시공을 초월한 영적 통찰</td><td>어느 시대에나 있는 일곱 형태 교회에 대한 포괄적 조언</td><td>"6"이라는 불완전의 수 셋이 겹친 '세 배로 나쁜 것'</td></tr>
+<tr><th>미래적(futurist)</th><td>기록 이후의 때·장소. 앞으로 일어날 일 예고</td><td>교회사의 미래에 일어날 일</td><td>마지막 때에 나타날 사악한 인물의 부호</td></tr>
+</tbody></table></div><ul>
+<li>흔히 넷으로 나눌 때의 "프레트[?]"(녹취 표기)는 역사적 접근에 포함된 것으로 보면 됩니다. 순수 역사적이면 "다 일어난 일"로 끝나는데 그것만은 아닌 듯합니다.<span class="ref">T2@13671</span></li>
+<li>역사를 무시하면 메시지를 발견할 수 없습니다. <span class="say">미래는 사실 이점이 굉장히 적은 반면에 역사적 접근은 이점이 큽니다.</span><span class="ref">T2@14900</span> <span class="say">관념적 접근 방식은 역사적 접근 방식 위에서야 됩니다.</span><span class="ref">T2@15014</span></li>
+</ul>
+</div><div class="card">
+<h3>휴거는 없다</h3>
+<ul>
+<li>휴거라는 단어도 개념도 계시록에 없습니다. 요한이 하늘로 들려 올라간 장면 등을 확대해 "성도 모두가 들려 올라간다"로 만들 수 없습니다.<span class="ref">T2@14151</span></li>
+<li>계시록에 있는 것은 성도의 거룩함, 그리스도의 거룩함, 승리, 증언, 예배.<span class="ref">T2@14300</span></li>
+</ul>
+</div><div class="card">
+<h3>666과 게마트리아</h3>
+<ul>
+<li>게마트리아 = 문자를 숫자로 계산(히브리어·헬라어 알파벳에는 숫자값). 예: 다윗의 이름 자음 값이 14 → 마태 족보의 14대씩 구분은 메시아를 가리킴(누가의 족보는 다름).<span class="ref">T2@15192</span> <span class="b-ppt bdg">슬라이드</span> 도표 29.2, Powell, 584 참조</li>
+<li>666은 흔히 네로로 이해하지만 짜 맞춘 것이고 딱 맞지 않습니다. 중요한 사본 중에는 <b>616</b>도 있습니다.<span class="ref">T2@15600</span></li>
+<li><span class="say">그 특정한 사람이 누구냐가 중요할까요? 그런 일을 하는 사람이 중요할까요? 그런 일을 하는 사람이 중요하겠죠.</span><span class="ref">T2@15830</span> 1차 독자는 누구라고 이해했을 가능성이 크지만 이후 시대에는 알기 어렵습니다.</li>
+<li>미래적으로 미국 대통령까지 끌어다 숫자에 맞추려고 이름을 바꾸는 식은 안 됩니다. "마지막 때"가 언제인지도 알 수 없습니다.<span class="ref">T2@16000</span></li>
+</ul>
+</div><div class="card">
+<h3>가장 좋은 방법: 문학 장르로 읽기</h3>
+<ul>
+<li><b>서신</b>: 먼저 기록 당시의 사람들(에베소·아시아)을 염두에 두고 읽기.</li>
+<li><b>예언</b>: 첫 독자의 당시 상황을 반영해 이해 — 예언은 늘 현재를 말함.</li>
+<li><b>묵시</b>: 상상력 풍부한 상징 언어로 하나님과 세상에 관한 일반적 진리를 전하는 책.<span class="ref">T2@16311</span></li>
+<li><span class="say">비밀이 열렸다 이런 제목만 떠도 그냥 클릭을 하지 마세요.</span><span class="ref">T2@16933</span></li>
+</ul>
+</div>
+</div>
+<div class="sec" id="sec10">
+  <div class="sh"><span class="sb">10</span><span class="st">천년왕국 · 휴거 입장 · 백마 탄 자 · 저자와 기록 시기</span><div class="sl"></div></div>
+  <div class="oneline">계시록은 고난을 피하는 법이 아니라 이겨내라고 쓴 책.</div>
+<div class="card">
+<h3>"천 년" 환상의 세 입장</h3>
+<div class="tw"><table>
+<caption>천년왕국 (슬라이드·수업)</caption>
+<thead><tr><th>입장</th><th>내용</th></tr></thead>
+<tbody>
+<tr><th>전천년설(Premillennialism)</th><td>천 년 전에 재림. 재림 후 마지막 심판 전까지 성도들이 그리스도와 천 년 통치</td></tr>
+<tr><th>후천년설(postmillennialism)</th><td>천 년 후에 재림. 그전의 천 년 평화는 성도들의 복음 전파와 삶으로</td></tr>
+<tr><th>무천년설(Amillennialism)</th><td>문자 그대로의 천년왕국 없음. 상징적 영적 승리를 천 년 통치에 상응하게 경험</td></tr>
+</tbody></table></div><ul>
+<li>어느 쪽이 가까운지는 말하지 않음: 헬라어를 직접 봐야 할 것이 많아 개론에서는 여기까지.<span class="ref">T2@17200</span></li>
+</ul>
+</div><div class="card">
+<h3>환난과 휴거의 세 입장 — 그러나 휴거 자체가 없다</h3>
+<ul>
+<li><span class="b-ppt bdg">슬라이드</span> 전천년설은 미래적 접근으로 대환란(계 6-9장, 7년)·휴거와 연결: 전환란설(환난 전), 중간환란설(환난 중), 후환란설(환난 후 재림 때). 어디까지 상징인지(21:21의 진주문·금 거리, 20:6의 천 년)는 의견이 갈림.</li>
+<li><span class="say">휴가[?] 자체가 없어요.</span><span class="ref">T2@17546</span> (휴거) <span class="say">요한계시록은 고난을 피하는 방법이 있다는 걸 가르쳐 주기 위해서 쓴 책이 아니에요.</span><span class="ref">T2@17593</span></li>
+<li>휴거 개념은 19~20세기 학자들이 겪은 불안한 사회 환경에서 벗어나고 싶은 마음 속에 발달. 성경은 이겨내라고 말합니다. 히브리서처럼, 십자가 너머의 기쁨을 보고 인내한 그리스도와 구약의 사람들과 같이 걷는 것.<span class="ref">T2@17700</span></li>
+</ul>
+</div><div class="card">
+<h3>저자와 3중 심판, 백마 탄 자</h3>
+<ul>
+<li>저자는 "요한"이라는 기독교 예언자<span class="b-ppt bdg">슬라이드</span>: 구약에 정통하고 유대 외경의 표상·문체에 친숙, 히브리어/아람어를 모국어로 한 듯(교수: 자기가 확인할 역량 밖이라 포웰·학자들의 견해를 받아들임), 정치 당국에 의해 밧모섬 유배.<span class="ref">T2@18200</span></li>
+<li>유배 이유는 "말" — 누군가를 증언하는 말.</li>
+<li>심판의 사이클이 세 번 겹쳐 나오며 점점 커지고 강해지지만, 그 안에 승리와 주권자가 담겨 있습니다.<span class="ref">T2@18650</span></li>
+<li>그 뒤 백마 탄 이. 옷의 피를 "쳐서 쓰러뜨린 자들의 피"로 보는 이도 있으나, 교수와 교수의 스승은 아닙니다: 그분은 무력을 쓰지 않고 유일한 힘은 입에서 나오는 <span class="say">범위[?]</span><span class="ref">T2@18984</span>(검), 곧 말씀.</li>
+<li>스승은 그 피를 <b>자신의 피</b>(4·5장의 죽었다 살아난 어린 양)로 봅니다. 모든 학자가 동의하지는 않지만 교수는 공감합니다.<span class="ref">T2@19000</span></li>
+<li>스승의 말: <span class="say">나는 그리스도의 고난 천연설[?]을 생각해요.</span><span class="ref">T2@19259</span> (천년설) "계시록이 다시 정경으로 돌아왔으면" — 목록에는 있으나 정경답게, 곧 그리스도의 고난과 승리를 통해 읽히지 않는다는 뜻.<span class="ref">T2@19250</span></li>
+<li>예수 그리스도를 보는 것이 계시록의 열쇠(학자 대부분의 일치된 견해).</li>
+</ul>
+</div><div class="card">
+<h3>기록 시기</h3>
+<ul>
+<li><span class="b-ppt bdg">슬라이드</span> 네로(54-68, 폭정) / 도미티안(81-96, 황제숭배)</li>
+<li>도미티안 시기로 보는 이유: 네로의 박해는 후반기에, 범위가 좁게(주로 로마 안) 일어났지만, 도미티안은 의지적·계획적이고 범위가 넓었으며 황제숭배를 크게 강조. 에베소·버가모에는 이방신도 많았습니다.<span class="ref">T2@19572</span></li>
+<li><span class="b-ppt bdg">슬라이드</span> 에베소와 버가모는 "네오코로스"(그 지방 황제숭배를 감독하는 도시)의 영예가 번갈아 부여된 도시. 에베소는 아데미 신전의 장엄함으로 유명.</li>
+</ul>
+</div>
+</div>
+<div class="sec" id="sec11">
+  <div class="sh"><span class="sb">11</span><span class="st">계시록 신학적 주제와 결론</span><div class="sl"></div></div>
+  <div class="oneline">드러냄 · 타락한 사회 · 심판 · 미래의 통치 · 예배 — 그리고 "기쁨으로의 초대장".</div>
+<div class="card">
+<h3>다섯 주제</h3>
+<div class="tw"><table>
+<caption>계시록 신학적 주제 (슬라이드 중심, 수업은 요약)</caption>
+<thead><tr><th>주제</th><th>내용</th></tr></thead>
+<tbody>
+<tr><th>드러냄</th><td>1:1의 Ἀποκάλυψις — 하나님과 우리가 사는 세상의 진리를 베일 벗겨 보여 줌</td></tr>
+<tr><th>인간 사회의 타락</th><td>"땅의 왕들을 다스리는 큰 성"인 여자(17:18), 보석과 옷으로 꾸밈(17:4), 끔찍한 운명(17:15-16) — 번영한 로마 제국이 겉모습이 전부가 아님</td></tr>
+<tr><th>하나님의 심판</th><td>임박한 최후 심판. 고난을 피하려 타협하다 더 엄중한 심판을 받지 않도록 경고. 세 번 반복은 분명함의 강조</td></tr>
+<tr><th>하나님이 미래를 다스리심</th><td>누가 참으로 역사를 통치하는지 계시, 확신과 소망. 악에 대한 승리는 예수의 죽음과 부활로 이미 주어짐(5:9-10), 결과가 정해진 드라마</td></tr>
+<tr><th>예배</th><td>경배받을 분은 누구인가(4·5장). 하나님과 어린 양만이 합당(5:12; 4:11). 경배·찬양으로 가득</td></tr>
+</tbody></table></div><div class="bq"><span class="ref">계 5:12 (개역개정)</span>큰 음성으로 이르되 죽임을 당하신 어린 양은 능력과 부와 지혜와 힘과 존귀와 영광과 찬송을 받으시기에 합당하도다 하더라</div><ul>
+<li><span class="b-ppt bdg">슬라이드</span> 찬양 본문: 1:5-6; 4:8, 11; 5:9-14; 7:10-12; 11:15-18; 12:10-12; 15:3-4; 16:5-7; 19:1-8</li>
+<li>출애굽 때 모세가 노래하듯, 계시록에도 성도의 승리 장면에 "모세의 노래"가 나옵니다.<span class="ref">T2@20300</span></li>
+</ul>
+</div><div class="card">
+<h3>결론</h3>
+<p><span class="say">불의에 대한 암울한 묘사에도 불구하고 요한계시록은 낙관적인 책으로 남아있으며 이 책은 역설적인 의미에서 기쁨으로 초대장이라고 할 수 있는데요.</span><span class="ref">T2@20451</span> <span class="b-ppt bdg">슬라이드</span> ironic invitation to joy</p>
+<p>가벼운 책이 아니며 이 시기에 목숨을 내놓은 사람이 정말 많았습니다. 4·5장의 그분을 보면 계시록을 더 이해할 수 있습니다.<span class="ref">T2@20500</span></p>
+</div>
+</div>
+<div class="sec" id="sec12">
+  <div class="sh"><span class="sb">12</span><span class="st">종강 — 한 학기의 여행</span><div class="sl"></div></div>
+  <div class="oneline">아래는 학기를 돌아본 말들입니다.</div>
+<div class="card">
+<h3>돌아본 말 (직접 인용)</h3>
+<ul>
+<li><span class="say">드디어 우리 여행의 마지막 날 하나님 은혜 가운데 함께 모였습니다.</span><span class="ref">T1@16</span></li>
+<li><span class="say">마지막 시간이네요. 열심히 이곳저곳 다녀봤죠 그죠?</span><span class="ref">T1@256</span></li>
+<li><span class="say">여러분들 여기까지 여행하면서 보니까 그것이  우리들의 삶과 동떨어진 그런 것들이 아니었다는 걸 발견하게 된 거죠.</span><span class="ref">T2@10108</span></li>
+<li><span class="say">주 예수여 어서 오시옵소서. 한 학기 동안 여행에서 같이 여행해서 즐거웠습니다.</span><span class="ref">T2@20703</span></li>
+<li><span class="say">존경하고 사랑합니다.</span><span class="ref">T2@21929</span></li>
+</ul>
+</div>
+</div>
+
+<div class="verify" id="src">
+  <h3>[?] 목록과 출처</h3>
+  <h4>음성 인식 오류로 보이는 낱말</h4>
+  <ul>
+<li><span class="ref">T1@8604</span> "제2전경" → 제2정경</li>
+<li><span class="ref">T2@13717</span> "프레트" → 넷으로 나눌 때의 한 갈래 이름, 정확한 표기 불분명</li>
+<li><span class="ref">T1@2401</span> "안notema esto" → 아나테마 에스토</li>
+<li><span class="ref">T1@7432</span> "헬라우 단어 핫팍스" → 헬라어 단어 하팍스</li>
+<li><span class="ref">T1@7673</span> "Hot박스 레고메나" → 하팍스 레고메나</li>
+<li><span class="ref">T1@12410</span> "코쿠바" → 수업에서 말한 이름 그대로 표기</li>
+<li><span class="ref">T2@21623</span> "따 발고사 의장 따로 여지" → "기말고사는 따로 …"로 보이나 정확한 말은 불분명</li>
+<li><span class="ref">T2@21725</span> "여흘이면" → "열면"으로 보임</li>
+<li><span class="ref">T2@21743</span> "한 번 다치면" → 한 번 닫히면</li>
+<li><span class="ref">T2@20858</span> "O엑스 퀴즈" → O/X 퀴즈</li>
+<li><span class="ref">T2@21001</span> "아울에서 신" → 바울서신</li>
+<li><span class="ref">T2@21157</span> "넓은 돈을" → 넓은 눈을</li>
+<li><span class="ref">T2@21429</span> "일반 사회상에" → 뜻이 분명하지 않음(일반적인 사회상으로 보임)</li>
+<li><span class="ref">T2@21559</span> "보음서" → 복음서</li>
+<li><span class="ref">T2@21526</span> "신 대 그런한" → 뜻 불명 (인용 안 함)</li>
+<li><span class="ref">T2@6434</span> "유한계시록" → 요한계시록</li>
+<li><span class="ref">T2@9590</span> "유한계시록에" → 요한계시록에</li>
+<li><span class="ref">T2@14233</span> "휴고는 없습니다" → 휴거</li>
+<li><span class="ref">T2@17546</span> "휴가 자체가" → 휴거</li>
+<li><span class="ref">T2@19510</span> "게시록" → 계시록</li>
+<li><span class="ref">T2@3676</span> "성령 해방죄" → 성령 훼방죄</li>
+<li><span class="ref">T2@18984</span> "범위예요" → 검이에요(으로 보임)</li>
+<li><span class="ref">T2@19271</span> "천연설" → 천년설</li>
+  </ul>
+  <h4>출처</h4>
+  <div class="row"><span class="stat"><b>녹취:</b> 신약성서_261207_녹취스크립트.txt (T1) · 녹취스크립트2.txt (T2)</span><span class="stat"><b>슬라이드:</b> 14주차 유다서 요한서신 계시록(수정).pdf (44쪽)</span><span class="stat"><b>성경:</b> 개역개정</span></div>
+</div>
+<div class="foot">신약성서 II 14주차(12/7) · 녹취와 강의자료 기반</div>
+</div>
+</body>
+</html>

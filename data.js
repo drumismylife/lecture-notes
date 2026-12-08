@@ -584,7 +584,9 @@ const SITE_DATA = {
             { week: 13, title: "야고보서 · 베드로전서 · 베드로후서", date: "2026.11.30", files: [
             { type: "notes", label: "강의노트", href: "output/2026-2/nt2/week13.html" }
           ] },
-            { week: 14, title: "", date: "", files: [] },
+            { week: 14, title: "유다서 · 요한일서·이서·삼서 · 요한계시록", date: "2026.12.07", files: [
+            { type: "notes", label: "강의노트", href: "output/2026-2/nt2/week14.html" }
+          ] },
             { week: 15, title: "", date: "", files: [] }
           ]
         },
