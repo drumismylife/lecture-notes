@@ -540,6 +540,13 @@ const SITE_DATA = {
               desc: "시험 준비 가이드 — 7주차 교수 설명 포함: 무엇을 쓰고 무엇을 복습할지, 항목별 방향·실례·근거 원문",
               href: "output/2026-2/nt2/midterm_study.html",
               isNew: true
+            },
+            {
+              name: "기말고사 OX 연습 (연습용)",
+              icon: "⭕",
+              desc: "노트 정리 과정에서 만든 연습용 OX 187문제(교수님 문제 아님) — 21개 단원별 풀기·실전 15문제, 고르면 바로 정답과 강의 근거",
+              href: "output/2026-2/nt2/nt2_final_ox.html",
+              isNew: true
             }
           ],
           weeks: [
