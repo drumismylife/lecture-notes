@@ -869,6 +869,20 @@ const SITE_DATA = {
               isNew: true
             },
             {
+              name: "사전학습 1 · 모음 부호 8개와 쉐바",
+              icon: "🔡",
+              desc: "모음 부호 8개와 쉐바의 모양·소리를 익히는 사전학습",
+              href: "output/2026-winter/hebrew1/hebrew1-pre-01-vowels.html",
+              isNew: true
+            },
+            {
+              name: "사전학습 2 · 점 세 가지 · 쉐바 4규칙",
+              icon: "🔹",
+              desc: "점 세 가지, 쉐바 4규칙, 모음문자 정리",
+              href: "output/2026-winter/hebrew1/hebrew1-pre-02-dagesh-shewa.html",
+              isNew: true
+            },
+            {
               name: "사전학습 5 · 읽기 연습",
               icon: "📖",
               desc: "모음점 찍힌 낱말을 쉬운 것에서 어려운 것 순서로 읽는 연습 — 읽는 순서와 암기법",
