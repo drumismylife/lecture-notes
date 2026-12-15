@@ -883,6 +883,20 @@ const SITE_DATA = {
               isNew: true
             },
             {
+              name: "사전학습 3 · 음절 나누기",
+              icon: "🧩",
+              desc: "낱말을 음절로 나누는 연습",
+              href: "output/2026-winter/hebrew1/hebrew1-pre-03-syllables.html",
+              isNew: true
+            },
+            {
+              name: "사전학습 4 · 인칭대명사 10개와 용어",
+              icon: "🌱",
+              desc: "인칭대명사 10개와 기본 용어 정리",
+              href: "output/2026-winter/hebrew1/hebrew1-pre-04-pronouns-roots.html",
+              isNew: true
+            },
+            {
               name: "사전학습 5 · 읽기 연습",
               icon: "📖",
               desc: "모음점 찍힌 낱말을 쉬운 것에서 어려운 것 순서로 읽는 연습 — 읽는 순서와 암기법",
