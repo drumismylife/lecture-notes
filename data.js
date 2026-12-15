@@ -843,6 +843,50 @@ const SITE_DATA = {
         }
 
       }
+    },
+
+    // ════════════════════════════════════════════════════════
+    // 2026학년도 겨울 계절학기 (히브리어 1 사전학습 — 첫 자료 리뷰 통과 시 공개)
+    // ════════════════════════════════════════════════════════
+    {
+      id: "2026-winter",
+      label: "2026학년도 겨울 계절학기",
+      term: "2026 Winter",
+      active: false,
+      courses: {
+
+        hebrew1: {
+          meta: {
+            title: "히브리어 1", eng: "Biblical Hebrew I", acc: "ah",
+            desc: "성서 히브리어 기초 — 글자·모음·쉐바·음절을 익히는 사전학습 자료(직접 정리한 설명·표·암기법)."
+          },
+          tools: [
+            {
+              name: "히브리어 글자 게임",
+              icon: "🔤",
+              desc: "22개 글자·어절형·헷갈리는 쌍 연습 — 직접 정리한 설명과 암기법 (진행은 이 브라우저에 저장)",
+              href: "output/2026-winter/hebrew1/hebrew1-letter-game.html",
+              isNew: true
+            },
+            {
+              name: "사전학습 5 · 읽기 연습",
+              icon: "📖",
+              desc: "모음점 찍힌 낱말을 쉬운 것에서 어려운 것 순서로 읽는 연습 — 읽는 순서와 암기법",
+              href: "output/2026-winter/hebrew1/hebrew1-pre-05-reading.html",
+              isNew: true
+            },
+            {
+              name: "사전학습 6 · 준비 점검",
+              icon: "✅",
+              desc: "글자·모음 부호·쉐바·낱말 읽기·음절 나누기로 1·2과 수업 들을 준비를 스스로 점검",
+              href: "output/2026-winter/hebrew1/hebrew1-pre-06-check.html",
+              isNew: true
+            }
+          ],
+          weeks: []
+        }
+
+      }
     }
 
   ],

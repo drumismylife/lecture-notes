@@ -1,0 +1,161 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><title>히브리어 글자 게임</title><style>:root{--bg:#fff;--fg:#111;--card:#f1f3f8;--line:#c8cde0;--acc:#2b4acb;--good:#157a3a;--bad:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#111318;--fg:#eceef6;--card:#1f2330;--line:#3a4058;--acc:#8fa6ff;--good:#6fd18f;--bad:#ff8a80}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 -apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;-webkit-text-size-adjust:100%;padding:12px;max-width:560px;margin:0 auto}
+.he{font-family:"SF Hebrew","Arial Hebrew","Times New Roman","Noto Sans Hebrew","Noto Serif Hebrew",serif;unicode-bidi:isolate}
+h1{font-size:1.25rem;margin:.2em 0}h2{font-size:1.1rem;margin:1em 0 .4em}.small,.sm{font-size:.82rem;opacity:.8}.stat{font-size:.85rem;opacity:.85;margin-bottom:10px}
+button{font:inherit;color:var(--fg);background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 12px;min-height:56px;width:100%;margin:6px 0;touch-action:manipulation}
+button.main{background:var(--acc);color:#fff;border-color:var(--acc);font-weight:700}@media(prefers-color-scheme:dark){button.main{color:#111}}
+button.ch.hb{font-size:2.2rem;line-height:1.1}.he{font-size:1.1em}button.hb .he{font-size:1.15em}#qbig{text-align:center;font-size:2rem;min-height:3.5rem;margin:6px 0}#qbig .he{font-size:4.2rem;line-height:1.2}.nm{font-size:2rem;font-weight:700}
+#choices{display:grid;grid-template-columns:1fr 1fr;gap:8px}#choices button{margin:0}
+.right{background:var(--good)!important;border-color:var(--good)!important;color:#fff!important}.wrong{background:var(--bad)!important;border-color:var(--bad)!important;color:#fff!important}
+@media(prefers-color-scheme:dark){#choices .right,#choices .wrong{color:#111!important}}
+.good{color:var(--good);font-weight:700}.bad{color:var(--bad);font-weight:700}.exp{background:var(--card);border-radius:10px;padding:8px 10px;margin:6px 0;font-size:.95rem}.exp .he{font-size:1.6rem}.hint{font-size:.85rem;margin-top:4px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:.9rem}.top button{width:auto;min-height:40px;padding:6px 12px;margin:0}
+table{border-collapse:collapse;width:100%;font-size:.88rem}td,th{border:1px solid var(--line);padding:5px;text-align:left;vertical-align:top}td.g{font-size:1.5rem;white-space:nowrap}td.g .he{font-size:1.5rem}th{background:var(--card)}
+#warn{display:none;background:#fde8e8;color:#600;padding:8px;border-radius:8px;font-size:.85rem;margin:6px 0}.bigline{font-size:1.6rem;font-weight:700}</style>
+<style id="lnotes-back-btn-style">
+#lnotes-back-btn {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: rgba(20, 20, 28, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(180, 140, 60, 0.35);
+  border-radius: 20px;
+  color: #c9a84c;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+  cursor: pointer;
+}
+#lnotes-back-btn:hover {
+  background: rgba(30, 28, 20, 0.95);
+  border-color: rgba(180, 140, 60, 0.7);
+  transform: translateX(-2px);
+}
+#lnotes-back-btn svg {
+  flex-shrink: 0;
+}
+@media (max-width: 600px) {
+  #lnotes-back-btn {
+    top: 10px;
+    left: 10px;
+    padding: 7px 11px;
+    font-size: 12px;
+  }
+}
+</style>
+</head><body><a id="lnotes-back-btn" href="../../../index.html">
+  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M9 2L4 7L9 12" stroke="#c9a84c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  강의 목록
+</a>
+<h1>히브리어 글자 게임</h1><div id="warn">이 화면에서는 진행 기록을 저장할 수 없습니다 (브라우저가 저장소를 막음). 게임은 되지만 기록은 닫으면 사라집니다.</div>
+<div id="home"><div class="stat" id="stat"></div>
+<button class="main" type="button" onclick="start('t',{timed:180,total:999})">오늘 3분 (섞어서 3분)</button>
+<button type="button" onclick="start('a')">① 글자 → 이름·소리</button>
+<button type="button" onclick="start('b')">② 이름 → 글자</button>
+<button type="button" onclick="start('c')">③ 닮은 글자 대결</button>
+<button type="button" onclick="start('d')">④ 어절형 짝 맞추기</button>
+<button type="button" onclick="start('e')">⑤ 점 있음 · 점 없음</button>
+<button type="button" onclick="ref()">글자표 보기 (23자 + 어절형 5개)</button>
+<p class="small">히브리어 글자 23개·어절형 5개의 이름과 소리를 짧게 반복하는 연습. 이름·음역·소리는 『성경 히브리어 읽기』 1과 p.1~4 표 기준. 한 판 10문제, 틀린 문제는 곧 다시 나옵니다. 진행 기록은 이 기기의 브라우저에만 저장됩니다.</p>
+<button type="button" onclick="reset()" style="min-height:40px;font-size:.85rem">기록 지우기</button></div>
+<div id="play" style="display:none"><div class="top"><button type="button" onclick="leave()">← 나가기</button><span id="qcount"></span><span id="timer"></span></div><h2 id="qhead"></h2><div id="qbig"></div><div id="choices"></div><div id="fb"></div><button class="main" id="nxt" type="button" style="display:none">다음</button></div>
+<div id="result" style="display:none"><div id="res"></div><button class="main" type="button" onclick="show('home')">처음으로</button></div>
+<div id="ref" style="display:none"><div class="top"><button type="button" onclick="show('home')">← 처음으로</button></div><div id="reftab"></div></div>
+<script>
+var LET=[{"k":"א","g":"א","n":"알레프","tr":"ʾ","s":"묵음 또는 목 뒤에서 오는 후음"},{"k":"ב","g":"ב","n":"베트","tr":"b / b̲","s":"점 있음: 배움의 ㅂ / bent의 b · 점 없음: 한국어에 없음 / vent의 v","bg":[["בּ","b","배움의 ㅂ / bent의 b"],["ב","b̲ (v)","한국어에 없음 / vent의 v"]]},{"k":"ג","g":"ג","n":"기멜","tr":"g / ḡ","s":"고려의 ㄱ / gas의 g (점 있음·없음 모두. 이전엔 점 없을 때 aghast의 'gh'처럼)","bg":[["גּ","g","고려의 ㄱ / gas의 g"],["ג","ḡ","고려의 ㄱ / gas의 g (이전엔 aghast의 'gh'처럼 발음)"]]},{"k":"ד","g":"ד","n":"달레트","tr":"d / d̲","s":"도시의 ㄷ / dime의 d (점 있음·없음 모두. 이전엔 점 없을 때 then의 'th'처럼)","bg":[["דּ","d","도시의 ㄷ / dime의 d"],["ד","d̲","도시의 ㄷ / dime의 d (이전엔 then의 'th'처럼 발음)"]]},{"k":"ה","g":"ה","n":"헤 (헤이)","tr":"h","s":"하인의 ㅎ / hat의 h (일반적으로 단어의 끝에 오면 묵음)"},{"k":"ו","g":"ו","n":"바브","tr":"v","s":"한국어에 없음 / vent의 v (이전엔 way의 'w'처럼 발음)"},{"k":"ז","g":"ז","n":"자인","tr":"z","s":"한국어에 없음 / zebra의 z"},{"k":"ח","g":"ח","n":"헤트","tr":"ḥ","s":"한국어에 없음 / J. S. Bach의 ch"},{"k":"ט","g":"ט","n":"테트","tr":"ṭ","s":"타인의 ㅌ / toy의 t"},{"k":"י","g":"י","n":"요드","tr":"y","s":"야, 예, 위, 요, 유처럼 발음 / yes의 y"},{"k":"כ","g":"כ","f":"ך","n":"카프","tr":"k / k̲","s":"점 있음: 코의 ㅋ / kick의 k · 점 없음: 한국어에 없음 / Loch Ness의 ch","bg":[["כּ","k","코의 ㅋ / kick의 k"],["כ","k̲ (kh)","한국어에 없음 / Loch Ness의 ch"]]},{"k":"ל","g":"ל","n":"라메드","tr":"l","s":"라면의 ㄹ / love의 l"},{"k":"מ","g":"מ","f":"ם","n":"멤","tr":"m","s":"마음의 ㅁ / mom의 m"},{"k":"נ","g":"נ","f":"ן","n":"눈","tr":"n","s":"누리의 ㄴ / no의 n"},{"k":"ס","g":"ס","n":"싸메크","tr":"s","s":"싸인의 ㅆ / say의 s"},{"k":"ע","g":"ע","n":"아인","tr":"ʿ","s":"묵음 (알레프보다 더 뒤에서 나는 후음)"},{"k":"פ","g":"פ","f":"ף","n":"페","tr":"p / p̄","s":"점 있음: 파도의 ㅍ / pit의 p · 점 없음: 한국어에 없음 / fit의 f","bg":[["פּ","p","파도의 ㅍ / pit의 p"],["פ","p̄ (ph)","한국어에 없음 / fit의 f"]]},{"k":"צ","g":"צ","f":"ץ","n":"짜데","tr":"ṣ","s":"짜장면의 ㅉ / skits의 ts"},{"k":"ק","g":"ק","n":"코프","tr":"q","s":"코의 ㅋ / kick의 k"},{"k":"ר","g":"ר","n":"레쉬","tr":"r","s":"한국어에 없음 / run의 r"},{"k":"שׂ","g":"שׂ","n":"씬","tr":"ś","s":"싸인의 ㅆ / say의 s"},{"k":"שׁ","g":"שׁ","n":"쉰","tr":"š","s":"샤, 쉐, 쉬, 셔, 슈처럼 발음 / ship의 sh"},{"k":"ת","g":"ת","n":"타브","tr":"t / t̲","s":"타인의 ㅌ / toy의 t (점 있음·없음 모두. 이전엔 점 없을 때 thin의 'th'처럼)","bg":[["תּ","t","타인의 ㅌ / toy의 t"],["ת","t̲","타인의 ㅌ / toy의 t (이전엔 thin의 'th'처럼 발음)"]]}], PAIRS=[[["ב","כ"],"ב는 아래 오른쪽 모서리가 각지고, כ는 아래가 둥글다"],[["ד","ר"],"ד는 오른쪽 위 모서리가 각지고 튀어나오며, ר는 둥글다"],[["ה","ח","ת"],"ה는 왼쪽 다리가 지붕에서 떨어져 있고, ח은 지붕과 다리가 닫혀 있으며, ת은 왼쪽 아래에 작은 발이 붙어 있다"],[["ו","ז","ן"],"ו는 짧은 세로선, ז는 위에 가로선이 얹혀 있고, ן은 줄 아래로 길게 내려온다 (눈의 어절형)"],[["ס","ם"],"ס는 둥글고, ם는 네모이며 멤의 어절형이다"],[["ע","צ"],""],[["ג","נ"],""],[["שׁ","שׂ"],"점이 오른쪽 위면 쉰, 왼쪽 위면 씬 (교재 p.2 표)"]];
+var GAP=[0,3,8,20,50], KEY='hbg_v1';
+function $(i){return document.getElementById(i)}
+function H(g){return '<span class="he" dir="rtl" lang="he">'+g+'</span>'}
+function rnd(n){return Math.floor(Math.random()*n)}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=rnd(i+1),t=a[i];a[i]=a[j];a[j]=t}return a}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+var store=null,okStore=true,S={items:{},tick:0,score:0,answered:0,days:[],best:0};
+try{store=window.localStorage;var raw=store.getItem(KEY);if(raw){var o=JSON.parse(raw);for(var k in o)S[k]=o[k]}store.setItem(KEY+'_t','1');store.removeItem(KEY+'_t')}catch(e){okStore=false}
+function save(){if(!okStore)return;try{store.setItem(KEY,JSON.stringify(S))}catch(e){okStore=false;warn()}}
+function warn(){$('warn').style.display=okStore?'none':'block'}
+function today(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function streak(){var n=0,d=new Date();var set={};S.days.forEach(function(x){set[x]=1});
+ function f(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+ if(!set[f(d)])d.setDate(d.getDate()-1);
+ while(set[f(d)]){n++;d.setDate(d.getDate()-1)}return n}
+function st(id){return S.items[id]||(S.items[id]={b:0,d:0,n:0,w:0})}
+/* ---------- data helpers ---------- */
+var BYK={};LET.forEach(function(l){BYK[l.k]=l});
+var FINS=LET.filter(function(l){return l.f});
+var BG=[];LET.forEach(function(l){if(l.bg)l.bg.forEach(function(b){BG.push({g:b[0],tr:b[1],s:b[2],n:l.n})})});
+function lab(l){return esc(l.n)+' · '+esc(l.tr)}
+/* ---------- question makers ---------- */
+function qA(l){var d=shuf(LET.filter(function(x){return x.n!==l.n})).slice(0,3);var c=shuf([l].concat(d));
+ return {id:'a:'+l.k,head:'이 글자의 이름 · 음역은?',big:H(l.g),ch:c.map(function(x){return {t:lab(x),ok:x===l}}),exp:H(l.g)+' = <b>'+esc(l.n)+'</b> · '+esc(l.tr)+'<br>'+esc(l.s)}}
+function qB(l){var d=shuf(LET.filter(function(x){return x!==l})).slice(0,3);var c=shuf([l].concat(d));
+ return {id:'b:'+l.k,head:'이 이름의 글자는?',big:'<span class="nm">'+esc(l.n)+'</span> <span class="sm">'+esc(l.tr)+'</span>',ch:c.map(function(x){return {t:H(x.g),h:1,ok:x===l}}),exp:H(l.g)+' = <b>'+esc(l.n)+'</b> · '+esc(l.tr)+'<br>'+esc(l.s)}}
+function nameOfG(g){for(var i=0;i<LET.length;i++){if(LET[i].f===g)return BYK[LET[i].k].n+' 어절형';if(LET[i].k===g||LET[i].g===g)return LET[i].n}return g}
+function qC(pi,dir){var p=PAIRS[pi],gs=p[0],hint=p[1];var gi=rnd(gs.length),g=gs[gi],nm=nameOfG(g);
+ var h='<div class="hint">'+(hint?(pi===7?esc(hint):'암기법 · '+esc(hint)):'나란히 놓고 모양을 눈에 익힌다 (교재는 이 쌍을 따로 설명하지 않음 · 우리가 묶은 쌍)')+'</div>';
+ if(dir===0){return {id:'c:'+pi+':'+g,head:'「'+nm+'」는 어느 것?',big:'',ch:shuf(gs).map(function(x){return {t:H(x),h:1,ok:x===g}}),exp:H(g)+' = <b>'+esc(nm)+'</b>'+h}}
+ return {id:'c:'+pi+':'+g,head:'이 글자는? (닮은 글자 중에서)',big:H(g),ch:shuf(gs).map(function(x){var n=nameOfG(x);return {t:esc(n),ok:x===g}}),exp:H(g)+' = <b>'+esc(nm)+'</b>'+h}}
+function qD(l,dir){
+ if(dir===0){var d=shuf(FINS.filter(function(x){return x!==l})).slice(0,3);return {id:'d:'+l.k,head:'이 글자가 단어 끝에 오면?',big:H(l.g)+' <span class="sm">'+esc(l.n)+'</span>',ch:shuf([l].concat(d)).map(function(x){return {t:H(x.f),h:1,ok:x===l}}),exp:H(l.g)+' → '+H(l.f)+' (어절형, '+esc(l.n)+')'}}
+ var d2=shuf(FINS.filter(function(x){return x!==l})).slice(0,3);return {id:'d:'+l.k,head:'이 어절형의 일반형은?',big:H(l.f),ch:shuf([l].concat(d2)).map(function(x){return {t:H(x.g)+' <span class="sm">'+esc(x.n)+'</span>',h:1,ok:x===l}}),exp:H(l.f)+' ← '+H(l.g)+' ('+esc(l.n)+')'}}
+function qE(b){var d=shuf(BG.filter(function(x){return x.tr!==b.tr})).slice(0,3);return {id:'e:'+b.g,head:'이 글자의 음역은? (점 유무 주의)',big:H(b.g)+' <span class="sm">'+esc(b.n)+'</span>',ch:shuf([b].concat(d)).map(function(x){return {t:esc(x.tr),ok:x===b}}),exp:H(b.g)+' = '+esc(b.n)+' · <b>'+esc(b.tr)+'</b><br>'+esc(b.s)+(/^(g|d|t)/.test(b.tr)?'<br><span class="small">현대 히브리어에서는 점이 있든 없든 소리가 같고, 표기만 구별합니다 (p.4).</span>':'')}}
+var MODES={
+ a:{name:'글자 → 이름·소리',pool:function(){return LET.map(function(l){return {id:'a:'+l.k,mk:function(){return qA(l)}}})}},
+ b:{name:'이름 → 글자',pool:function(){return LET.map(function(l){return {id:'b:'+l.k,mk:function(){return qB(l)}}})}},
+ c:{name:'닮은 글자 대결',pool:function(){var r=[];PAIRS.forEach(function(p,pi){p[0].forEach(function(g){r.push({id:'c:'+pi+':'+g,mk:function(){return qC(pi,rnd(2))}})})});return r}},
+ d:{name:'어절형 짝 맞추기',pool:function(){return FINS.map(function(l){return {id:'d:'+l.k,mk:function(){return qD(l,rnd(2))}}})}},
+ e:{name:'점 있음 · 점 없음',pool:function(){return BG.map(function(b){return {id:'e:'+b.g,mk:function(){return qE(b)}}})}}
+};
+var last='';
+function pick(pool){var due=pool.filter(function(p){return st(p.id).d<=S.tick&&p.id!==last});if(!due.length)due=pool.filter(function(p){return p.id!==last});
+ var miss=due.filter(function(p){var s=st(p.id);return s.w>0&&s.b===0});if(miss.length&&Math.random()<.5)due=miss;
+ var m=Math.min.apply(null,due.map(function(p){return st(p.id).d}));var c=due.filter(function(p){return st(p.id).d===m});return c[rnd(c.length)]}
+/* ---------- game flow ---------- */
+var G=null;
+function start(mode,opt){opt=opt||{};G={mode:mode,n:0,ok:0,total:opt.total||10,timed:opt.timed||0,t0:Date.now(),miss:[],busy:false};
+ if(G.timed){G.timer=setInterval(tickT,500)}
+ show('play');next()}
+function tickT(){var left=Math.max(0,G.timed-(Date.now()-G.t0)/1000);$('timer').textContent='⏱ '+Math.floor(left/60)+':'+('0'+Math.floor(left%60)).slice(-2);if(left<=0&&!G.busy){end()}}
+function pool(){if(G.mode==='t'){var all=[];['a','b','c','d','e'].forEach(function(m){all=all.concat(MODES[m].pool())});return all}return MODES[G.mode].pool()}
+function next(){G.busy=false;if(!G.timed&&G.n>=G.total){end();return}
+ var it=pick(pool());last=it.id;var q=it.mk();G.q=q;
+ $('qcount').textContent=G.timed?'':(G.n+1)+' / '+G.total;$('timer').textContent=G.timed?$('timer').textContent:'';
+ $('qhead').textContent=q.head;$('qbig').innerHTML=q.big;$('fb').innerHTML='';$('nxt').style.display='none';
+ var box=$('choices');box.innerHTML='';q.ch.forEach(function(c,i){var b=document.createElement('button');b.type='button';b.className='ch'+(c.h?' hb':'');b.innerHTML=c.t;b.onclick=function(){ans(i,b)};box.appendChild(b)})}
+function ans(i,btn){if(G.busy)return;G.busy=true;var q=G.q,ok=q.ch[i].ok,s=st(q.id);S.tick++;S.answered++;s.n++;
+ if(ok){G.ok++;S.score++;s.b=Math.min(4,s.b+1);s.d=S.tick+GAP[s.b]}else{s.b=0;s.w++;s.d=S.tick+2;G.miss.push(q.id)}
+ var bs=$('choices').children;for(var k=0;k<bs.length;k++){bs[k].disabled=true;if(q.ch[k].ok)bs[k].classList.add('right')}if(!ok)btn.classList.add('wrong');
+ $('fb').innerHTML=(ok?'<div class="good">정답</div>':'<div class="bad">오답 — 곧 다시 나옵니다</div>')+'<div class="exp">'+q.exp+'</div>';
+ G.n++;save();var nb=$('nxt');nb.style.display='block';nb.textContent=(!G.timed&&G.n>=G.total)?'결과 보기':'다음';if(ok){setTimeout(function(){if(G&&G.busy&&G.q===q&&nb.style.display==='block'&&!G.stopped)nb.click()},ok?900:0)}}
+$('nxt').onclick=function(){if(G.timed&&(Date.now()-G.t0)/1000>=G.timed){end();return}next()};
+function end(){if(G.timer)clearInterval(G.timer);G.stopped=true;var d=today();if(S.days.indexOf(d)<0)S.days.push(d);if(S.days.length>400)S.days=S.days.slice(-400);save();
+ $('res').innerHTML='<h2>결과</h2><p class="bigline">'+G.ok+' / '+G.n+' 정답</p><p>누적 정답 '+S.score+' · 연속 '+streak()+'일</p>'+(G.miss.length?'<p>틀린 항목은 곧 다시 나옵니다.</p>':'<p>모두 맞았습니다.</p>');show('result')}
+function show(v){['home','play','result','ref'].forEach(function(x){$(x).style.display=x===v?'block':'none'});if(v==='home')home();window.scrollTo(0,0)}
+function home(){var seen=0,mast=0,tot=0;['a','b','c','d','e'].forEach(function(m){MODES[m].pool().forEach(function(p){tot++;var s=S.items[p.id];if(s&&s.n>0)seen++;if(s&&s.b>=3)mast++})});
+ $('stat').textContent='연속 '+streak()+'일 · 누적 정답 '+S.score+' · 본 문제 '+seen+'/'+tot+' · 익숙함 '+mast+'/'+tot;warn()}
+function leave(){if(G&&G.timer)clearInterval(G.timer);G=null;show('home')}
+/* ---------- reference ---------- */
+function ref(){var h='<h2>글자표 (교재 1과 p.2)</h2><table><thead><tr><th>글자</th><th>이름</th><th>음역</th><th>소리</th></tr></thead><tbody>';
+ LET.forEach(function(l){h+='<tr><td class="g">'+H(l.g)+(l.f?' '+H(l.f):'')+'</td><td>'+esc(l.n)+'</td><td>'+esc(l.tr)+'</td><td>'+esc(l.s)+'</td></tr>'});
+ h+='</tbody></table><h2>어절형 5개 (p.1)</h2><table><thead><tr><th>일반형</th><th>어절형</th><th>이름</th></tr></thead><tbody>';
+ FINS.forEach(function(l){h+='<tr><td class="g">'+H(l.g)+'</td><td class="g">'+H(l.f)+'</td><td>'+esc(l.n)+'</td></tr>'});
+ h+='</tbody></table><h2>점 있음 · 점 없음 (p.3)</h2><table><thead><tr><th>글자</th><th>이름</th><th>음역</th></tr></thead><tbody>';
+ BG.forEach(function(b){h+='<tr><td class="g">'+H(b.g)+'</td><td>'+esc(b.n)+'</td><td>'+esc(b.tr)+'</td></tr>'});
+ h+='</tbody></table><p class="small">현대 히브리어에서는 ג·ד·ת는 점이 있든 없든 별 차이 없이 파열음이 되고, 점 없는 ב·פ는 늘 마찰음이다. 카프(כ)에도 같은 현상이 종종 나타난다 (교재 p.4).</p>';
+ $('reftab').innerHTML=h;show('ref')}
+function reset(){if(confirm('진행 기록을 모두 지울까요?')){S={items:{},tick:0,score:0,answered:0,days:[],best:0};save();home()}}
+document.addEventListener('DOMContentLoaded',function(){home()});
+if(document.readyState!=='loading')home();
+</script></body></html>
