@@ -502,12 +502,18 @@ function toggleW(cid,w){document.getElementById(`wi-${cid}-${w}`).classList.togg
 document.addEventListener('DOMContentLoaded',()=>{
   if(typeof SITE_DATA==='undefined')return;
   activeSemId=defaultSemId();
+  // #<학기>/<과목> 주소로 열면 그 과목을 바로 보여 준다 (없는 값이면 평소대로)
+  const hm=/^#([^\/]+)\/([^\/]+)$/.exec(location.hash);
+  const hs=hm&&semesters().find(s=>s.id===hm[1]);
+  const hc=hs&&Object.prototype.hasOwnProperty.call(hs.courses||{},hm[2])?hm[2]:null;
+  if(hc)activeSemId=hs.id;
   renderSemSwitch(); renderNavTabs(); renderHero(); renderGrid(); renderResources();
   const a=_apEl();
   a.addEventListener('timeupdate',()=>{if(!a.duration)return;const f=document.getElementById('ap-fill');if(f)f.style.width=(a.currentTime/a.duration*100).toFixed(1)+'%';});
   a.addEventListener('ended',()=>{const b=document.getElementById('ap-play-btn');if(b)b.textContent='▶';apNext();});
   a.addEventListener('pause',()=>{const b=document.getElementById('ap-play-btn');if(b)b.textContent='▶';});
   a.addEventListener('play',()=>{const b=document.getElementById('ap-play-btn');if(b)b.textContent='⏸';});
+  if(hc)showCourse(hc);
 });
 </script>
 </body>
