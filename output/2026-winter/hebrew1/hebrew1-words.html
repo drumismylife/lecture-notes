@@ -1,0 +1,147 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>1과 단어 암기</title><style>*{box-sizing:border-box}body{margin:0;font-family:"Apple SD Gothic Neo",-apple-system,sans-serif;color:#111;background:#fff;-webkit-print-color-adjust:exact}
+.he,.hi{font-family:"Times New Roman","SF Hebrew",serif;unicode-bidi:isolate}.he{font-size:2.1em}.hi{font-size:1.25em}
+h1{font-size:15pt;margin:0 0 2mm}h2{font-size:12pt;margin:4mm 0 2mm}p{margin:1.5mm 0;font-size:9.5pt;line-height:1.45}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #888;font-size:9pt;padding:1mm 1.5mm;vertical-align:middle}tr{break-inside:avoid}th{background:#eee}
+@page{size:A4;margin:10mm}@media screen{body{max-width:190mm;margin:0 auto;padding:8px}}.app{max-width:520px;margin:0 auto;padding:12px;font-size:17px}.app h1{font-size:20px}.app h2{font-size:16px}
+button{font:inherit;width:100%;min-height:50px;margin:4px 0;border:2px solid #c8cde0;border-radius:12px;background:#f1f3f8;color:#111}
+button.main,button.sel{background:#2b4acb;color:#fff;border-color:#2b4acb}button.sm{min-height:36px;font-size:13px}.row{display:flex;gap:8px}[hidden]{display:none!important}
+#front{text-align:center;min-height:120px;padding:18px 4px}#front .he{font-size:64px}#ans{text-align:center;border-top:1px dashed #aaa;padding:8px}.big{font-size:26px;font-weight:700}
+.app .pl .he{font-size:28px}.app .he{font-size:34px}.app #front .he{font-size:64px}.hook{font-size:14px;color:#555;margin-top:6px}.day{border:1px solid #c8cde0;border-radius:10px;padding:8px;margin:6px 0}.today{border:3px solid #2b4acb}
+.app .sm,.stat{font-size:13px;color:#555}details{border-bottom:1px solid #ddd;padding:6px 0;text-align:center}summary{min-height:44px}
+.print{display:none}@media print{.app{display:none}.print{display:block}.print .he{font-size:17pt}.print td{padding:.2mm 1.2mm;font-size:8.3pt;height:8.2mm;line-height:1.15}.print table{width:calc(100% - 2px);margin-left:1px}.print .gh{font-size:8.5pt;text-align:left;padding:.4mm 1.5mm}.ph{text-align:right;width:44mm;white-space:nowrap}.fold{border-left:2.5px dashed #000!important;width:30mm}.print .hk{font-size:7.6pt;color:#444;width:52mm}.print h1{font-size:13pt}.print p{font-size:8pt;margin:1mm 0}}</style>
+<style id="lnotes-back-btn-style">
+#lnotes-back-btn {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: rgba(20, 20, 28, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(180, 140, 60, 0.35);
+  border-radius: 20px;
+  color: #c9a84c;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+  cursor: pointer;
+}
+#lnotes-back-btn:hover {
+  background: rgba(30, 28, 20, 0.95);
+  border-color: rgba(180, 140, 60, 0.7);
+  transform: translateX(-2px);
+}
+#lnotes-back-btn svg {
+  flex-shrink: 0;
+}
+@media (max-width: 600px) {
+  #lnotes-back-btn {
+    top: 10px;
+    left: 10px;
+    padding: 7px 11px;
+    font-size: 12px;
+  }
+}
+</style>
+<style>@media screen{body{padding-top:52px!important}}@media print{#lnotes-back-btn{display:none!important}}</style></head><body><a id="lnotes-back-btn" href="../../../index.html">
+  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M9 2L4 7L9 12" stroke="#c9a84c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  강의 목록
+</a>
+<div class="app">
+<h1>1과 단어 24개</h1>
+<div class="stat" id="stat"></div>
+<div id="home">
+ <h2>카드 방향</h2>
+ <div class="row"><button id="dirA">히브리어 → 발음·뜻</button><button id="dirB">뜻 → 히브리어</button></div>
+ <h2>하루 10분 계획 (1/3까지)</h2><div id="plan"></div>
+ <h2>묶음 카드</h2><div id="groupbtns"></div>
+ <button id="test">자가 시험 (답 접힘)</button><button id="list">묶음별 보기</button><button id="reset" class="sm">진행 기록 지우기</button>
+</div>
+<div id="card" hidden><button class="back">← 처음으로</button><div id="left"></div><div id="front"></div><div id="ans" hidden></div>
+ <button id="show" class="main">답 보기</button><div class="row" id="grade" hidden><button id="again">다시</button><button id="know" class="main">알아요</button></div></div>
+<div id="page" hidden><button class="back">← 처음으로</button><div id="content"></div></div>
+<div class="sm">‘암기법’은 우리가 만든 연상입니다. 교재 설명이 아닙니다.</div>
+</div>
+<script>
+var DATA={"lesson":1,"groups":{"A":{"name":"가리키는 말","ids":[10,9,1,7,8]},"B":{"name":"누구·나·우리·사람","ids":[17,2,3,22,11]},"C":{"name":"왕궁과 명령","ids":[18,19,20,14,5]},"D":{"name":"가르침과 판결","ids":[24,21,6,12,13]},"E":{"name":"땅과 재물","ids":[4,16,23,15]}},"plan":[["2026-12-28","12/28(월)",["A"],[],"가리키는 말 5개"],["2026-12-29","12/29(화)",["B"],["A"],"새 묶음 B + A 다시"],["2026-12-30","12/30(수)",["C"],["A","B"],"새 묶음 C + A·B 다시"],["2026-12-31","12/31(목)",["D"],["B","C"],"새 묶음 D + B·C 다시"],["2027-01-01","1/1(금)",["E"],["C","D"],"새 묶음 E + C·D 다시"],["2027-01-02","1/2(토)",[],["A","B","C","D","E"],"24개 전체, 두 방향 + 자가 시험"],["2027-01-03","1/3(일)",[],["A","B","C","D","E"],"안 외워진 것부터"]],"words":[{"id":1,"he":"אֵלֶּה","tr":"<b>ʾēl</b>-le(h)","ko":"앨-레","pos":"대명사","mean":"이것들 [זֶה 나 זֹאת의 복수]","g":"A","hook":"‘앨범에 든 이것들’","q":"이것들 [복수]"},
+{"id":2,"he":"אֲנִי / אָנֹכִי","tr":"<b>ʾănî</b> / ʾā-nō-<b>khî</b>","ko":"아니 / 아-노-키","pos":"대명사","mean":"나","g":"B","hook":"‘아니, 나야!’ · ‘아, 노 키? 나한테 있어’","pairs":[["אֲנִי","<b>ʾănî</b>","아니"],["אָנֹכִי","ʾā-nō-<b>khî</b>","아-노-키"]]},
+{"id":3,"he":"אֲנַחְנוּ","tr":"<b>ʾănaḥ</b>-nû","ko":"아나흐-누","pos":"대명사","mean":"우리","g":"B","hook":"‘아나? 흐음, 우리는 안다’"},
+{"id":4,"he":"אֶרֶץ","tr":"<b>ʾe</b>-reṣ","ko":"에-레츠","pos":"여성 명사","mean":"땅, 지구, 지면, 소유지, 지역","g":"E","hook":"‘에레츠 이스라엘’ = 이스라엘 땅"},
+{"id":5,"he":"גָּדוֹל","tr":"gā-<b>ḏōl</b>","ko":"가-돌","pos":"형용사","mean":"큰, 위대한","g":"C","hook":"‘가장 큰 돌’"},
+{"id":6,"he":"דָּבָר","tr":"dā-<b>ḇār</b>","ko":"다-바르","pos":"남성 명사","mean":"말, 사건, 일","g":"D","hook":"‘다 바르게 말해’"},
+{"id":7,"he":"הוּא","tr":"<b>hûʾ</b>","ko":"후","pos":"대명사","mean":"그, 저것","g":"A","hook":"후 = 그. 영어 who처럼 들리지만 ‘그’"},
+{"id":8,"he":"הִיא","tr":"<b>hîʾ</b>","ko":"히","pos":"대명사","mean":"그녀, 저것","g":"A","hook":"히 = 그녀. 영어 he와 반대!"},
+{"id":9,"he":"זֹאת","tr":"<b>zōʾt</b>","ko":"조트","pos":"대명사","mean":"이것 [여성 단수; 복수 = אֵלֶּה]","g":"A","hook":"‘좋다, 이 아가씨’ (여성)","q":"이것 [여성 단수]"},
+{"id":10,"he":"זֶה","tr":"<b>zeh</b>","ko":"제","pos":"대명사","mean":"이것 [남성 단수; 복수= אֵלֶּה]","g":"A","hook":"‘제 것, 이거’ (남성)","q":"이것 [남성 단수]"},
+{"id":11,"he":"זָקֵן","tr":"zā-<b>qēn</b>","ko":"자-캔","pos":"형용사","mean":"늙은, 나이 든","g":"B","hook":"‘자개장 옆 캔’처럼 오래된"},
+{"id":12,"he":"חָכָם","tr":"ḥā-<b>ḵām</b>","ko":"하-캄","pos":"형용사","mean":"현명한 [여성형= חֲכָמָה]","g":"D","hook":"‘하—, 캄(calm)한 현명한 사람’","q":"현명한"},
+{"id":13,"he":"חָכְמָה","tr":"ḥoḵ-<b>mā(h)</b>","ko":"호크-마","pos":"여성 명사","mean":"지혜","g":"D","hook":"12번과 같은 글자 ח־כ־מ. ‘호크마 = 지혜’"},
+{"id":14,"he":"חֻקָּה","tr":"ḥuq-<b>qā(h)</b>","ko":"훜-카","pos":"여성 명사","mean":"법, 관례","g":"C","hook":"‘훅 들어오는 카메라 단속’ = 법"},
+{"id":15,"he":"כֶּסֶף","tr":"<b>ke</b>-sep̄","ko":"케-쎄프","pos":"남성 명사","mean":"은, 돈","g":"E","hook":"‘캐서 판 은, 돈’"},
+{"id":16,"he":"מִדְבָּר","tr":"miḏ-<b>bār</b>","ko":"미드-바르","pos":"남성 명사","mean":"광야, 사막, 목초지,초원","g":"E","hook":"mid + bar: ‘광야 한가운데’ · 안에 ד־ב־ר(6번 글자)"},
+{"id":17,"he":"מִי","tr":"<b>mî</b>","ko":"미","pos":"대명사","mean":"누구?","g":"B","hook":"‘미(me)가 누구?’ (미 = who)"},
+{"id":18,"he":"מֶלֶךְ","tr":"<b>me</b>-leḵ","ko":"메-레크","pos":"남성 명사","mean":"왕","g":"C","hook":"‘멜기세덱’의 멜기(왕)"},
+{"id":19,"he":"מַלְכָּה","tr":"mal-<b>kā(h)</b>","ko":"말-카","pos":"여성 명사","mean":"여왕","g":"C","hook":"18번의 짝 (같은 글자 מ־ל־כ)"},
+{"id":20,"he":"מִצְוָה","tr":"miṣ-<b>vā(h)</b>","ko":"미츠-바","pos":"여성 명사","mean":"명령, 훈계","g":"C","hook":"‘미츠바’ = 지켜야 할 명령"},
+{"id":21,"he":"מִשְׁפָּט","tr":"miš-<b>pāṭ</b>","ko":"미쉬-파트","pos":"남성 명사","mean":"법령, 관습, 법적 권리, 판결","g":"D","hook":"‘미쉬(실수) 파트는 판결로’"},
+{"id":22,"he":"עַם","tr":"<b>ʿām</b>","ko":"암","pos":"남성 명사","mean":"민족","g":"B","hook":"‘암, 우리 민족이지’"},
+{"id":23,"he":"שָׂדֶה","tr":"sā-<b>ḏe(h)</b>","ko":"싸-데","pos":"남성 명사","mean":"들판","g":"E","hook":"‘싸게 산 데(땅)는 들판’"},
+{"id":24,"he":"תּוֹרָה","tr":"tô-<b>rā(h)</b>","ko":"토-라","pos":"여성 명사","mean":"교훈, 교리","g":"D","hook":"‘토라’ = 가르침(교훈)"}]};
+var KEY='heb_words_L'+DATA.lesson+'_v1',nosave=false,raw=null;
+var BY={};DATA.words.forEach(function(w){BY[w.id]=w});
+var S={dir:'a',box:{a:{},b:{}},q:[],label:''};
+try{raw=localStorage.getItem(KEY);if(raw)S=JSON.parse(raw)}catch(e){nosave=true}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){nosave=true}}
+function $(i){return document.getElementById(i)}
+function H(s){return '<span class="he" dir="rtl" lang="he">'+s+'</span>'}
+function M(s){return s.replace(/[\u0590-\u05FF]+/g,function(x){return '<span class="hi" dir="rtl" lang="he">'+x+'</span>'})}
+function HE(w){return w.pairs?w.pairs.map(function(p){return '<div>'+H(p[0])+'</div>'}).join(''):H(w.he)}
+function KO(w){return w.pairs?w.pairs.map(function(p){return '<div class="pl">'+H(p[0])+' - <i>'+p[1]+'</i> - <b>'+p[2]+'</b></div>'}).join(''):'<div class="big">'+w.ko+'</div><div><i>'+w.tr+'</i></div>'}
+function QM(w){return M(w.q||w.mean)}
+function view(v){['home','card','page'].forEach(function(x){$(x).hidden=x!==v});window.scrollTo(0,0)}
+function box(id){return S.box[S.dir][id]||0}
+function stat(){var a=0,b=0;DATA.words.forEach(function(w){if(S.box.a[w.id])a++;if(S.box.b[w.id])b++});
+ $('stat').textContent='알아요: 히브리어→뜻 '+a+'/24 · 뜻→히브리어 '+b+'/24'+(nosave?' · 이 브라우저는 진행을 저장할 수 없습니다':'')}
+function ans(w){var m='<div>'+M(w.mean)+' <small>('+w.pos+')</small></div>';return S.dir==='a'?KO(w)+m:(w.pairs?KO(w):'<div>'+H(w.he)+'</div>'+KO(w))+m}
+function draw(){
+ if(!S.q.length){$('left').textContent='';$('front').innerHTML='<div class="big">이 묶음 끝!</div><div>처음으로 돌아가 다음 것을 고르세요.</div>';$('ans').hidden=true;$('show').hidden=true;$('grade').hidden=true;return}
+ var w=BY[S.q[0]];$('left').textContent=S.label+' · 남은 카드 '+S.q.length;
+ $('front').innerHTML=S.dir==='a'?HE(w):'<div class="big">'+QM(w)+'</div><div>'+w.pos+'</div>';
+ $('ans').innerHTML=ans(w)+'<div class="hook">암기법 '+M(w.hook)+'</div>';
+ $('ans').hidden=true;$('show').hidden=false;$('grade').hidden=true}
+function start(ids,label){var a=ids.map(function(i){return [box(i),Math.random(),i]});a.sort(function(x,y){return x[0]-y[0]||x[1]-y[1]});
+ S.q=a.map(function(x){return x[2]});S.label=label;save();view('card');draw()}
+$('show').onclick=function(){$('ans').hidden=false;this.hidden=true;$('grade').hidden=false};
+$('know').onclick=function(){var i=S.q.shift();S.box[S.dir][i]=box(i)+1;save();stat();draw()};
+$('again').onclick=function(){var i=S.q.shift();S.box[S.dir][i]=0;S.q.splice(Math.min(2,S.q.length),0,i);save();stat();draw()};
+function marks(){$('dirA').className=S.dir==='a'?'sel':'';$('dirB').className=S.dir==='b'?'sel':''}
+function setDir(d){S.dir=d;S.q=[];save();marks()}
+$('dirA').onclick=function(){setDir('a')};$('dirB').onclick=function(){setDir('b')};
+Array.prototype.forEach.call(document.getElementsByClassName('back'),function(b){b.onclick=function(){S.q=[];save();stat();view('home')}});
+function idsOf(gs){var r=[];gs.forEach(function(g){r=r.concat(DATA.groups[g].ids)});return r}
+var d=new Date(),today=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+DATA.plan.forEach(function(p){var el=document.createElement('div');el.className='day'+(p[0]===today?' today':'');
+ el.innerHTML='<b>'+p[1]+(p[0]===today?' · 오늘':'')+'</b> '+p[4];
+ var row=document.createElement('div');row.className='row';
+ [[p[2],'새 묶음 '],[p[3],'복습 ']].forEach(function(x){if(!x[0].length)return;var b=document.createElement('button');b.textContent=x[1]+x[0].join('·');b.onclick=function(){start(idsOf(x[0]),x[1]+x[0].join('·'))};row.appendChild(b)});
+ el.appendChild(row);$('plan').appendChild(el)});
+function gbtn(id,text,ids,label){var b=document.createElement('button');b.id=id;b.textContent=text;b.onclick=function(){start(ids,label)};$('groupbtns').appendChild(b)}
+Object.keys(DATA.groups).forEach(function(k){var g=DATA.groups[k];gbtn('g'+k,'묶음 '+k+' · '+g.name+' ('+g.ids.length+')',g.ids,'묶음 '+k)});
+gbtn('gAll','24개 전체',idsOf(Object.keys(DATA.groups)),'전체');
+$('test').onclick=function(){var ws=DATA.words.slice().sort(function(){return Math.random()-.5});
+ $('content').innerHTML='<h2>자가 시험: 먼저 소리 내어 답하고, 눌러서 확인</h2>'+ws.map(function(w){return '<details><summary>'+(S.dir==='a'?HE(w):QM(w))+'</summary>'+ans(w)+'</details>'}).join('');view('page')};
+$('list').onclick=function(){$('content').innerHTML=Object.keys(DATA.groups).map(function(k){return '<h2>묶음 '+k+' · '+DATA.groups[k].name+' <small>(암기법: 우리가 묶음)</small></h2>'+DATA.groups[k].ids.map(function(i){var w=BY[i];return '<div class="day">'+(w.pairs?KO(w):H(w.he)+'<div><b>'+w.ko+'</b> <i>'+w.tr+'</i></div>')+'<div>'+M(w.mean)+' <small>('+w.pos+')</small></div><div class="hook">암기법 '+M(w.hook)+'</div></div>'}).join('')}).join('');view('page')};
+$('reset').onclick=function(){if(confirm('진행 기록을 지울까요?')){S={dir:S.dir,box:{a:{},b:{}},q:[],label:''};save();stat()}};
+marks();stat();
+if(S.q&&S.q.length){view('card');draw()}
+</script><div class="print"><h1>1과 · 단어 24개 암기표</h1><p>점선을 따라 오른쪽 칸들을 뒤로 접으면 히브리어만 남습니다(자가 시험). 하루 10분: 12/28 A · 12/29 B(+A) · 12/30 C(+A,B) · 12/31 D(+B,C) · 1/1 E(+C,D) · 1/2 전체 · 1/3 남은 것</p>
+<table><tbody><tr><th colspan="4" class="gh">묶음 A · 가리키는 말 <small>(암기법: 우리가 묶음)</small></th></tr><tr><td class="ph">10. <span class="he" dir="rtl" lang="he">זֶה</span></td><td class="fold"><b>제</b></td><td>이것 [남성 단수; 복수= <span class="hi" dir="rtl" lang="he">אֵלֶּה</span>]</td><td class="hk">‘제 것, 이거’ (남성)</td></tr><tr><td class="ph">9. <span class="he" dir="rtl" lang="he">זֹאת</span></td><td class="fold"><b>조트</b></td><td>이것 [여성 단수; 복수 = <span class="hi" dir="rtl" lang="he">אֵלֶּה</span>]</td><td class="hk">‘좋다, 이 아가씨’ (여성)</td></tr><tr><td class="ph">1. <span class="he" dir="rtl" lang="he">אֵלֶּה</span></td><td class="fold"><b>앨-레</b></td><td>이것들 [<span class="hi" dir="rtl" lang="he">זֶה</span> 나 <span class="hi" dir="rtl" lang="he">זֹאת</span>의 복수]</td><td class="hk">‘앨범에 든 이것들’</td></tr><tr><td class="ph">7. <span class="he" dir="rtl" lang="he">הוּא</span></td><td class="fold"><b>후</b></td><td>그, 저것</td><td class="hk">후 = 그. 영어 who처럼 들리지만 ‘그’</td></tr><tr><td class="ph">8. <span class="he" dir="rtl" lang="he">הִיא</span></td><td class="fold"><b>히</b></td><td>그녀, 저것</td><td class="hk">히 = 그녀. 영어 he와 반대!</td></tr><tr><th colspan="4" class="gh">묶음 B · 누구·나·우리·사람 <small>(암기법: 우리가 묶음)</small></th></tr><tr><td class="ph">17. <span class="he" dir="rtl" lang="he">מִי</span></td><td class="fold"><b>미</b></td><td>누구?</td><td class="hk">‘미(me)가 누구?’ (미 = who)</td></tr><tr><td class="ph">2. <span class="he" dir="rtl" lang="he">אֲנִי</span></td><td class="fold"><small><i><b>ʾănî</b></i></small> <b>아니</b></td><td rowspan="2">나</td><td rowspan="2" class="hk">‘아니, 나야!’ · ‘아, 노 키? 나한테 있어’</td></tr><tr><td class="ph"><span class="he" dir="rtl" lang="he">אָנֹכִי</span></td><td class="fold"><small><i>ʾā-nō-<b>khî</b></i></small> <b>아-노-키</b></td></tr><tr><td class="ph">3. <span class="he" dir="rtl" lang="he">אֲנַחְנוּ</span></td><td class="fold"><b>아나흐-누</b></td><td>우리</td><td class="hk">‘아나? 흐음, 우리는 안다’</td></tr><tr><td class="ph">22. <span class="he" dir="rtl" lang="he">עַם</span></td><td class="fold"><b>암</b></td><td>민족</td><td class="hk">‘암, 우리 민족이지’</td></tr><tr><td class="ph">11. <span class="he" dir="rtl" lang="he">זָקֵן</span></td><td class="fold"><b>자-캔</b></td><td>늙은, 나이 든</td><td class="hk">‘자개장 옆 캔’처럼 오래된</td></tr><tr><th colspan="4" class="gh">묶음 C · 왕궁과 명령 <small>(암기법: 우리가 묶음)</small></th></tr><tr><td class="ph">18. <span class="he" dir="rtl" lang="he">מֶלֶךְ</span></td><td class="fold"><b>메-레크</b></td><td>왕</td><td class="hk">‘멜기세덱’의 멜기(왕)</td></tr><tr><td class="ph">19. <span class="he" dir="rtl" lang="he">מַלְכָּה</span></td><td class="fold"><b>말-카</b></td><td>여왕</td><td class="hk">18번의 짝 (같은 글자 <span class="hi" dir="rtl" lang="he">מ־ל־כ</span>)</td></tr><tr><td class="ph">20. <span class="he" dir="rtl" lang="he">מִצְוָה</span></td><td class="fold"><b>미츠-바</b></td><td>명령, 훈계</td><td class="hk">‘미츠바’ = 지켜야 할 명령</td></tr><tr><td class="ph">14. <span class="he" dir="rtl" lang="he">חֻקָּה</span></td><td class="fold"><b>훜-카</b></td><td>법, 관례</td><td class="hk">‘훅 들어오는 카메라 단속’ = 법</td></tr><tr><td class="ph">5. <span class="he" dir="rtl" lang="he">גָּדוֹל</span></td><td class="fold"><b>가-돌</b></td><td>큰, 위대한</td><td class="hk">‘가장 큰 돌’</td></tr><tr><th colspan="4" class="gh">묶음 D · 가르침과 판결 <small>(암기법: 우리가 묶음)</small></th></tr><tr><td class="ph">24. <span class="he" dir="rtl" lang="he">תּוֹרָה</span></td><td class="fold"><b>토-라</b></td><td>교훈, 교리</td><td class="hk">‘토라’ = 가르침(교훈)</td></tr><tr><td class="ph">21. <span class="he" dir="rtl" lang="he">מִשְׁפָּט</span></td><td class="fold"><b>미쉬-파트</b></td><td>법령, 관습, 법적 권리, 판결</td><td class="hk">‘미쉬(실수) 파트는 판결로’</td></tr><tr><td class="ph">6. <span class="he" dir="rtl" lang="he">דָּבָר</span></td><td class="fold"><b>다-바르</b></td><td>말, 사건, 일</td><td class="hk">‘다 바르게 말해’</td></tr><tr><td class="ph">12. <span class="he" dir="rtl" lang="he">חָכָם</span></td><td class="fold"><b>하-캄</b></td><td>현명한 [여성형= <span class="hi" dir="rtl" lang="he">חֲכָמָה</span>]</td><td class="hk">‘하—, 캄(calm)한 현명한 사람’</td></tr><tr><td class="ph">13. <span class="he" dir="rtl" lang="he">חָכְמָה</span></td><td class="fold"><b>호크-마</b></td><td>지혜</td><td class="hk">12번과 같은 글자 <span class="hi" dir="rtl" lang="he">ח־כ־מ</span>. ‘호크마 = 지혜’</td></tr><tr><th colspan="4" class="gh">묶음 E · 땅과 재물 <small>(암기법: 우리가 묶음)</small></th></tr><tr><td class="ph">4. <span class="he" dir="rtl" lang="he">אֶרֶץ</span></td><td class="fold"><b>에-레츠</b></td><td>땅, 지구, 지면, 소유지, 지역</td><td class="hk">‘에레츠 이스라엘’ = 이스라엘 땅</td></tr><tr><td class="ph">16. <span class="he" dir="rtl" lang="he">מִדְבָּר</span></td><td class="fold"><b>미드-바르</b></td><td>광야, 사막, 목초지,초원</td><td class="hk">mid + bar: ‘광야 한가운데’ · 안에 <span class="hi" dir="rtl" lang="he">ד־ב־ר</span>(6번 글자)</td></tr><tr><td class="ph">23. <span class="he" dir="rtl" lang="he">שָׂדֶה</span></td><td class="fold"><b>싸-데</b></td><td>들판</td><td class="hk">‘싸게 산 데(땅)는 들판’</td></tr><tr><td class="ph">15. <span class="he" dir="rtl" lang="he">כֶּסֶף</span></td><td class="fold"><b>케-쎄프</b></td><td>은, 돈</td><td class="hk">‘캐서 판 은, 돈’</td></tr></tbody></table><p>‘암기법’ 칸은 외우기 쉽게 우리가 만든 소리 연상입니다. 교재의 설명이 아닙니다.</p></div></body></html>

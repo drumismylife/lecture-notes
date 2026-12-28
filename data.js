@@ -869,6 +869,20 @@ const SITE_DATA = {
               isNew: true
             },
             {
+              name: "1과 단어 쓰기 용지",
+              icon: "✍️",
+              desc: "1과 단어 24개를 보고 히브리어·발음·뜻을 손으로 옮겨 쓰는 A4 인쇄용 연습지",
+              href: "output/2026-winter/hebrew1/hebrew1-write-01.html",
+              isNew: true
+            },
+            {
+              name: "1과 단어 암기",
+              icon: "🗂️",
+              desc: "1과 단어 24개 카드 · 묶음 · 자가 시험 (진행은 이 브라우저에 저장)",
+              href: "output/2026-winter/hebrew1/hebrew1-words.html",
+              isNew: true
+            },
+            {
               name: "사전학습 1 · 모음 부호 8개와 쉐바",
               icon: "🔡",
               desc: "모음 부호 8개와 쉐바의 모양·소리를 익히는 사전학습",
