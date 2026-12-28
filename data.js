@@ -869,6 +869,13 @@ const SITE_DATA = {
               isNew: true
             },
             {
+              name: "히브리어 글자 쓰는 법",
+              icon: "✏️",
+              desc: "자음·어절형·모음 기호를 손으로 쓰는 법 — 획 순서 그림과 헷갈리는 글자 비교 (A4 인쇄 가능)",
+              href: "output/2026-winter/hebrew1/hebrew1-letters-write.html",
+              isNew: true
+            },
+            {
               name: "1과 단어 쓰기 용지",
               icon: "✍️",
               desc: "1과 단어 24개를 보고 히브리어·발음·뜻을 손으로 옮겨 쓰는 A4 인쇄용 연습지",
