@@ -858,7 +858,7 @@ const SITE_DATA = {
         hebrew1: {
           meta: {
             title: "히브리어 1", eng: "Biblical Hebrew I", acc: "ah",
-            desc: "성서 히브리어 기초 — 글자·모음·쉐바·음절을 익히는 사전학습 자료(직접 정리한 설명·표·암기법)."
+            desc: "성서 히브리어 기초 — 글자·모음·쉐바·음절을 익히는 사전학습 자료와 단어 자료(직접 정리한 설명·표·암기법)."
           },
           tools: [
             {
@@ -876,9 +876,16 @@ const SITE_DATA = {
               isNew: true
             },
             {
-              name: "1과 단어 암기",
+              name: "3과 단어 쓰기 용지",
+              icon: "✍️",
+              desc: "3과 단어 16개를 보고 히브리어·발음·뜻을 손으로 옮겨 쓰는 A4 인쇄용 연습지",
+              href: "output/2026-winter/hebrew1/hebrew1-write-03.html",
+              isNew: true
+            },
+            {
+              name: "1·2·3·5과 단어 암기",
               icon: "🗂️",
-              desc: "1과 단어 24개 카드 · 묶음 · 자가 시험 (진행은 이 브라우저에 저장)",
+              desc: "1·2·3·5과 단어 87개 카드 · 날짜별 계획 · 묶음 · 자가 시험 (진행은 이 브라우저에 저장)",
               href: "output/2026-winter/hebrew1/hebrew1-words.html",
               isNew: true
             },
