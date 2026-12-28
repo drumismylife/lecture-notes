@@ -203,9 +203,7 @@ const SITE_DATA = {
             { week: 7, title: "목회와 설교 & 목회자의 준비", date: "2026.04.20", files: [
                 { type: "notes", label: "강의노트", href: "output/목회학/week07.html" }
             ] },
-            { week: 8, title: "중간고사", date: "2026.05", files: [
-                { type: "notes", label: "강의노트", href: "output/greek/week08.html" }
-            ] },
+            { week: 8, title: "중간고사", date: "2026.05", files: [] },
             { week: 9, title: "목회 리더십 — 권력과 권위, 서번트 리더십", date: "2026.05.04", files: [
                 { type: "notes", label: "강의노트", href: "output/목회학/week09.html" }
             ] },
