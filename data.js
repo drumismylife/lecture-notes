@@ -860,6 +860,41 @@ const SITE_DATA = {
           },
           tools: [
             {
+              name: "1과 핵심 정리 · 철자와 발음",
+              icon: "📘",
+              desc: "자음 23 · 점 3 · 모음 15 · 읽기 · 쉐바 2 · 약자음 6",
+              href: "output/2026-winter/hebrew1/hebrew1-lesson-01.html",
+              isNew: true
+            },
+            {
+              name: "2과 핵심 정리 · 음절",
+              icon: "📘",
+              desc: "음절 법칙 7 · 법칙을 읽는 말 · 음절 나누기 · 악센트 부호",
+              href: "output/2026-winter/hebrew1/hebrew1-lesson-02.html",
+              isNew: true
+            },
+            {
+              name: "3과 핵심 정리 · 명사의 성·수·상태",
+              icon: "📘",
+              desc: "어근·성·수·상태 · 마침형 10 · 절대·연계 구별 · 접두사·약자음 · 인칭 대명사",
+              href: "output/2026-winter/hebrew1/hebrew1-lesson-03.html",
+              isNew: true
+            },
+            {
+              name: "4과 핵심 정리 · 그 밖의 명사",
+              icon: "📘",
+              desc: "사라진 어근 찾기 · 쌍자음 R2=R3 · 세골 · R2 = ו‎/‎י · R3와 불규칙",
+              href: "output/2026-winter/hebrew1/hebrew1-lesson-04.html",
+              isNew: true
+            },
+            {
+              name: "5과 핵심 정리 · 전치사·접속사·관사·의문사·직접 목적어",
+              icon: "📘",
+              desc: "따로 쓰는 전치사 · 비분리 전치사·접속사 ו · 관사 הַ · בְּ כְּ לְ + 관사 · 한정·אֵת·의문 הֲ",
+              href: "output/2026-winter/hebrew1/hebrew1-lesson-05.html",
+              isNew: true
+            },
+            {
               name: "히브리어 글자 게임",
               icon: "🔤",
               desc: "22개 글자·어절형·헷갈리는 쌍 연습 — 직접 정리한 설명과 암기법 (진행은 이 브라우저에 저장)",
