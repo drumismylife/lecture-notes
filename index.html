@@ -84,6 +84,12 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .dhero{padding:60px 24px 40px;max-width:1200px;margin:0 auto;display:flex;align-items:flex-end;gap:20px;border-bottom:.5px solid var(--border)}
 .back-pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:#b8b5ae;background:var(--surface);border:.5px solid var(--border);border-radius:20px;padding:7px 16px;transition:all .2s;flex-shrink:0;margin-bottom:4px}
 .back-pill:hover{background:var(--surface-h);color:#f0eee8}
+.dnav{display:flex;flex-direction:column;gap:8px;flex-shrink:0;margin-bottom:4px;position:relative}
+.dnav .back-pill{margin-bottom:0}
+.share-btn{justify-content:center;min-height:44px;min-width:44px}
+.share-msg{position:absolute;top:calc(100% + 8px);left:0;font-size:12px;color:#d4a843;white-space:nowrap;pointer-events:none}
+.share-manual{max-width:1200px;margin:0 auto;padding:16px 24px 0;font-size:13px;color:#b8b5ae}
+.share-manual textarea{display:block;width:100%;margin-top:8px;padding:10px 12px;font-size:16px;line-height:1.5;font-family:inherit;color:#f0eee8;background:var(--surface);border:.5px solid var(--border);border-radius:var(--r-sm);resize:none;-webkit-user-select:text;user-select:text}
 .dsup{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8c8880;margin-bottom:6px}
 .dtitle{font-family:'Noto Serif KR',serif;font-size:2rem;font-weight:700;color:#f0eee8;margin-bottom:4px}
 .ddesc{font-size:14px;color:#b8b5ae;line-height:1.7;max-width:600px}
@@ -383,9 +389,12 @@ function renderCourse(courseId){
   const c=s.courses[courseId]; if(!c)return;
   const m=c.meta;
   const el=document.getElementById('page-course');
-  let html=`<div class="dhero"><button class="back-pill" onclick="showPage('home')">← 전체 과목</button>
+  let html=`<div class="dhero"><div class="dnav"><button class="back-pill" onclick="showPage('home')">← 전체 과목</button>
+      <button type="button" class="back-pill share-btn" aria-label="${m.title} 페이지 주소 공유" onclick="shareCourse('${courseId}')">공유</button>
+      <span class="share-msg" id="share-msg" role="status" aria-live="polite"></span></div>
     <div><div class="dsup">${m.code||''}${m.eng?' · '+m.eng:''}</div><div class="dtitle">${m.title}</div>
-    <div class="ddesc">${m.desc||''}</div></div></div><div class="dbody">`;
+    <div class="ddesc">${m.desc||''}</div></div></div>
+    <div class="share-manual" id="share-manual" hidden><label for="share-url">주소를 길게 눌러 복사하세요</label><textarea id="share-url" rows="3" readonly onfocus="this.select()"></textarea></div><div class="dbody">`;
 
   if(c.syllabus&&c.syllabus.href){
     html+=`<div class="sec-label" style="margin-top:40px">학업계획서</div>
@@ -482,8 +491,60 @@ function renderResources(){
   el.innerHTML=SITE_DATA.resources.map(g=>`<div class="rgrp"><div class="rglbl">${g.label}</div><div class="rgrid">${g.items.map(r=>`<a class="rcard" href="${r.href}" target="_blank" rel="noopener"><div class="rico">${r.icon}</div><div><div class="rname">${r.name}</div><div class="rdesc">${r.desc}</div><span class="rtag tag-${r.tag}">${r.tagLabel}</span></div></a>`).join('')}</div></div>`).join('');
 }
 
+// ── 과목 주소 공유 ────────────────────────────────────────
+let _shareTimer=0;
+function shareCourse(courseId){
+  const c=getSemester().courses[courseId];
+  const url=location.href.split(/[?#]/)[0]+'#'+activeSemId+'/'+courseId;
+  if(navigator.share){
+    // 아이폰은 누른 직후에만 공유창을 열어 주므로 앞에 await를 두지 않는다
+    let p;
+    try{p=navigator.share({title:c.meta.title+' - M.Div 강의 아카이브',url:url});}
+    catch(err){p=Promise.reject(err);}
+    p.catch(err=>{if(!err||err.name!=='AbortError')copyAddress(url);});
+    return;
+  }
+  copyAddress(url);
+}
+function copyAddress(url){
+  const msg=document.getElementById('share-msg'),box=document.getElementById('share-manual');
+  if(!msg||!box)return;
+  const done=()=>{
+    box.hidden=true;
+    msg.textContent='주소를 복사했습니다';
+    clearTimeout(_shareTimer);
+    _shareTimer=setTimeout(()=>{msg.textContent='';},2500);
+  };
+  const fallback=()=>{
+    if(copyByTextarea(url)){done();return;}
+    msg.textContent='';
+    document.getElementById('share-url').value=url;
+    box.hidden=false;
+  };
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done,fallback);
+  }else fallback();
+}
+function copyByTextarea(text){
+  const t=document.createElement('textarea'),prev=document.activeElement;
+  t.value=text;t.readOnly=true;
+  t.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';
+  document.body.appendChild(t);
+  t.focus({preventScroll:true});t.select();t.setSelectionRange(0,text.length);
+  let ok=false;
+  try{ok=document.execCommand('copy');}catch(err){}
+  t.remove();
+  if(prev&&prev.focus)prev.focus({preventScroll:true});
+  return ok;
+}
+
 // ── 라우팅 ────────────────────────────────────────────────
+// 주소를 지금 화면에 맞춘다. 방문 기록은 늘리지 않는다(replace)
+function setAddress(hash){
+  try{history.replaceState(history.state,'',location.pathname+hash);}catch(err){}
+}
 function showPage(id){
+  setAddress(id==='resources'?'#resources':'');
   document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
   document.getElementById('page-'+id).classList.add('active');
   setActiveNav(id);
@@ -493,6 +554,7 @@ function showCourse(courseId){
   renderCourse(courseId);
   document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
   document.getElementById('page-course').classList.add('active');
+  setAddress('#'+activeSemId+'/'+courseId);
   setActiveNav(courseId);
   window.scrollTo({top:0,behavior:'smooth'});
 }
