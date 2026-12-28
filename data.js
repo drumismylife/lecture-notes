@@ -525,7 +525,7 @@ const SITE_DATA = {
       id: "2026-2",
       label: "2026학년도 2학기",
       term: "2026 Fall",
-      active: true,
+      active: false,
       courses: {
 
         nt2: {
@@ -852,7 +852,7 @@ const SITE_DATA = {
       id: "2026-winter",
       label: "2026학년도 겨울 계절학기",
       term: "2026 Winter",
-      active: false,
+      active: true,
       courses: {
 
         hebrew1: {

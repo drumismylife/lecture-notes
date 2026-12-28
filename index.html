@@ -247,7 +247,7 @@ footer{border-top:.5px solid var(--border);padding:28px 24px}
   </div>
 </div></footer>
 
-<script src="data.js?v=20261228a03"></script>
+<script src="data.js?v=20261228a04"></script>
 <script>
 const FMETA={
   notes:{icon:'📄',label:'강의노트',chip:'chip-notes'},
@@ -514,6 +514,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   a.addEventListener('pause',()=>{const b=document.getElementById('ap-play-btn');if(b)b.textContent='▶';});
   a.addEventListener('play',()=>{const b=document.getElementById('ap-play-btn');if(b)b.textContent='⏸';});
   if(hc)showCourse(hc);
+  if(location.hash==='#resources')showPage('resources');
 });
 </script>
 </body>

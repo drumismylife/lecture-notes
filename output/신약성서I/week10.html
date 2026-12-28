@@ -723,54 +723,76 @@ em.teal { color: var(--teal); font-style: normal; }
 }
 </style>
 
-<style id="lnotes-back-btn-style">
-#lnotes-back-btn {
-  position: fixed;
-  top: 16px;
-  left: 16px;
-  z-index: 9999;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 14px;
-  background: rgba(20, 20, 28, 0.82);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(180, 140, 60, 0.35);
-  border-radius: 20px;
-  color: #c9a84c;
-  font-family: 'Noto Sans KR', sans-serif;
-  font-size: 13px;
-  font-weight: 500;
-  text-decoration: none;
-  letter-spacing: 0.02em;
-  transition: background 0.2s, border-color 0.2s, transform 0.15s;
-  cursor: pointer;
-}
-#lnotes-back-btn:hover {
-  background: rgba(30, 28, 20, 0.95);
-  border-color: rgba(180, 140, 60, 0.7);
-  transform: translateX(-2px);
-}
-#lnotes-back-btn svg {
-  flex-shrink: 0;
-}
-@media (max-width: 600px) {
-  #lnotes-back-btn {
-    top: 10px;
-    left: 10px;
-    padding: 7px 11px;
-    font-size: 12px;
-  }
-}
+<style id="lnotes-nav-style">
+#lnotes-nav,#lnotes-nav #lnotes-back-btn,#lnotes-nav #lnotes-prev-btn,#lnotes-nav svg{all:revert}
+#lnotes-nav{position:fixed;top:0;left:0;right:0;z-index:9999;display:flex;align-items:center;gap:8px;box-sizing:border-box;height:57px;margin:0;padding:8px 10px;background:var(--bg,#fff);border-bottom:1px solid rgba(180,140,60,.35)}
+#lnotes-nav #lnotes-back-btn,#lnotes-nav #lnotes-prev-btn{display:flex;align-items:center;gap:6px;box-sizing:border-box;height:40px;margin:0;padding:8px 14px;background:rgba(20,20,28,.82);border:1px solid rgba(180,140,60,.35);border-radius:20px;color:#c9a84c;font-family:'Noto Sans KR',sans-serif;font-size:13px;font-weight:500;line-height:1.2;letter-spacing:.02em;text-decoration:none;white-space:nowrap;cursor:pointer}
+#lnotes-nav svg{width:14px;height:14px;flex-shrink:0;fill:none}
+@media screen{html{padding-top:57px!important;scroll-padding-top:60px!important}}
+@media print{#lnotes-nav{display:none!important}}
 </style>
 </head>
-<body><a id="lnotes-back-btn" href="../../index.html">
-  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-    <path d="M9 2L4 7L9 12" stroke="#c9a84c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  </svg>
-  강의 목록
-</a>
+<body><div id="lnotes-nav" role="navigation" aria-label="페이지 이동"><a id="lnotes-back-btn" href="../../index.html" aria-label="홈"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 6.5L7 2L12 6.5M3.5 5.8V12H10.5V5.8" stroke="#c9a84c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>홈</a><a id="lnotes-prev-btn" href="../../index.html#2026-1/nt" aria-label="이전"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M9 2L4 7L9 12" stroke="#c9a84c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>이전</a></div><script id="lnotes-nav-script">
+(function(){
+var H=57,N=document.getElementById('lnotes-nav'),home=document.getElementById('lnotes-back-btn'),b=document.getElementById('lnotes-prev-btn');
+if(!N||!home||!b)return;
+var sheet=document.createElement('style');sheet.id='lnotes-nav-shift';
+function color(){
+  var els=[document.body,document.documentElement];
+  for(var i=0;i<els.length;i++){
+    var c=getComputedStyle(els[i]).backgroundColor;
+    if(c&&c!=='transparent'&&!/^rgba\(.*, 0\)$/.test(c)){N.style.backgroundColor=c;return}
+  }
+}
+function boxed(el){
+  for(var p=el.parentElement;p&&p!==document.body&&p!==document.documentElement;p=p.parentElement){
+    var s=getComputedStyle(p);if(s.overflowX!=='visible'||s.overflowY!=='visible')return true}
+  return false;
+}
+/* 화면 위에 붙는 페이지의 막대(sticky·fixed)를 버튼 띠 높이만큼 내린다. 화면에서만, 인쇄는 그대로. */
+function shift(){
+  sheet.textContent='';
+  var old=document.querySelectorAll('[data-lnotes-top]'),i;
+  for(i=0;i<old.length;i++)old[i].removeAttribute('data-lnotes-top');
+  var all=document.body.getElementsByTagName('*'),css='',n=0;
+  for(i=0;i<all.length;i++){
+    var el=all[i];if(N.contains(el)||!el.style)continue;
+    var pos=getComputedStyle(el).position;
+    if(pos!=='sticky'&&pos!=='-webkit-sticky'&&pos!=='fixed')continue;
+    if(pos!=='fixed'&&boxed(el))continue;
+    var full=el.offsetHeight>0&&el.offsetHeight>=window.innerHeight-1;
+    var keep=el.getAttribute('style');
+    el.style.setProperty('display','none','important');
+    var top=getComputedStyle(el).top;
+    if(keep===null)el.removeAttribute('style');else el.setAttribute('style',keep);
+    if(!/px$/.test(top))continue;
+    el.setAttribute('data-lnotes-top',++n);
+    css+='[data-lnotes-top="'+n+'"]{top:'+(parseFloat(top)+H)+'px!important'+(full?';height:calc(100vh - '+H+'px)!important':'')+'}';
+  }
+  sheet.textContent='@media screen{'+css+'}';
+}
+function place(){if(!sheet.parentNode)document.head.appendChild(sheet);color();shift()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',place);else place();
+window.addEventListener('load',place);
+var wait=0;window.addEventListener('resize',function(){clearTimeout(wait);wait=setTimeout(place,150)});
+var timer=0;
+function stop(){clearTimeout(timer);timer=0}
+window.addEventListener('pagehide',stop);
+window.addEventListener('popstate',stop);
+window.addEventListener('hashchange',stop);
+b.addEventListener('click',function(e){
+  if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  if(timer){e.preventDefault();return}
+  var to=b.href,from=null,root=new URL('./',home.href);
+  try{if(document.referrer)from=new URL(document.referrer)}catch(err){}
+  if(from&&from.origin===root.origin&&(from.pathname===root.pathname||from.pathname===root.pathname+'index.html')){
+    e.preventDefault();location.replace(to);return}
+  if(from&&history.length>1){
+    e.preventDefault();history.back();
+    timer=setTimeout(function(){location.replace(to)},4000)}
+});
+})();
+</script>
 
 <!-- HEADER -->
 <div class="header">
