@@ -930,6 +930,13 @@ const SITE_DATA = {
               isNew: true
             },
             {
+              name: "중간고사 단어 외우기",
+              icon: "🎯",
+              desc: "1~5과 단어 108개 · 과별 연습 · 전체 연습",
+              href: "output/2026-winter/hebrew1/hebrew1-midterm-words.html",
+              isNew: true
+            },
+            {
               name: "1·2·3·5과 단어 암기",
               icon: "🗂️",
               desc: "1·2·3·5과 단어 87개 카드 · 날짜별 계획 · 묶음 · 자가 시험 (진행은 이 브라우저에 저장)",
