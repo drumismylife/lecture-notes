@@ -1,0 +1,163 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2과 음절 나누기 연습 문제 풀이 (과제 6)</title><style>
+@page{size:A4;margin:11mm 9mm}
+body{font-family:"Apple SD Gothic Neo",sans-serif;font-size:13px;line-height:1.45;color:#111;max-width:192mm;margin:0 auto;padding:0 4px}
+h1{font-size:19px;margin:0 0 4px}h2{font-size:15px;margin:14px 0 5px}p{margin:3px 0}
+.note{border:1.5px solid #111;padding:5px 8px;font-weight:700}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #888;padding:2px 5px;vertical-align:middle}th{background:#eee;font-size:12px}
+tr{break-inside:avoid}
+.he{font-family:"Times New Roman","Arial Hebrew",serif;font-size:30px;line-height:1.6;unicode-bidi:isolate}
+.hs{font-family:"Times New Roman","Arial Hebrew",serif;font-size:19px}
+.n{width:22px;text-align:center}.w{width:125px;text-align:right;white-space:nowrap}.fw{font-size:13px;direction:ltr;unicode-bidi:isolate}
+.syls{display:flex;gap:6px;justify-content:flex-start;align-items:flex-start}.syls i{color:#999;font-style:normal;font-size:20px;line-height:48px}
+.s{text-align:center;min-width:62px}.s small{display:block;direction:ltr;font-size:11.5px;font-weight:700;white-space:nowrap}
+.why{width:205px;font-size:11.5px}
+.t8 .he{font-size:24px;line-height:1.25}.t8 td{padding:1px 5px}
+/* 휴대전화: 표의 한 줄을 한 덩어리로. 화면에서만, 넓은 화면·인쇄는 표 그대로. */
+@media screen and (max-width:700px){
+body{font-size:15px;word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%}
+.he,.hs{white-space:nowrap}
+table,tbody,td{display:block}
+tr{display:block;border:1px solid #888;border-radius:8px;margin:0 0 8px;padding:6px 8px}
+tr:first-child{display:none}
+td,.t8 td{border:0;padding:2px 0;text-align:left}
+.n{width:auto;text-align:left;font-weight:700;color:#555}
+.w{width:auto;text-align:center}
+.why{width:auto;font-size:15px}
+.syls{justify-content:center;flex-wrap:wrap;column-gap:6px;row-gap:4px}
+.s{min-width:54px}.s small{font-size:12.5px}
+.r7 tr:first-child{display:block;border:0;padding:0 0 4px;margin:0}
+.r7 th{display:none}.r7 th:nth-child(3){display:block;border:0;background:none;text-align:left;padding:0;font-size:14px}
+.r7 tr{display:flex;flex-wrap:wrap;column-gap:8px}
+.r7 tr:first-child{display:block}
+.r7 td{flex:0 0 100%}.r7 td:nth-child(1),.r7 td:nth-child(2){flex:0 0 auto}
+.r7 td:nth-child(4)::before{content:"적용: ";color:#555}
+.r7 td:nth-child(5){direction:ltr}.r7 td:nth-child(5)::before{content:"예: ";color:#555}
+.t8 tr{display:flex;flex-wrap:wrap;column-gap:12px;align-items:center}
+.t8 tr:first-child{display:none}
+.t8 td:nth-child(2){margin-right:auto}
+.t8 td:nth-child(n+6){flex:0 0 100%}
+.t8 td:nth-child(3)::before{content:"성 ";color:#555}
+.t8 td:nth-child(4)::before{content:"수 ";color:#555}
+.t8 td:nth-child(5)::before{content:"상태 ";color:#555}
+.t8 td:nth-child(6)::before{content:"해석: ";color:#555}
+.t8 td:nth-child(7)::before{content:"단서: ";color:#555}
+.t8 .why{font-size:15px}
+}
+</style><style id="lnotes-nav-style">
+#lnotes-nav,#lnotes-nav #lnotes-back-btn,#lnotes-nav #lnotes-prev-btn,#lnotes-nav svg{all:revert}
+#lnotes-nav{position:fixed;top:0;left:0;right:0;z-index:9999;display:flex;align-items:center;gap:8px;box-sizing:border-box;height:57px;margin:0;padding:8px 10px;background:var(--bg,#fff);border-bottom:1px solid rgba(180,140,60,.35)}
+#lnotes-nav #lnotes-back-btn,#lnotes-nav #lnotes-prev-btn{display:flex;align-items:center;gap:6px;box-sizing:border-box;height:40px;margin:0;padding:8px 14px;background:rgba(20,20,28,.82);border:1px solid rgba(180,140,60,.35);border-radius:20px;color:#c9a84c;font-family:'Noto Sans KR',sans-serif;font-size:13px;font-weight:500;line-height:1.2;letter-spacing:.02em;text-decoration:none;white-space:nowrap;cursor:pointer}
+#lnotes-nav svg{width:14px;height:14px;flex-shrink:0;fill:none}
+@media screen{html{padding-top:57px!important;scroll-padding-top:60px!important}html body{padding-top:7px!important}}
+@media print{#lnotes-nav{display:none!important}}
+</style></head><body><div id="lnotes-nav" role="navigation" aria-label="페이지 이동"><a id="lnotes-back-btn" href="../../../index.html" aria-label="홈"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 6.5L7 2L12 6.5M3.5 5.8V12H10.5V5.8" stroke="#c9a84c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>홈</a><a id="lnotes-prev-btn" href="../../../index.html#2026-winter/hebrew1" aria-label="이전"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M9 2L4 7L9 12" stroke="#c9a84c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>이전</a></div><script id="lnotes-nav-script">
+(function(){
+var H=57,N=document.getElementById('lnotes-nav'),home=document.getElementById('lnotes-back-btn'),b=document.getElementById('lnotes-prev-btn');
+if(!N||!home||!b)return;
+var sheet=document.createElement('style');sheet.id='lnotes-nav-shift';
+function color(){
+  var els=[document.body,document.documentElement];
+  for(var i=0;i<els.length;i++){
+    var c=getComputedStyle(els[i]).backgroundColor;
+    if(c&&c!=='transparent'&&!/^rgba\(.*, 0\)$/.test(c)){N.style.backgroundColor=c;return}
+  }
+}
+function boxed(el){
+  for(var p=el.parentElement;p&&p!==document.body&&p!==document.documentElement;p=p.parentElement){
+    var s=getComputedStyle(p);if(s.overflowX!=='visible'||s.overflowY!=='visible')return true}
+  return false;
+}
+/* 화면 위에 붙는 페이지의 막대(sticky·fixed)를 버튼 띠 높이만큼 내린다. 화면에서만, 인쇄는 그대로. */
+function shift(){
+  sheet.textContent='';
+  var old=document.querySelectorAll('[data-lnotes-top]'),i;
+  for(i=0;i<old.length;i++)old[i].removeAttribute('data-lnotes-top');
+  var all=document.body.getElementsByTagName('*'),css='',n=0;
+  for(i=0;i<all.length;i++){
+    var el=all[i];if(N.contains(el)||!el.style)continue;
+    var pos=getComputedStyle(el).position;
+    if(pos!=='sticky'&&pos!=='-webkit-sticky'&&pos!=='fixed')continue;
+    if(pos!=='fixed'&&boxed(el))continue;
+    var full=el.offsetHeight>0&&el.offsetHeight>=window.innerHeight-1;
+    var keep=el.getAttribute('style');
+    el.style.setProperty('display','none','important');
+    var top=getComputedStyle(el).top;
+    if(keep===null)el.removeAttribute('style');else el.setAttribute('style',keep);
+    if(!/px$/.test(top))continue;
+    el.setAttribute('data-lnotes-top',++n);
+    css+='[data-lnotes-top="'+n+'"]{top:'+(parseFloat(top)+H)+'px!important'+(full?';height:calc(100vh - '+H+'px)!important':'')+'}';
+  }
+  sheet.textContent='@media screen{'+css+'}';
+}
+function place(){if(!sheet.parentNode)document.head.appendChild(sheet);color();shift()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',place);else place();
+window.addEventListener('load',place);
+var wait=0;window.addEventListener('resize',function(){clearTimeout(wait);wait=setTimeout(place,150)});
+var timer=0;
+function stop(){clearTimeout(timer);timer=0}
+window.addEventListener('pagehide',stop);
+window.addEventListener('popstate',stop);
+window.addEventListener('hashchange',stop);
+b.addEventListener('click',function(e){
+  if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  if(timer){e.preventDefault();return}
+  var to=b.href,from=null,root=new URL('./',home.href);
+  try{if(document.referrer)from=new URL(document.referrer)}catch(err){}
+  if(from&&from.origin===root.origin&&(from.pathname===root.pathname||from.pathname===root.pathname+'index.html')){
+    e.preventDefault();location.replace(to);return}
+  if(from&&history.length>1){
+    e.preventDefault();history.back();
+    timer=setTimeout(function(){location.replace(to)},4000)}
+});
+})();
+</script>
+<h1>2과 음절 나누기 연습 문제 풀이 (과제 6)</h1>
+<p class="note">직접 풀어 본 답과 대조해 보기 위한 풀이입니다.</p>
+<p>근거: 교재 『성경 히브리어 읽기: 문법 입문』(웹스터) 2과(17~34쪽)와 교재 어휘집. 음절은 <b>오른쪽에서 왼쪽</b>으로 읽습니다. 중복점 글자는 두 번 쓰고 첫 글자에 무성 쉐바를 붙였습니다. 나눈 뒤의 점은 교재처럼 적었습니다: <bdi class="hs" lang="he">ק</bdi>·<bdi class="hs" lang="he">ל</bdi> 등은 점 없이(교재 22·31쪽), 베가드케파트 글자(<bdi class="hs" lang="he">ד</bdi>)는 점을 둔 채(과제지 예, 교재 31쪽 <bdi class="hs" lang="he">לִבְּ/בּוֹת</bdi>). <span class="fw">f<sup>‹</sup>w</span> = 연계형, 악센트는 뒤 단어에 있습니다(교재 29쪽).</p>
+<h2>7가지 음절 법칙</h2>
+<table class="r7"><tr><th>번호</th><th>이름</th><th>언제 (1~5번: 음절이 선호하는 모음 길이)</th><th>적용</th><th>예</th></tr><tr><td class="n">1</td><td><b>악폐장</b></td><td>악센트 있는 폐음절은 장모음</td><td>명사·형용사</td><td dir="rtl"><bdi class="hs" lang="he">בָר</bdi> (<bdi class="hs" lang="he">דָּבָר</bdi>)</td></tr><tr><td class="n">2</td><td><b>악개단</b></td><td>악센트 있는 개음절은 단모음</td><td>명사·형용사</td><td dir="rtl"><bdi class="hs" lang="he">מֶ</bdi> (<bdi class="hs" lang="he">מֶלֶךְ</bdi>)</td></tr><tr><td class="n">3</td><td><b>악카헤</b></td><td>악센트 있는 마지막 음절은 카메츠-헤</td><td>명사·형용사</td><td dir="rtl"><bdi class="hs" lang="he">כָּה</bdi> (<bdi class="hs" lang="he">מַלְכָּה</bdi>)</td></tr><tr><td class="n">4</td><td><b>전개장</b></td><td>전음절이 개음절이면 장모음</td><td>모든 품사</td><td dir="rtl"><bdi class="hs" lang="he">דָּ</bdi> (<bdi class="hs" lang="he">דָּבָר</bdi>)</td></tr><tr><td class="n">5</td><td><b>전폐단</b></td><td>전음절이 폐음절이면 단모음</td><td>모든 품사</td><td dir="rtl"><bdi class="hs" lang="he">מִדְ</bdi> (<bdi class="hs" lang="he">מִדְבָּר</bdi>)</td></tr><tr><td class="n">6</td><td><b>문쉐</b></td><td>문제 위치의 쉐바: 완전 모음을 가진 전음절 바로 앞의 쉐바</td><td>모든 품사</td><td dir="rtl"><bdi class="hs" lang="he">דְּ</bdi> (<bdi class="hs" lang="he">דְּבָרִים</bdi>)</td></tr><tr><td class="n">7</td><td><b>문앞단</b></td><td>문제 위치의 쉐바 앞 자음은 단모음</td><td>모든 품사</td><td dir="rtl"><bdi class="hs" lang="he">מִ</bdi> (<bdi class="hs" lang="he">מִשְׁפָּטִים</bdi>)</td></tr></table>
+<p>자음으로 시작하고 완전 모음 하나 = 한 음절. 쉐바는 모음이 아닙니다. 표시가 없으면 악센트는 마지막 음절.</p>
+<h2>학습 활동 2 - 음절 나누기 (예 2개 + 32문제)</h2>
+<table class="a2"><tr><th>번호</th><th>단어</th><th>음절 나누기와 법칙</th><th>이유</th></tr>
+<tr><td class="n">예</td><td class="w"><div dir="rtl"><span class="he" lang="he">הַדָּבָר</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">הַדְּ</span><small>문쉐, 문앞단</small></div><i>/</i><div class="s"><span class="he" lang="he">דָּ</span><small>전개장</small></div><i>/</i><div class="s"><span class="he" lang="he">בָר</span><small>악폐장</small></div></div></td><td class="why">과제지에 인쇄된 예.</td></tr>
+<tr><td class="n">예</td><td class="w"><div dir="rtl"><span class="he" lang="he">בְּעַד־</span> <span class="fw">f<sup>‹</sup>w</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">בְּעַד</span><small>전폐단, 문쉐</small></div></div></td><td class="why">과제지에 인쇄된 예.</td></tr>
+<tr><td class="n">1</td><td class="w"><div dir="rtl"><span class="he" lang="he">רְשָׁעִים</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">רְשָׁ</span><small>전개장, 문쉐</small></div><i>/</i><div class="s"><span class="he" lang="he">עִים</span><small>악폐장</small></div></div></td><td class="why">첫 글자의 쉐바(유성)는 전음절 <bdi class="hs" lang="he">שָׁ</bdi> 앞이라 문쉐.</td></tr>
+<tr><td class="n">2</td><td class="w"><div dir="rtl"><span class="he" lang="he">צְדָקָה</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">צְדָ</span><small>전개장, 문쉐</small></div><i>/</i><div class="s"><span class="he" lang="he">קָה</span><small>악카헤</small></div></div></td><td class="why">끝이 카메츠-헤. 첫 쉐바는 전음절 앞이라 문쉐.</td></tr>
+<tr><td class="n">3</td><td class="w"><div dir="rtl"><span class="he" lang="he">לַסּוּסוֹת</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">לַסְ</span><small>문쉐, 문앞단</small></div><i>/</i><div class="s"><span class="he" lang="he">סוּ</span><small>전개장</small></div><i>/</i><div class="s"><span class="he" lang="he">סוֹת</span><small>악폐장</small></div></div></td><td class="why"><bdi class="hs" lang="he">סּ</bdi>의 점은 앞에 모음이 있어 중복점. 겹친 첫 <bdi class="hs" lang="he">ס</bdi>의 무성 쉐바가 문쉐, 그 앞 파탁이 문앞단.</td></tr>
+<tr><td class="n">4</td><td class="w"><div dir="rtl"><span class="he" lang="he">מִסְפַּר־</span> <span class="fw">f<sup>‹</sup>w</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">מִסְ</span><small>문쉐, 문앞단</small></div><i>/</i><div class="s"><span class="he" lang="he">פַּר</span><small>전폐단</small></div></div></td><td class="why">연계형이라 <bdi class="hs" lang="he">פַּר</bdi>가 전음절. <bdi class="hs" lang="he">ס</bdi>의 무성 쉐바가 문쉐. <bdi class="hs" lang="he">פּ</bdi>의 점은 경강점.</td></tr>
+<tr><td class="n">5</td><td class="w"><div dir="rtl"><span class="he" lang="he">קֵץ</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">קֵץ</span><small>악폐장</small></div></div></td><td class="why">한 음절. 악센트 있는 폐음절에 장모음 쩨레.</td></tr>
+<tr><td class="n">6</td><td class="w"><div dir="rtl"><span class="he" lang="he">קָצֶה</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">קָ</span><small>전개장</small></div><i>/</i><div class="s"><span class="he" lang="he">צֶה</span><small>악개단</small></div></div></td><td class="why"><bdi class="hs" lang="he">ה</bdi>는 모음 문자라 <bdi class="hs" lang="he">צֶה</bdi>는 개음절. 세골은 단모음(교재 22쪽 <bdi class="hs" lang="he">שָׂדֶה</bdi>와 같은 꼴).</td></tr>
+<tr><td class="n">7</td><td class="w"><div dir="rtl"><span class="he" lang="he">צִדְקַת־</span> <span class="fw">f<sup>‹</sup>w</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">צִדְ</span><small>문쉐, 문앞단</small></div><i>/</i><div class="s"><span class="he" lang="he">קַת</span><small>전폐단</small></div></div></td><td class="why">연계형이라 <bdi class="hs" lang="he">קַת</bdi>가 전음절. <bdi class="hs" lang="he">ד</bdi>의 무성 쉐바가 문쉐.</td></tr>
+<tr><td class="n">8</td><td class="w"><div dir="rtl"><span class="he" lang="he">קְדֹשִׁים</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">קְדֹ</span><small>전개장, 문쉐</small></div><i>/</i><div class="s"><span class="he" lang="he">שִׁים</span><small>악폐장</small></div></div></td><td class="why">첫 쉐바는 전음절 <bdi class="hs" lang="he">דֹ</bdi> 앞이라 문쉐.</td></tr>
+<tr><td class="n">9</td><td class="w"><div dir="rtl"><span class="he" lang="he">קְטַנָּה</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">קְטַנְ</span><small>전폐단, 문쉐</small></div><i>/</i><div class="s"><span class="he" lang="he">נָה</span><small>악카헤</small></div></div></td><td class="why"><bdi class="hs" lang="he">נּ</bdi>은 중복점이라 둘로 나눔. 겹친 첫 <bdi class="hs" lang="he">נ</bdi>의 쉐바로 전음절이 폐음절.</td></tr>
+<tr><td class="n">10</td><td class="w"><div dir="rtl"><span class="he" lang="he">זָקֵן</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">זָ</span><small>전개장</small></div><i>/</i><div class="s"><span class="he" lang="he">קֵן</span><small>악폐장</small></div></div></td><td class="why">전음절은 개음절 장모음, 끝은 악센트 폐음절 장모음.</td></tr>
+<tr><td class="n">11</td><td class="w"><div dir="rtl"><span class="he" lang="he">עָם</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">עָם</span><small>악폐장</small></div></div></td><td class="why">한 음절. 악센트 폐음절의 카메츠(장모음) = 절대형.</td></tr>
+<tr><td class="n">12</td><td class="w"><div dir="rtl"><span class="he" lang="he">אֲרָצִים</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">אֲרָ</span><small>전개장, 문쉐</small></div><i>/</i><div class="s"><span class="he" lang="he">צִים</span><small>악폐장</small></div></div></td><td class="why">합성 쉐바(<bdi class="hs" lang="he">אֲ</bdi>)는 완전 모음이 아니라서 뒤 음절에 붙고, 문제 위치에 있음.</td></tr>
+<tr><td class="n">13</td><td class="w"><div dir="rtl"><span class="he" lang="he">אֶרֶץ</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">אֶ</span><small>악개단</small></div><i>/</i><div class="s"><span class="he" lang="he">רֶץ</span><small>후음절</small></div></div></td><td class="why">악센트가 끝에서 둘째 음절(밀렐). 마지막은 후음절(7법칙 밖, 교재 25쪽 용어).</td></tr>
+<tr><td class="n">14</td><td class="w"><div dir="rtl"><span class="he" lang="he">צַדִּיק</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">צַדְּ</span><small>전폐단</small></div><i>/</i><div class="s"><span class="he" lang="he">דִּיק</span><small>악폐장</small></div></div></td><td class="why"><bdi class="hs" lang="he">דּ</bdi>은 중복점이라 둘로 나눔. 겹친 첫 <bdi class="hs" lang="he">ד</bdi>의 쉐바로 전음절이 폐음절.</td></tr>
+<tr><td class="n">15</td><td class="w"><div dir="rtl"><span class="he" lang="he">צַדִּיקִים</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">צַדְּ</span><small>문쉐, 문앞단</small></div><i>/</i><div class="s"><span class="he" lang="he">דִּי</span><small>전개장</small></div><i>/</i><div class="s"><span class="he" lang="he">קִים</span><small>악폐장</small></div></div></td><td class="why">전음절이 <bdi class="hs" lang="he">דִּי</bdi>가 되므로 겹친 첫 <bdi class="hs" lang="he">ד</bdi>의 쉐바는 문쉐, 앞 파탁은 문앞단.</td></tr>
+<tr><td class="n">16</td><td class="w"><div dir="rtl"><span class="he" lang="he">צֶדֶק</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">צֶ</span><small>악개단</small></div><i>/</i><div class="s"><span class="he" lang="he">דֶק</span><small>후음절</small></div></div></td><td class="why">13번과 같은 꼴. 악센트는 첫 음절.</td></tr>
+<tr><td class="n">17</td><td class="w"><div dir="rtl"><span class="he" lang="he">קָדוֹשׁ</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">קָ</span><small>전개장</small></div><i>/</i><div class="s"><span class="he" lang="he">דוֹשׁ</span><small>악폐장</small></div></div></td><td class="why">10번과 같은 꼴.</td></tr>
+<tr><td class="n">18</td><td class="w"><div dir="rtl"><span class="he" lang="he">זְקֵנִים</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">זְקֵ</span><small>전개장, 문쉐</small></div><i>/</i><div class="s"><span class="he" lang="he">נִים</span><small>악폐장</small></div></div></td><td class="why">첫 쉐바는 전음절 <bdi class="hs" lang="he">קֵ</bdi> 앞이라 문쉐.</td></tr>
+<tr><td class="n">19</td><td class="w"><div dir="rtl"><span class="he" lang="he">חָכְמַת־</span> <span class="fw">f<sup>‹</sup>w</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">חָכְ</span><small>문쉐, 문앞단</small></div><i>/</i><div class="s"><span class="he" lang="he">מַת</span><small>전폐단</small></div></div></td><td class="why">여기 <bdi class="hs" lang="he">חָ</bdi>는 카메츠 하툽(단모음 o). 연계형이라 <bdi class="hs" lang="he">מַת</bdi>가 전음절.</td></tr>
+<tr><td class="n">20</td><td class="w"><div dir="rtl"><span class="he" lang="he">חֻקּוֹת</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">חֻקְ</span><small>전폐단</small></div><i>/</i><div class="s"><span class="he" lang="he">קוֹת</span><small>악폐장</small></div></div></td><td class="why"><bdi class="hs" lang="he">קּ</bdi>은 중복점. 키부츠(단모음), 전음절이 폐음절.</td></tr>
+<tr><td class="n">21</td><td class="w"><div dir="rtl"><span class="he" lang="he">חֻקַּת־</span> <span class="fw">f<sup>‹</sup>w</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">חֻקְ</span><small>문쉐, 문앞단</small></div><i>/</i><div class="s"><span class="he" lang="he">קַת</span><small>전폐단</small></div></div></td><td class="why">연계형이라 <bdi class="hs" lang="he">קַת</bdi>가 전음절(교재 31쪽 <bdi class="hs" lang="he">אִשַּׁת</bdi> 풀이와 같은 방식).</td></tr>
+<tr><td class="n">22</td><td class="w"><div dir="rtl"><span class="he" lang="he">חֻקָּה</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">חֻקְ</span><small>전폐단</small></div><i>/</i><div class="s"><span class="he" lang="he">קָה</span><small>악카헤</small></div></div></td><td class="why">끝이 카메츠-헤. 겹친 첫 <bdi class="hs" lang="he">ק</bdi>로 전음절이 폐음절.</td></tr>
+<tr><td class="n">23</td><td class="w"><div dir="rtl"><span class="he" lang="he">כֶּסֶף</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">כֶּ</span><small>악개단</small></div><i>/</i><div class="s"><span class="he" lang="he">סֶף</span><small>후음절</small></div></div></td><td class="why">13번과 같은 꼴. <bdi class="hs" lang="he">כּ</bdi>의 점은 경강점.</td></tr>
+<tr><td class="n">24</td><td class="w"><div dir="rtl"><span class="he" lang="he">מִדְבַּר־</span> <span class="fw">f<sup>‹</sup>w</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">מִדְ</span><small>문쉐, 문앞단</small></div><i>/</i><div class="s"><span class="he" lang="he">בַּר</span><small>전폐단</small></div></div></td><td class="why">교재 29쪽에 그대로 풀이된 단어. <bdi class="hs" lang="he">בּ</bdi>의 점은 경강점.</td></tr>
+<tr><td class="n">25</td><td class="w"><div dir="rtl"><span class="he" lang="he">מִצְוָה</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">מִצְ</span><small>전폐단</small></div><i>/</i><div class="s"><span class="he" lang="he">וָה</span><small>악카헤</small></div></div></td><td class="why"><bdi class="hs" lang="he">ו</bdi>에 모음이 있으므로 자음. 전음절 <bdi class="hs" lang="he">מִצְ</bdi>는 폐음절 단모음.</td></tr>
+<tr><td class="n">26</td><td class="w"><div dir="rtl"><span class="he" lang="he">מִצְוַת־</span> <span class="fw">f<sup>‹</sup>w</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">מִצְ</span><small>문쉐, 문앞단</small></div><i>/</i><div class="s"><span class="he" lang="he">וַת</span><small>전폐단</small></div></div></td><td class="why">연계형이라 <bdi class="hs" lang="he">וַת</bdi>가 전음절.</td></tr>
+<tr><td class="n">27</td><td class="w"><div dir="rtl"><span class="he" lang="he">מִצְווֹת</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">מִצְ</span><small>전폐단</small></div><i>/</i><div class="s"><span class="he" lang="he">ווֹת</span><small>악폐장</small></div></div></td><td class="why">앞의 <bdi class="hs" lang="he">ו</bdi>는 자음, 뒤의 <bdi class="hs" lang="he">וֹ</bdi>는 홀렘(모음).</td></tr>
+<tr><td class="n">28</td><td class="w"><div dir="rtl"><span class="he" lang="he">תְּפִלּוֹת</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">תְּפִלְ</span><small>전폐단, 문쉐</small></div><i>/</i><div class="s"><span class="he" lang="he">לוֹת</span><small>악폐장</small></div></div></td><td class="why"><bdi class="hs" lang="he">לּ</bdi>은 중복점. 첫 쉐바(유성)는 문쉐.</td></tr>
+<tr><td class="n">29</td><td class="w"><div dir="rtl"><span class="he" lang="he">תְּפִלָּה</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">תְּפִלְ</span><small>전폐단, 문쉐</small></div><i>/</i><div class="s"><span class="he" lang="he">לָה</span><small>악카헤</small></div></div></td><td class="why">28번과 같고 끝이 카메츠-헤.</td></tr>
+<tr><td class="n">30</td><td class="w"><div dir="rtl"><span class="he" lang="he">יִשְׂרָאֵל</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">יִשְׂ</span><small>문쉐, 문앞단</small></div><i>/</i><div class="s"><span class="he" lang="he">רָ</span><small>전개장</small></div><i>/</i><div class="s"><span class="he" lang="he">אֵל</span><small>악폐장</small></div></div></td><td class="why"><bdi class="hs" lang="he">שְׂ</bdi>의 무성 쉐바가 전음절 <bdi class="hs" lang="he">רָ</bdi> 앞이라 문쉐, 앞 히렉이 문앞단.</td></tr>
+<tr><td class="n">31</td><td class="w"><div dir="rtl"><span class="he" lang="he">נָבִיא</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">נָ</span><small>전개장</small></div><i>/</i><div class="s"><span class="he" lang="he">בִיא</span><small>△ 해당 법칙 없음</small></div></div></td><td class="why">끝 <bdi class="hs" lang="he">א</bdi>는 묵음이라 폐음절이 아님(교재 11쪽 1.8.4). 악센트 있는 개음절인데 장모음이라 악개단·악폐장 어느 것도 아님.</td></tr>
+<tr><td class="n">32</td><td class="w"><div dir="rtl"><span class="he" lang="he">נְבִיאִים</span></div></td><td><div class="syls" dir="rtl"><div class="s"><span class="he" lang="he">נְבִי</span><small>전개장, 문쉐</small></div><i>/</i><div class="s"><span class="he" lang="he">אִים</span><small>악폐장</small></div></div></td><td class="why">여기 <bdi class="hs" lang="he">א</bdi>는 모음이 있어 자음. 첫 쉐바는 문쉐.</td></tr></table>
+<h2 style="break-before:page;margin-top:0">학습 활동 8 - 분석 연습 (15문제)</h2>
+<table class="t8"><tr><th>번호</th><th>명사</th><th>성</th><th>수</th><th>상태</th><th>해석</th><th>단서</th></tr>
+<tr><td class="n">예</td><td class="w"><span class="he" dir="rtl" lang="he">דָּבָר</span></td><td>남</td><td>단</td><td>절</td><td>말</td><td class="why">과제지에 인쇄된 예</td></tr><tr><td class="n">예</td><td class="w"><span class="he" dir="rtl" lang="he">מִצְוַת</span></td><td>여</td><td>단</td><td>연</td><td>~의 명령</td><td class="why">과제지에 인쇄된 예</td></tr>
+<tr><td class="n">1</td><td class="w"><span class="he" dir="rtl" lang="he">מִשְׁפַּט</span></td><td>남</td><td>단</td><td>연</td><td><b>~의 법령, ~의 판결</b></td><td class="why">끝이 파탁(전폐단). 절대형은 <bdi class="hs" lang="he">מִשְׁפָּט</bdi></td></tr><tr><td class="n">2</td><td class="w"><span class="he" dir="rtl" lang="he">דְּבַר</span></td><td>남</td><td>단</td><td>연</td><td><b>~의 말</b></td><td class="why">교재 29쪽</td></tr><tr><td class="n">3</td><td class="w"><span class="he" dir="rtl" lang="he">מַלְכָּה</span></td><td>여</td><td>단</td><td>절</td><td><b>여왕</b></td><td class="why">카메츠-헤(악카헤)</td></tr><tr><td class="n">4</td><td class="w"><span class="he" dir="rtl" lang="he">עַם</span></td><td>남</td><td>단</td><td>연</td><td><b>~의 백성</b></td><td class="why">교재 29쪽. ※ 아래 확인할 곳</td></tr><tr><td class="n">5</td><td class="w"><span class="he" dir="rtl" lang="he">שָׂדֶה</span></td><td>남</td><td>단</td><td>절</td><td><b>들판</b></td><td class="why">교재 22쪽</td></tr><tr><td class="n">6</td><td class="w"><span class="he" dir="rtl" lang="he">חֻקַּת</span></td><td>여</td><td>단</td><td>연</td><td><b>~의 법(관례)</b></td><td class="why">파탁-타브</td></tr><tr><td class="n">7</td><td class="w"><span class="he" dir="rtl" lang="he">עָם</span></td><td>남</td><td>단</td><td>절</td><td><b>백성(민족)</b></td><td class="why">악폐장</td></tr><tr><td class="n">8</td><td class="w"><span class="he" dir="rtl" lang="he">מַלְכַּת</span></td><td>여</td><td>단</td><td>연</td><td><b>~의 여왕</b></td><td class="why">교재 30쪽</td></tr><tr><td class="n">9</td><td class="w"><span class="he" dir="rtl" lang="he">שְׂדֵה</span></td><td>남</td><td>단</td><td>연</td><td><b>~의 들판</b></td><td class="why">교재 29쪽</td></tr><tr><td class="n">10</td><td class="w"><span class="he" dir="rtl" lang="he">מִצְוָה</span></td><td>여</td><td>단</td><td>절</td><td><b>명령, 훈계</b></td><td class="why">카메츠-헤</td></tr><tr><td class="n">11</td><td class="w"><span class="he" dir="rtl" lang="he">מִשְׁפָּט</span></td><td>남</td><td>단</td><td>절</td><td><b>법령, 판결</b></td><td class="why">악폐장</td></tr><tr><td class="n">12</td><td class="w"><span class="he" dir="rtl" lang="he">תּוֹרָה</span></td><td>여</td><td>단</td><td>절</td><td><b>교훈, 교리</b></td><td class="why">카메츠-헤</td></tr><tr><td class="n">13</td><td class="w"><span class="he" dir="rtl" lang="he">מִדְבַּר</span></td><td>남</td><td>단</td><td>연</td><td><b>~의 광야</b></td><td class="why">교재 29쪽</td></tr><tr><td class="n">14</td><td class="w"><span class="he" dir="rtl" lang="he">חָכְמַת</span></td><td>여</td><td>단</td><td>연</td><td><b>~의 지혜</b></td><td class="why">파탁-타브</td></tr><tr><td class="n">15</td><td class="w"><span class="he" dir="rtl" lang="he">מִדְבָּר</span></td><td>남</td><td>단</td><td>절</td><td><b>광야</b></td><td class="why">악폐장</td></tr></table>
+<p>남 = 남성, 여 = 여성, 절 = 절대형, 연 = 연계형. 뜻과 성은 교재 어휘(2과 본문과 337~350쪽 어휘집)에서 가져왔습니다.</p>
+<h2>확인할 곳 (답이 갈릴 수 있음)</h2>
+<ul><li>31번 <bdi class="hs" lang="he">נָבִיא</bdi>의 <bdi class="hs" lang="he">בִיא</bdi>: 7법칙 중 맞는 것이 없습니다. 교재 11쪽(1.8.4)은 끝의 <bdi class="hs" lang="he">א</bdi>가 음절을 닫지 않는다고 합니다. <bdi class="hs" lang="he">א</bdi>를 닫는 자음으로 보면 「악폐장」이 되지만 교재 설명과 다릅니다.</li><li>13·16·23번 끝 음절: 7법칙 이름이 없어 교재 25쪽의 「후음절」로 적었습니다. 과제지의 법칙 목록에는 이 이름이 없습니다. 악센트 표시는 과제지에 없지만, 교재 26쪽의 <bdi class="hs" lang="he">נַעַר</bdi> 풀이처럼 첫 음절에 둡니다.</li><li>12번 <bdi class="hs" lang="he">אֲרָצִים</bdi>: 교재의 문쉐 예는 모두 단순 쉐바입니다. 합성 쉐바를 문쉐로 적은 것은 교재 19쪽(합성 쉐바는 완전 모음이 아님)과 28쪽 각주 3(합성 쉐바는 단순 쉐바와 같은 일을 함)에 기댄 판단입니다.</li><li>19번·8문제 14번 <bdi class="hs" lang="he">חָכְמַת</bdi>: <bdi class="hs" lang="he">חָ</bdi>를 카메츠 하툽(호크)으로 읽었습니다(교재 27쪽, 명사 「지혜」). 하/크로 읽으면 동사 꼴이 됩니다.</li><li>학습 활동 8의 4번 <bdi class="hs" lang="he">עַם</bdi>: 교재 29쪽은 <bdi class="hs" lang="he">עַם</bdi>을 연계형 「~의 백성」으로 듭니다. 그런데 교재 뒤 어휘집(337~350쪽 중 346쪽)의 표제어도 <bdi class="hs" lang="he">עַם</bdi>(민족)입니다. 문제지에 <bdi class="hs" lang="he">עָם</bdi>(7번)이 따로 있어 4번은 연계형으로 적었습니다.</li><li>과제지 예(<bdi class="hs" lang="he">הַדְּ/דָּ</bdi>)는 <bdi class="hs" lang="he">ד</bdi>라서 점이 남아 있습니다. <bdi class="hs" lang="he">ק</bdi>·<bdi class="hs" lang="he">ל</bdi>은 교재 22·31쪽이 점 없이 나눕니다. <bdi class="hs" lang="he">ס</bdi>·<bdi class="hs" lang="he">נ</bdi>은 같은 방식으로 적었고, 이 두 글자의 인쇄된 예는 찾지 못했습니다.</li></ul>
+</body></html>

@@ -874,6 +874,13 @@ const SITE_DATA = {
               isNew: true
             },
             {
+              name: "2과 음절 나누기 풀이 · 과제 6",
+              icon: "🧩",
+              desc: "32개 단어 음절 나누기(법칙 이름·이유) · 명사 15개 분석",
+              href: "output/2026-winter/hebrew1/hebrew1-syllables-02.html",
+              isNew: true
+            },
+            {
               name: "3과 핵심 정리 · 명사의 성·수·상태",
               icon: "📘",
               desc: "어근·성·수·상태 · 마침형 10 · 절대·연계 구별 · 접두사·약자음 · 인칭 대명사",
